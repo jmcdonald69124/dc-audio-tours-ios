@@ -45,6 +45,7 @@ private struct StopContentView: View {
                         LockedCard(tour: tour)
                     }
 
+                    FoodNearbyCard(stop: stop)
                     gettingThere
                     nextLeg
                 }

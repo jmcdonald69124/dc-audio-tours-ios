@@ -208,6 +208,15 @@
    "zh-Hans": "无法加载导览",
    "pt-BR": "Não foi possível carregar os tours"
   },
+  "Couldn’t find food spots right now.": {
+   "es": "No se pudieron encontrar lugares para comer ahora.",
+   "fr": "Impossible de trouver des adresses pour le moment.",
+   "de": "Im Moment konnten keine Lokale gefunden werden.",
+   "ja": "今は食事スポットを見つけられませんでした。",
+   "ko": "지금은 식당을 찾을 수 없습니다.",
+   "zh-Hans": "暂时无法找到用餐地点。",
+   "pt-BR": "Não foi possível encontrar lugares para comer agora."
+  },
   "Directions": {
    "es": "Cómo llegar",
    "fr": "Itinéraire",
@@ -261,6 +270,15 @@
    "ko": "추천",
    "zh-Hans": "精选",
    "pt-BR": "Destaque"
+  },
+  "Food nearby": {
+   "es": "Comida cerca",
+   "fr": "Où manger à proximité",
+   "de": "Essen in der Nähe",
+   "ja": "近くの食事",
+   "ko": "근처 식당",
+   "zh-Hans": "附近美食",
+   "pt-BR": "Comida por perto"
   },
   "Forward 15 seconds": {
    "es": "Avanzar 15 segundos",
@@ -586,6 +604,15 @@
    "zh-Hans": "红线",
    "pt-BR": "Linha Vermelha"
   },
+  "Restaurants and cafés within a short walk of this stop.": {
+   "es": "Restaurantes y cafés a poca distancia a pie de esta parada.",
+   "fr": "Restaurants et cafés à quelques pas de cet arrêt.",
+   "de": "Restaurants und Cafés in kurzer Gehentfernung von diesem Stopp.",
+   "ja": "このストップから歩いてすぐのレストランとカフェ。",
+   "ko": "이 정류장에서 가까운 식당과 카페.",
+   "zh-Hans": "本站步行可达的餐厅和咖啡馆。",
+   "pt-BR": "Restaurantes e cafés a uma curta caminhada desta parada."
+  },
   "Room by room inside museums": {
    "es": "Sala por sala dentro de los museos",
    "fr": "Salle par salle dans les musées",
@@ -639,6 +666,15 @@
    "ko": "테마 투어 줄여 보기",
    "zh-Hans": "收起主题导览",
    "pt-BR": "Ver menos tours temáticos"
+  },
+  "Show food nearby": {
+   "es": "Mostrar comida cerca",
+   "fr": "Afficher les adresses proches",
+   "de": "Essen in der Nähe anzeigen",
+   "ja": "近くの食事を表示",
+   "ko": "근처 식당 보기",
+   "zh-Hans": "显示附近美食",
+   "pt-BR": "Mostrar comida por perto"
   },
   "Show stop": {
    "es": "Mostrar parada",
@@ -774,6 +810,15 @@
    "ko": "투어",
    "zh-Hans": "导览",
    "pt-BR": "Passeios"
+  },
+  "Try again": {
+   "es": "Reintentar",
+   "fr": "Réessayer",
+   "de": "Erneut versuchen",
+   "ja": "もう一度試す",
+   "ko": "다시 시도",
+   "zh-Hans": "重试",
+   "pt-BR": "Tentar de novo"
   },
   "Turn on Location in Settings to see stops near you.": {
    "es": "Activa la ubicación en Ajustes para ver las paradas cercanas.",
