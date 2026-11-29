@@ -247,7 +247,9 @@ private struct SubStopsSection: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 4) {
-            Eyebrow("Inside").padding(.bottom, 10)
+            Eyebrow("Inside").padding(.bottom, 4)
+            Text("\(subStops.count) exhibits, with directions between them")
+                .font(.system(size: 14)).foregroundStyle(Ed.textMuted).padding(.bottom, 10)
             Hairline()
             ForEach(subStops) { sub in
                 DisclosureGroup {

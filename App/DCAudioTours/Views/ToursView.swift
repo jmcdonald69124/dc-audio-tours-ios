@@ -129,7 +129,7 @@ private struct HeroBand: View {
                 .foregroundStyle(Ed.heroText)
                 .fixedSize(horizontal: false, vertical: true)
 
-            Text("Start at a Metro stop, listen as you walk, and explore museums, monuments, food halls, and hidden neighborhoods at your own pace.")
+            Text("Start at a Metro stop, listen as you walk, and let us guide you inside too. In the museums, we take you room by room: the Hope Diamond, the T. rex, the flag that inspired the anthem.")
                 .font(.system(size: 16)).lineSpacing(4)
                 .foregroundStyle(Ed.heroMuted)
 
@@ -141,7 +141,7 @@ private struct HeroBand: View {
 
             LazyVGrid(columns: [GridItem(.adaptive(minimum: 150), alignment: .leading)], alignment: .leading, spacing: 8) {
                 check("Historic speeches")
-                check("Inside major venues")
+                check("Room by room inside museums")
                 check("Turn-by-turn Metro")
             }
         }
@@ -262,7 +262,9 @@ private struct FeaturedTour: View {
                     .font(.system(size: 15)).lineSpacing(3)
                     .foregroundStyle(Ed.textMuted).multilineTextAlignment(.leading)
                 HStack(spacing: 10) {
-                    Text("\(tour.stops.count) stops · first stop free")
+                    Text(tour.exhibitCount > 0
+                         ? LocalizedStringKey("\(tour.stops.count) stops · \(tour.exhibitCount) exhibits inside · first stop free")
+                         : LocalizedStringKey("\(tour.stops.count) stops · first stop free"))
                         .font(.system(size: 13)).foregroundStyle(Ed.textMuted)
                     Spacer()
                     FreePill()

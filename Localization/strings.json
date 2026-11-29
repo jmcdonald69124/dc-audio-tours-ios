@@ -28,6 +28,15 @@
    "zh-Hans": "%1$@ · 约 %2$@",
    "pt-BR": "%1$@ · cerca de %2$@"
   },
+  "%lld exhibits, with directions between them": {
+   "es": "%lld exhibiciones, con indicaciones entre ellas",
+   "fr": "%lld expositions, avec l’itinéraire de l’une à l’autre",
+   "de": "%lld Exponate, mit Wegbeschreibung dazwischen",
+   "ja": "展示%lld件、展示間の道順つき",
+   "ko": "전시 %lld곳, 전시 간 길 안내 포함",
+   "zh-Hans": "%lld处展品，附带展品之间的路线",
+   "pt-BR": "%lld exposições, com direções entre elas"
+  },
   "%lld min walk from station": {
    "es": "%lld min a pie desde la estación",
    "fr": "%lld min à pied depuis la station",
@@ -54,6 +63,15 @@
    "ko": "정류장 %1$lld개 · 도보 %2$@",
    "zh-Hans": "%1$lld 站 · 步行 %2$@",
    "pt-BR": "%1$lld paradas · %2$@ a pé"
+  },
+  "%lld stops · %lld exhibits inside · first stop free": {
+   "es": "%lld paradas · %lld exhibiciones por dentro · primera parada gratis",
+   "fr": "%lld arrêts · %lld expositions à l'intérieur · premier arrêt gratuit",
+   "de": "%lld Stopps · %lld Exponate drinnen · erster Stopp gratis",
+   "ja": "%lldストップ · 館内の展示%lld件 · 最初のストップは無料",
+   "ko": "%lld개 정류장 · 실내 전시 %lld곳 · 첫 정류장 무료",
+   "zh-Hans": "%lld个站点 · 馆内%lld处展品 · 第一站免费",
+   "pt-BR": "%lld paradas · %lld exposições por dentro · primeira parada grátis"
   },
   "%lld stops · first stop free": {
    "es": "%lld paradas · primera parada gratis",
@@ -316,15 +334,6 @@
    "zh-Hans": "内部",
    "pt-BR": "Por dentro"
   },
-  "Inside major venues": {
-   "es": "Dentro de grandes lugares",
-   "fr": "À l’intérieur des grands lieux",
-   "de": "In großen Sehenswürdigkeiten",
-   "ja": "主要施設の内部",
-   "ko": "주요 명소 내부",
-   "zh-Hans": "走进主要场馆",
-   "pt-BR": "Dentro de grandes locais"
-  },
   "Language": {
    "es": "Idioma",
    "fr": "Langue",
@@ -577,6 +586,15 @@
    "zh-Hans": "红线",
    "pt-BR": "Linha Vermelha"
   },
+  "Room by room inside museums": {
+   "es": "Sala por sala dentro de los museos",
+   "fr": "Salle par salle dans les musées",
+   "de": "Raum für Raum in den Museen",
+   "ja": "博物館内を展示室ごとに案内",
+   "ko": "박물관 안을 전시실별로 안내",
+   "zh-Hans": "博物馆内逐间展厅讲解",
+   "pt-BR": "Sala por sala dentro dos museus"
+  },
   "Self-guided · 8 languages · first stop free": {
    "es": "AUTOGUIADO · 8 IDIOMAS · PRIMERA PARADA GRATIS",
    "fr": "EN AUTONOMIE · 8 LANGUES · PREMIER ARRÊT GRATUIT",
@@ -649,14 +667,14 @@
    "zh-Hans": "速度",
    "pt-BR": "Velocidade"
   },
-  "Start at a Metro stop, listen as you walk, and explore museums, monuments, food halls, and hidden neighborhoods at your own pace.": {
-   "es": "Comience en una estación de Metro, escuche mientras camina y explore museos, monumentos, mercados y barrios escondidos a su propio ritmo.",
-   "fr": "Commencez à une station de métro, écoutez en marchant et découvrez musées, monuments, marchés et quartiers cachés à votre rythme.",
-   "de": "Starten Sie an einer Metro-Station, hören Sie beim Laufen zu und entdecken Sie Museen, Monumente, Markthallen und versteckte Viertel in Ihrem eigenen Tempo.",
-   "ja": "地下鉄駅から始めて、歩きながら音声を聞き、博物館、記念碑、フードホール、隠れた街並みを自分のペースで楽しめます。",
-   "ko": "메트로 역에서 시작해 걸으며 오디오를 듣고, 박물관, 기념물, 푸드홀, 숨겨진 동네를 내 속도로 둘러보세요.",
-   "zh-Hans": "从地铁站出发，边走边听，按自己的节奏探索博物馆、纪念碑、美食广场和隐藏街区。",
-   "pt-BR": "Comece em uma estação, ouça enquanto caminha e explore museus, monumentos, mercados e bairros escondidos no seu ritmo."
+  "Start at a Metro stop, listen as you walk, and let us guide you inside too. In the museums, we take you room by room: the Hope Diamond, the T. rex, the flag that inspired the anthem.": {
+   "es": "Empieza en una parada de Metro, escucha mientras caminas y deja que te guiemos también por dentro. En los museos te llevamos sala por sala: el diamante Hope, el T. rex, la bandera que inspiró el himno.",
+   "fr": "Partez d'une station de métro, écoutez en marchant, et laissez-nous vous guider aussi à l'intérieur. Dans les musées, nous vous emmenons salle par salle : le diamant Hope, le T. rex, le drapeau qui a inspiré l'hymne.",
+   "de": "Starten Sie an einer Metrostation, hören Sie beim Gehen zu und lassen Sie sich auch drinnen führen. In den Museen nehmen wir Sie Raum für Raum mit: der Hope-Diamant, der T. rex, die Flagge, die die Hymne inspirierte.",
+   "ja": "地下鉄の駅からスタートして、歩きながら聞き、館内でもご案内します。博物館では展示室ごとにご案内します。ホープダイヤモンド、ティラノサウルス、国歌の着想を与えた旗。",
+   "ko": "지하철역에서 출발해 걸으며 듣고, 실내에서도 안내를 받아 보세요. 박물관에서는 전시실마다 안내합니다. 호프 다이아몬드, 티라노사우루스, 국가에 영감을 준 깃발까지.",
+   "zh-Hans": "从地铁站出发，边走边听，进到馆内我们也带你逛。在博物馆里，我们带你一间展厅一间展厅地看：希望之钻、霸王龙、激发国歌灵感的那面旗。",
+   "pt-BR": "Comece numa estação de metrô, ouça enquanto caminha e deixe a gente guiar você também lá dentro. Nos museus, levamos você sala por sala: o diamante Hope, o T. rex, a bandeira que inspirou o hino."
   },
   "Start free": {
    "es": "Empieza gratis",

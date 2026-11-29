@@ -105,6 +105,11 @@ struct CatalogTests {
         #expect(short.isEmpty, "legs shorter than straight line: \(short)")
     }
 
+    @Test func museumsTourGuidesInsideItsMuseums() {
+        let museums = catalog.tours.first { $0.id == "museums-monuments" }
+        #expect((museums?.exhibitCount ?? 0) >= 30, "the headline value of the tour is the exhibits inside")
+    }
+
     @Test func toursCarryABrandAccentWhereTheWebDoes() {
         // Every tour but secret-washington has an accent in the web's TOUR_ACCENTS / walk definitions.
         let missing = catalog.tours.filter { $0.accentRGB == nil && $0.id != "secret-washington" }.map(\.id)

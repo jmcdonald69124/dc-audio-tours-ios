@@ -146,6 +146,8 @@ public struct Tour: Codable, Hashable, Sendable, Identifiable {
     public let tagline: LocalizedText
     public let marketing: LocalizedText?
     public let accentLine: MetroLine?
+    /// Rooms and exhibits guided inside the venues on this tour (sub-stops across all stops).
+    public var exhibitCount: Int { stops.reduce(0) { $0 + $1.subStops.count } }
     /// Brand colour for this tour as `#rrggbb` (list dot, glow). Matches the web app's tour accents.
     public let accentHex: String?
     public let stops: [Stop]

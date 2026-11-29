@@ -107,6 +107,59 @@
         }
       }
     },
+    "%lld exhibits, with directions between them": {
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Exponate, mit Wegbeschreibung dazwischen"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld exhibits, with directions between them"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld exhibiciones, con indicaciones entre ellas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld expositions, avec l’itinéraire de l’une à l’autre"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "展示%lld件、展示間の道順つき"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "전시 %lld곳, 전시 간 길 안내 포함"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld exposições, com direções entre elas"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld处展品，附带展品之间的路线"
+          }
+        }
+      }
+    },
     "%lld min walk from station": {
       "extractionState": "manual",
       "localizations": {
@@ -262,6 +315,59 @@
           "stringUnit": {
             "state": "translated",
             "value": "%1$lld 站 · 步行 %2$@"
+          }
+        }
+      }
+    },
+    "%lld stops · %lld exhibits inside · first stop free": {
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Stopps · %lld Exponate drinnen · erster Stopp gratis"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld stops · %lld exhibits inside · first stop free"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld paradas · %lld exhibiciones por dentro · primera parada gratis"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld arrêts · %lld expositions à l'intérieur · premier arrêt gratuit"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lldストップ · 館内の展示%lld件 · 最初のストップは無料"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld개 정류장 · 실내 전시 %lld곳 · 첫 정류장 무료"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld paradas · %lld exposições por dentro · primeira parada grátis"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld个站点 · 馆内%lld处展品 · 第一站免费"
           }
         }
       }
@@ -1803,59 +1909,6 @@
         }
       }
     },
-    "Inside major venues": {
-      "extractionState": "manual",
-      "localizations": {
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "In großen Sehenswürdigkeiten"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Inside major venues"
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dentro de grandes lugares"
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "À l’intérieur des grands lieux"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "主要施設の内部"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "주요 명소 내부"
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Dentro de grandes locais"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "走进主要场馆"
-          }
-        }
-      }
-    },
     "Language": {
       "extractionState": "manual",
       "localizations": {
@@ -3340,6 +3393,59 @@
         }
       }
     },
+    "Room by room inside museums": {
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Raum für Raum in den Museen"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Room by room inside museums"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sala por sala dentro de los museos"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salle par salle dans les musées"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "博物館内を展示室ごとに案内"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "박물관 안을 전시실별로 안내"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sala por sala dentro dos museus"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "博物馆内逐间展厅讲解"
+          }
+        }
+      }
+    },
     "Self-guided · 8 languages · first stop free": {
       "extractionState": "manual",
       "localizations": {
@@ -3764,55 +3870,55 @@
         }
       }
     },
-    "Start at a Metro stop, listen as you walk, and explore museums, monuments, food halls, and hidden neighborhoods at your own pace.": {
+    "Start at a Metro stop, listen as you walk, and let us guide you inside too. In the museums, we take you room by room: the Hope Diamond, the T. rex, the flag that inspired the anthem.": {
       "extractionState": "manual",
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Starten Sie an einer Metro-Station, hören Sie beim Laufen zu und entdecken Sie Museen, Monumente, Markthallen und versteckte Viertel in Ihrem eigenen Tempo."
+            "value": "Starten Sie an einer Metrostation, hören Sie beim Gehen zu und lassen Sie sich auch drinnen führen. In den Museen nehmen wir Sie Raum für Raum mit: der Hope-Diamant, der T. rex, die Flagge, die die Hymne inspirierte."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start at a Metro stop, listen as you walk, and explore museums, monuments, food halls, and hidden neighborhoods at your own pace."
+            "value": "Start at a Metro stop, listen as you walk, and let us guide you inside too. In the museums, we take you room by room: the Hope Diamond, the T. rex, the flag that inspired the anthem."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comience en una estación de Metro, escuche mientras camina y explore museos, monumentos, mercados y barrios escondidos a su propio ritmo."
+            "value": "Empieza en una parada de Metro, escucha mientras caminas y deja que te guiemos también por dentro. En los museos te llevamos sala por sala: el diamante Hope, el T. rex, la bandera que inspiró el himno."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commencez à une station de métro, écoutez en marchant et découvrez musées, monuments, marchés et quartiers cachés à votre rythme."
+            "value": "Partez d'une station de métro, écoutez en marchant, et laissez-nous vous guider aussi à l'intérieur. Dans les musées, nous vous emmenons salle par salle : le diamant Hope, le T. rex, le drapeau qui a inspiré l'hymne."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "地下鉄駅から始めて、歩きながら音声を聞き、博物館、記念碑、フードホール、隠れた街並みを自分のペースで楽しめます。"
+            "value": "地下鉄の駅からスタートして、歩きながら聞き、館内でもご案内します。博物館では展示室ごとにご案内します。ホープダイヤモンド、ティラノサウルス、国歌の着想を与えた旗。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "메트로 역에서 시작해 걸으며 오디오를 듣고, 박물관, 기념물, 푸드홀, 숨겨진 동네를 내 속도로 둘러보세요."
+            "value": "지하철역에서 출발해 걸으며 듣고, 실내에서도 안내를 받아 보세요. 박물관에서는 전시실마다 안내합니다. 호프 다이아몬드, 티라노사우루스, 국가에 영감을 준 깃발까지."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Comece em uma estação, ouça enquanto caminha e explore museus, monumentos, mercados e bairros escondidos no seu ritmo."
+            "value": "Comece numa estação de metrô, ouça enquanto caminha e deixe a gente guiar você também lá dentro. Nos museus, levamos você sala por sala: o diamante Hope, o T. rex, a bandeira que inspirou o hino."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "从地铁站出发，边走边听，按自己的节奏探索博物馆、纪念碑、美食广场和隐藏街区。"
+            "value": "从地铁站出发，边走边听，进到馆内我们也带你逛。在博物馆里，我们带你一间展厅一间展厅地看：希望之钻、霸王龙、激发国歌灵感的那面旗。"
           }
         }
       }

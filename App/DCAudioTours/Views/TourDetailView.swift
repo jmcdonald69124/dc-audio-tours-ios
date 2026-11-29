@@ -67,6 +67,7 @@ struct TourDetailView: View {
             return "\(count) stops · \(Formatters.distance(Double(route.totalMeters))) on foot"
         }
         if tour.isFree { return "\(count) stops · free" }
+        if tour.exhibitCount > 0 { return "\(count) stops · \(tour.exhibitCount) exhibits inside · first stop free" }
         return "\(count) stops · first stop free"
     }
 
