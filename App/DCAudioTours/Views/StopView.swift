@@ -30,6 +30,12 @@ private struct StopContentView: View {
 
                 VStack(alignment: .leading, spacing: 26) {
                     if access.isUnlocked {
+                        if let notice = text?.notice, !notice.isEmpty {
+                            Label(notice, systemImage: "exclamationmark.triangle")
+                                .font(.system(size: 14)).foregroundStyle(Ed.text)
+                                .frame(maxWidth: .infinity, alignment: .leading)
+                                .card()
+                        }
                         StopPlayerCard(tour: tour, stop: stop)
                         if let narration = text?.narration, !narration.isEmpty {
                             Text(narration)

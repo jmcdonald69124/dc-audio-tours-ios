@@ -232,6 +232,8 @@ public struct SubStopContent: Codable, Hashable, Sendable, Identifiable {
 public struct StopContent: Codable, Hashable, Sendable {
     public let narration: String
     public let tips: String
+    /// Short heads-up shown above the narration (a closure, renovation, etc.). Absent or empty when there is none.
+    public let notice: String?
     public let subStops: [SubStopContent]
 }
 
