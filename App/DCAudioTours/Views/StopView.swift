@@ -61,6 +61,10 @@ private struct StopContentView: View {
             }
         }
         .background(Ed.bg.ignoresSafeArea())
+        // Open the audio now so the first tap on Play starts quickly.
+        .task(id: model.language) {
+            if model.access(to: stop).isUnlocked { model.audio.prewarm(model.audioURLs(for: stop)) }
+        }
         // Dark top bar that continues into the hero, like the web stop page.
         .navigationTitle("Stop \(stop.order + 1) of \(tour.stops.count)")
         .navigationBarTitleDisplayMode(.inline)

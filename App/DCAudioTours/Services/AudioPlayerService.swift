@@ -37,9 +37,13 @@ final class AudioPlayerService {
     private var controlObservation: NSKeyValueObservation?
     private var endObserver: NSObjectProtocol?
     private var resumeAfterInterruption = false
+    /// Assets opened ahead of a tap, so DNS, TLS and the server's cold start are paid before the listener presses play.
+    private var warmed: [URL: AVURLAsset] = [:]
 
     init() {
-        player.automaticallyWaitsToMinimizeStalling = true
+        // Start as soon as the first bytes arrive instead of waiting for the system to judge the buffer
+        // sufficient (the wait is what made narration take a few seconds to begin).
+        player.automaticallyWaitsToMinimizeStalling = false
         configureSession()
         observePlayer()
         installRemoteCommands()
@@ -60,6 +64,17 @@ final class AudioPlayerService {
         position = 0
         duration = 0
         loadNextCandidate(startAt: startAt)
+    }
+
+    /// Opens the stop's audio ahead of time. Call when a stop page appears.
+    func prewarm(_ urls: [URL]) {
+        guard let url = urls.first, warmed[url] == nil else { return }
+        if warmed.count >= 4 { warmed.removeAll() }
+        let asset = AVURLAsset(url: url)
+        warmed[url] = asset
+        Task { [weak self] in
+            if (try? await asset.load(.isPlayable)) != true { self?.warmed[url] = nil }
+        }
     }
 
     func resume() {
@@ -111,7 +126,7 @@ final class AudioPlayerService {
             return
         }
         let url = pending.removeFirst()
-        let item = AVPlayerItem(url: url)
+        let item = warmed[url].map { AVPlayerItem(asset: $0) } ?? AVPlayerItem(url: url)
 
         if let endObserver { NotificationCenter.default.removeObserver(endObserver) }
         endObserver = NotificationCenter.default.addObserver(
@@ -126,7 +141,7 @@ final class AudioPlayerService {
         player.replaceCurrentItem(with: item)
         activateSession()
         player.defaultRate = rate
-        player.play()
+        player.playImmediately(atRate: rate)
     }
 
     private func itemStatusChanged(_ item: AVPlayerItem, startAt: TimeInterval) {
