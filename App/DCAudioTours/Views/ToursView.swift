@@ -34,10 +34,10 @@ struct ToursView: View {
                 #endif
             }
             .background(Ed.bg.ignoresSafeArea())
-            // Dark, empty top bar so the status bar sits on the same dark band as the hero (white clock).
-            .navigationBarTitleDisplayMode(.inline)
-            .toolbarBackground(Ed.heroBg, for: .navigationBar)
-            .toolbarBackground(.visible, for: .navigationBar)
+            // No navigation bar on the root: the hero's gradient runs under the status bar instead of a
+            // separate empty dark band. Pushed screens (tour, stop) bring their own bars.
+            .toolbar(.hidden, for: .navigationBar)
+            // Keeps the status bar content light over the always-dark hero, even in light appearance.
             .toolbarColorScheme(.dark, for: .navigationBar)
             .navigationDestination(for: TourRoute.self) { TourDetailView(tourId: $0.id) }
             .navigationDestination(for: StopRoute.self) { StopView(route: $0) }
@@ -146,7 +146,7 @@ private struct HeroBand: View {
             }
         }
         .padding(.horizontal, 22)
-        .padding(.top, 12)
+        .padding(.top, 16)
         .padding(.bottom, 48)
         .frame(maxWidth: .infinity, alignment: .leading)
         .background(alignment: .top) {
