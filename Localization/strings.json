@@ -154,6 +154,15 @@
    "zh-Hans": "后退15秒",
    "pt-BR": "Voltar 15 segundos"
   },
+  "Before you go": {
+   "es": "Antes de ir",
+   "fr": "Avant d'y aller",
+   "de": "Vor dem Besuch",
+   "ja": "お出かけの前に",
+   "ko": "방문하기 전에",
+   "zh-Hans": "出发之前",
+   "pt-BR": "Antes de ir"
+  },
   "Blue Line": {
    "es": "Línea Azul",
    "fr": "Ligne bleue",
@@ -343,6 +352,15 @@
    "zh-Hans": "历史演讲",
    "pt-BR": "Discursos históricos"
   },
+  "Hours, tickets and entry rules change. Check the official site before you go.": {
+   "es": "Los horarios, las entradas y las normas de acceso cambian. Consulta el sitio oficial antes de ir.",
+   "fr": "Les horaires, les billets et les règles d'accès changent. Consultez le site officiel avant d'y aller.",
+   "de": "Öffnungszeiten, Tickets und Einlassregeln ändern sich. Prüfe vor dem Besuch die offizielle Website.",
+   "ja": "開館時間、チケット、入場ルールは変わることがあります。お出かけの前に公式サイトをご確認ください。",
+   "ko": "운영 시간, 티켓, 입장 규정은 바뀔 수 있습니다. 방문하기 전에 공식 웹사이트를 확인하세요.",
+   "zh-Hans": "开放时间、门票和入场规定可能会变动。出发前请查看官方网站。",
+   "pt-BR": "Horários, ingressos e regras de entrada mudam. Confira o site oficial antes de ir."
+  },
   "Inside": {
    "es": "Dentro",
    "fr": "À l’intérieur",
@@ -468,6 +486,15 @@
    "ko": "꺼짐",
    "zh-Hans": "关闭",
    "pt-BR": "Desativado"
+  },
+  "Official site": {
+   "es": "Sitio oficial",
+   "fr": "Site officiel",
+   "de": "Offizielle Website",
+   "ja": "公式サイト",
+   "ko": "공식 웹사이트",
+   "zh-Hans": "官方网站",
+   "pt-BR": "Site oficial"
   },
   "Open Settings": {
    "es": "Abrir Ajustes",

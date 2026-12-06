@@ -51,6 +51,20 @@ private struct StopContentView: View {
                         LockedCard(tour: tour)
                     }
 
+                    if let url = stop.officialUrl {
+                        VStack(alignment: .leading, spacing: 8) {
+                            Label("Before you go", systemImage: "info.circle")
+                                .font(EdFont.serif(18, relativeTo: .headline)).foregroundStyle(Ed.textStrong)
+                            Text("Hours, tickets and entry rules change. Check the official site before you go.")
+                                .font(.system(size: 14)).foregroundStyle(Ed.textMuted)
+                            Link(destination: url) {
+                                Label("Official site", systemImage: "arrow.up.right.square")
+                            }
+                            .font(.system(size: 15, weight: .semibold)).tint(Ed.accent)
+                        }
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                        .card()
+                    }
                     FoodNearbyCard(stop: stop)
                     gettingThere
                     nextLeg

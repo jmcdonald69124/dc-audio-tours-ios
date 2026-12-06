@@ -64,21 +64,24 @@ public struct Stop: Codable, Hashable, Sendable, Identifiable {
     /// Audio file stems in preference order; the app appends `-<lang>.mp3`.
     public let audioKeys: [String]
     public let subStops: [SubStopRef]
+    /// The venue's own visitor page (hours, tickets, closures). Shown as a link instead of repeating details that go stale.
+    public let officialUrl: URL?
 
     public init(
         id: String, order: Int, contentKey: String, station: String, lines: [MetroLine] = [],
         exit: String = "", walkMin: Int = 0, name: LocalizedText, duration: LocalizedText = LocalizedText([:]),
         stationLocation: Coordinate? = nil, location: StopLocation? = nil, audioKeys: [String]? = nil,
-        subStops: [SubStopRef] = []
+        subStops: [SubStopRef] = [], officialUrl: URL? = nil
     ) {
         self.id = id; self.order = order; self.contentKey = contentKey; self.station = station
         self.lines = lines; self.exit = exit; self.walkMin = walkMin; self.name = name
         self.duration = duration; self.stationLocation = stationLocation; self.location = location; self.audioKeys = audioKeys ?? [id]
         self.subStops = subStops
+        self.officialUrl = officialUrl
     }
 
     private enum CodingKeys: String, CodingKey {
-        case id, order, contentKey, station, lines, exit, walkMin, name, duration, stationLocation, location, audioKeys, subStops
+        case id, order, contentKey, station, lines, exit, walkMin, name, duration, stationLocation, location, audioKeys, subStops, officialUrl
     }
 
     public init(from decoder: Decoder) throws {
@@ -97,6 +100,7 @@ public struct Stop: Codable, Hashable, Sendable, Identifiable {
         location = try c.decodeIfPresent(StopLocation.self, forKey: .location)
         audioKeys = try c.decodeIfPresent([String].self, forKey: .audioKeys) ?? [id]
         subStops = try c.decodeIfPresent([SubStopRef].self, forKey: .subStops) ?? []
+        officialUrl = (try c.decodeIfPresent(String.self, forKey: .officialUrl)).flatMap(URL.init(string:))
     }
 }
 

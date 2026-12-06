@@ -105,6 +105,12 @@ struct CatalogTests {
         #expect(short.isEmpty, "legs shorter than straight line: \(short)")
     }
 
+    @Test func everyFreeTourStopLinksToItsOfficialSite() {
+        let tour = catalog.tours.first { $0.id == "museums-monuments" }
+        let missing = (tour?.stops ?? []).filter { $0.officialUrl?.scheme != "https" }.map(\.id)
+        #expect(missing.isEmpty, "free-tour stops without an official link: \(missing)")
+    }
+
     @Test func museumsTourGuidesInsideItsMuseums() {
         let museums = catalog.tours.first { $0.id == "museums-monuments" }
         #expect((museums?.exhibitCount ?? 0) >= 30, "the headline value of the tour is the exhibits inside")
