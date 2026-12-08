@@ -86,6 +86,21 @@ The same shape is what Firestore will serve in phase 2 ([schema](docs/firestore-
 Audio is **streamed** from `https://dcaudiotours.com/audio/…`; free stops need no token. The 952 MP3s
 (~600 MB) are not bundled. Paid stops need a purchase token (`?t=`) obtained from the server after a StoreKit purchase.
 
+## Terms of Service and Privacy Policy
+
+In-app under More ▸ Terms & Privacy, in all 8 languages (`LegalView.swift`). `Content/legal.json` is **generated**:
+
+```bash
+python3 scripts/export-legal.py ../metro-events          # re-run when the web's tos_* text changes
+python3 scripts/export-legal.py ../metro-events --check  # fails if legal.json is stale
+```
+
+The Terms are copied **verbatim** from the web's locale files (`app.tos_*`). The web has no standalone privacy
+page (only the "Privacy" paragraph of its Terms), so the Privacy Policy is that paragraph (verbatim) plus an iOS
+**draft** in `Localization/legal/privacy-ios.json`, shown with a "DRAFT" notice until the owner's legal review.
+Purchases can require acceptance with `LegalGate` / `.requiresLegalAcceptance()` (see
+[architecture](docs/architecture.md#legal-text-and-acceptance)).
+
 ## Known data issues
 
 Found by the data tests; they are content decisions, not code bugs:

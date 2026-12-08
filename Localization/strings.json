@@ -1,1458 +1,1494 @@
 {
- "languages": [
-  "en",
-  "es",
-  "fr",
-  "de",
-  "ja",
-  "ko",
-  "zh-Hans",
-  "pt-BR"
- ],
- "strings": {
-  "%@ of %@": {
-   "es": "%1$@ de %2$@",
-   "fr": "%1$@ sur %2$@",
-   "de": "%1$@ von %2$@",
-   "ja": "%2$@中 %1$@",
-   "ko": "%2$@ 중 %1$@",
-   "zh-Hans": "共 %2$@，已播放 %1$@",
-   "pt-BR": "%1$@ de %2$@"
-  },
-  "%@ · about %@": {
-   "es": "%1$@ · unos %2$@",
-   "fr": "%1$@ · environ %2$@",
-   "de": "%1$@ · etwa %2$@",
-   "ja": "%1$@ · 約%2$@",
-   "ko": "%1$@ · 약 %2$@",
-   "zh-Hans": "%1$@ · 约 %2$@",
-   "pt-BR": "%1$@ · cerca de %2$@"
-  },
-  "%lld exhibits, with directions between them": {
-   "es": "%lld exhibiciones, con indicaciones entre ellas",
-   "fr": "%lld expositions, avec l’itinéraire de l’une à l’autre",
-   "de": "%lld Exponate, mit Wegbeschreibung dazwischen",
-   "ja": "展示%lld件、展示間の道順つき",
-   "ko": "전시 %lld곳, 전시 간 길 안내 포함",
-   "zh-Hans": "%lld处展品，附带展品之间的路线",
-   "pt-BR": "%lld exposições, com direções entre elas"
-  },
-  "%lld min walk from station": {
-   "es": "%lld min a pie desde la estación",
-   "fr": "%lld min à pied depuis la station",
-   "de": "%lld Min. Fußweg von der Station",
-   "ja": "駅から徒歩%lld分",
-   "ko": "역에서 도보 %lld분",
-   "zh-Hans": "距车站步行%lld分钟",
-   "pt-BR": "%lld min a pé da estação"
-  },
-  "%lld stops": {
-   "es": "%lld paradas",
-   "fr": "%lld arrêts",
-   "de": "%lld Stopps",
-   "ja": "%lldストップ",
-   "ko": "%lld개 정류장",
-   "zh-Hans": "%lld 站",
-   "pt-BR": "%lld paradas"
-  },
-  "%lld stops · %@ on foot": {
-   "es": "%1$lld paradas · %2$@ a pie",
-   "fr": "%1$lld arrêts · %2$@ à pied",
-   "de": "%1$lld Stopps · %2$@ zu Fuß",
-   "ja": "%1$lldストップ · 徒歩 %2$@",
-   "ko": "정류장 %1$lld개 · 도보 %2$@",
-   "zh-Hans": "%1$lld 站 · 步行 %2$@",
-   "pt-BR": "%1$lld paradas · %2$@ a pé"
-  },
-  "%lld stops · %lld exhibits inside · first stop free": {
-   "es": "%lld paradas · %lld exhibiciones por dentro · primera parada gratis",
-   "fr": "%lld arrêts · %lld expositions à l'intérieur · premier arrêt gratuit",
-   "de": "%lld Stopps · %lld Exponate drinnen · erster Stopp gratis",
-   "ja": "%lldストップ · 館内の展示%lld件 · 最初のストップは無料",
-   "ko": "%lld개 정류장 · 실내 전시 %lld곳 · 첫 정류장 무료",
-   "zh-Hans": "%lld个站点 · 馆内%lld处展品 · 第一站免费",
-   "pt-BR": "%lld paradas · %lld exposições por dentro · primeira parada grátis"
-  },
-  "%lld stops · first stop free": {
-   "es": "%lld paradas · primera parada gratis",
-   "fr": "%lld arrêts · premier arrêt gratuit",
-   "de": "%lld Stopps · erster Stopp gratis",
-   "ja": "%lldストップ · 最初のストップは無料",
-   "ko": "%lld개 정류장 · 첫 정류장 무료",
-   "zh-Hans": "%lld 站 · 首站免费",
-   "pt-BR": "%lld paradas · primeira parada grátis"
-  },
-  "%lld stops · free": {
-   "es": "%lld paradas · gratis",
-   "fr": "%lld arrêts · gratuit",
-   "de": "%lld Stopps · kostenlos",
-   "ja": "%lldストップ · 無料",
-   "ko": "정류장 %lld개 · 무료",
-   "zh-Hans": "%lld 站 · 免费",
-   "pt-BR": "%lld paradas · grátis"
-  },
-  "About": {
-   "es": "Acerca de",
-   "fr": "À propos",
-   "de": "Info",
-   "ja": "情報",
-   "ko": "정보",
-   "zh-Hans": "关于",
-   "pt-BR": "Sobre"
-  },
-  "About this": {
-   "es": "Sobre esto",
-   "fr": "À propos",
-   "de": "Mehr dazu",
-   "ja": "詳細",
-   "ko": "자세히",
-   "zh-Hans": "关于此处",
-   "pt-BR": "Sobre isto"
-  },
-  "Allow alerts while walking": {
-   "es": "Permitir avisos al caminar",
-   "fr": "Autoriser les alertes pendant la marche",
-   "de": "Hinweise beim Gehen erlauben",
-   "ja": "歩行中の通知を許可",
-   "ko": "걷는 동안 알림 허용",
-   "zh-Hans": "允许步行时提醒",
-   "pt-BR": "Permitir alertas durante a caminhada"
-  },
-  "Always": {
-   "es": "Siempre",
-   "fr": "Toujours",
-   "de": "Immer",
-   "ja": "常に",
-   "ko": "항상",
-   "zh-Hans": "始终",
-   "pt-BR": "Sempre"
-  },
-  "Arrival alerts": {
-   "es": "Avisos de llegada",
-   "fr": "Alertes d’arrivée",
-   "de": "Ankunftshinweise",
-   "ja": "到着通知",
-   "ko": "도착 알림",
-   "zh-Hans": "到达提醒",
-   "pt-BR": "Alertas de chegada"
-  },
-  "Audio isn't available for this stop yet.": {
-   "es": "El audio de esta parada aún no está disponible.",
-   "fr": "L’audio de cet arrêt n’est pas encore disponible.",
-   "de": "Das Audio für diesen Stopp ist noch nicht verfügbar.",
-   "ja": "このストップの音声はまだ利用できません。",
-   "ko": "이 정류장의 오디오는 아직 제공되지 않습니다.",
-   "zh-Hans": "此站音频暂未上线。",
-   "pt-BR": "O áudio desta parada ainda não está disponível."
-  },
-  "Back 15 seconds": {
-   "es": "Retroceder 15 segundos",
-   "fr": "Reculer de 15 secondes",
-   "de": "15 Sekunden zurück",
-   "ja": "15秒戻る",
-   "ko": "15초 뒤로",
-   "zh-Hans": "后退15秒",
-   "pt-BR": "Voltar 15 segundos"
-  },
-  "Before you go": {
-   "es": "Antes de ir",
-   "fr": "Avant d'y aller",
-   "de": "Vor dem Besuch",
-   "ja": "お出かけの前に",
-   "ko": "방문하기 전에",
-   "zh-Hans": "出发之前",
-   "pt-BR": "Antes de ir"
-  },
-  "Blue Line": {
-   "es": "Línea Azul",
-   "fr": "Ligne bleue",
-   "de": "Blaue Linie",
-   "ja": "ブルーライン",
-   "ko": "블루 라인",
-   "zh-Hans": "蓝线",
-   "pt-BR": "Linha Azul"
-  },
-  "Browse all tours": {
-   "es": "Ver todos los tours",
-   "fr": "Parcourir toutes les visites",
-   "de": "Alle Touren ansehen",
-   "ja": "すべてのツアーを見る",
-   "ko": "모든 투어 둘러보기",
-   "zh-Hans": "浏览全部导览",
-   "pt-BR": "Ver todos os tours"
-  },
-  "Choose a neighborhood or a story": {
-   "es": "Elige un barrio o una historia",
-   "fr": "Choisissez un quartier ou une histoire",
-   "de": "Wählen Sie ein Viertel oder eine Geschichte",
-   "ja": "エリアかストーリーを選ぶ",
-   "ko": "동네 또는 이야기를 선택하세요",
-   "zh-Hans": "选择一个街区或一个故事",
-   "pt-BR": "Escolha um bairro ou uma história"
-  },
-  "Continue": {
-   "es": "Continuar",
-   "fr": "Continuer",
-   "de": "Weiter",
-   "ja": "続ける",
-   "ko": "계속",
-   "zh-Hans": "继续",
-   "pt-BR": "Continuar"
-  },
-  "Continue tour": {
-   "es": "Continuar tour",
-   "fr": "Reprendre la visite",
-   "de": "Tour fortsetzen",
-   "ja": "ツアーを続ける",
-   "ko": "투어 이어가기",
-   "zh-Hans": "继续导览",
-   "pt-BR": "Continuar tour"
-  },
-  "Couldn't load tours": {
-   "es": "No se pudieron cargar los tours",
-   "fr": "Impossible de charger les visites",
-   "de": "Touren konnten nicht geladen werden",
-   "ja": "ツアーを読み込めませんでした",
-   "ko": "투어를 불러오지 못했습니다",
-   "zh-Hans": "无法加载导览",
-   "pt-BR": "Não foi possível carregar os tours"
-  },
-  "Couldn’t find food spots right now.": {
-   "es": "No se pudieron encontrar lugares para comer ahora.",
-   "fr": "Impossible de trouver des adresses pour le moment.",
-   "de": "Im Moment konnten keine Lokale gefunden werden.",
-   "ja": "今は食事スポットを見つけられませんでした。",
-   "ko": "지금은 식당을 찾을 수 없습니다.",
-   "zh-Hans": "暂时无法找到用餐地点。",
-   "pt-BR": "Não foi possível encontrar lugares para comer agora."
-  },
-  "Directions": {
-   "es": "Cómo llegar",
-   "fr": "Itinéraire",
-   "de": "Wegbeschreibung",
-   "ja": "道順",
-   "ko": "길 안내",
-   "zh-Hans": "路线",
-   "pt-BR": "Como chegar"
-  },
-  "Every stop, in tour order — route paths are approximate.": {
-   "es": "Todas las paradas, en orden del tour; los trayectos son aproximados.",
-   "fr": "Tous les arrêts, dans l’ordre de la visite ; les tracés sont approximatifs.",
-   "de": "Alle Stopps in Tourreihenfolge – die Routenverläufe sind ungefähr.",
-   "ja": "すべてのストップをツアー順に表示。ルートは目安です。",
-   "ko": "모든 정류장을 투어 순서대로 표시하며, 경로는 대략적입니다.",
-   "zh-Hans": "所有站点按导览顺序排列；路线仅供参考。",
-   "pt-BR": "Todas as paradas, na ordem do tour; os trajetos são aproximados."
-  },
-  "Every stop, in walking order.": {
-   "es": "Todas las paradas, en orden de recorrido.",
-   "fr": "Tous les arrêts, dans l’ordre de la marche.",
-   "de": "Alle Stopps in Gehreihenfolge.",
-   "ja": "すべてのストップを歩く順に表示。",
-   "ko": "모든 정류장을 걷는 순서대로.",
-   "zh-Hans": "所有站点，按步行顺序排列。",
-   "pt-BR": "Todas as paradas, na ordem do percurso."
-  },
-  "Exit: %@": {
-   "es": "Salida: %@",
-   "fr": "Sortie : %@",
-   "de": "Ausgang: %@",
-   "ja": "出口：%@",
-   "ko": "출구: %@",
-   "zh-Hans": "出口：%@",
-   "pt-BR": "Saída: %@"
-  },
-  "FREE": {
-   "es": "GRATIS",
-   "fr": "GRATUIT",
-   "de": "GRATIS",
-   "ja": "無料",
-   "ko": "무료",
-   "zh-Hans": "免费",
-   "pt-BR": "GRÁTIS"
-  },
-  "Featured": {
-   "es": "Destacado",
-   "fr": "À la une",
-   "de": "Empfohlen",
-   "ja": "注目",
-   "ko": "추천",
-   "zh-Hans": "精选",
-   "pt-BR": "Destaque"
-  },
-  "Food nearby": {
-   "es": "Comida cerca",
-   "fr": "Où manger à proximité",
-   "de": "Essen in der Nähe",
-   "ja": "近くの食事",
-   "ko": "근처 식당",
-   "zh-Hans": "附近美食",
-   "pt-BR": "Comida por perto"
-  },
-  "Forward 15 seconds": {
-   "es": "Avanzar 15 segundos",
-   "fr": "Avancer de 15 secondes",
-   "de": "15 Sekunden vor",
-   "ja": "15秒進む",
-   "ko": "15초 앞으로",
-   "zh-Hans": "快进15秒",
-   "pt-BR": "Avançar 15 segundos"
-  },
-  "Free": {
-   "es": "Gratis",
-   "fr": "Gratuit",
-   "de": "Gratis",
-   "ja": "無料",
-   "ko": "무료",
-   "zh-Hans": "免费",
-   "pt-BR": "Grátis"
-  },
-  "From %@ station": {
-   "es": "Desde la estación %@",
-   "fr": "Depuis la station %@",
-   "de": "Von der Station %@",
-   "ja": "%@駅から",
-   "ko": "%@역에서",
-   "zh-Hans": "从%@站出发",
-   "pt-BR": "Da estação %@"
-  },
-  "Good to know": {
-   "es": "Bueno saber",
-   "fr": "Bon à savoir",
-   "de": "Gut zu wissen",
-   "ja": "知っておくと便利",
-   "ko": "알아두면 좋아요",
-   "zh-Hans": "实用提示",
-   "pt-BR": "Bom saber"
-  },
-  "Green Line": {
-   "es": "Línea Verde",
-   "fr": "Ligne verte",
-   "de": "Grüne Linie",
-   "ja": "グリーンライン",
-   "ko": "그린 라인",
-   "zh-Hans": "绿线",
-   "pt-BR": "Linha Verde"
-  },
-  "Help & FAQ": {
-   "es": "Ayuda y preguntas frecuentes",
-   "fr": "Aide et FAQ",
-   "de": "Hilfe & FAQ",
-   "ja": "ヘルプ＆FAQ",
-   "ko": "도움말 및 FAQ",
-   "zh-Hans": "帮助与常见问题",
-   "pt-BR": "Ajuda e perguntas frequentes"
-  },
-  "Historic speeches": {
-   "es": "Discursos históricos",
-   "fr": "Discours historiques",
-   "de": "Historische Reden",
-   "ja": "歴史的な演説",
-   "ko": "역사적 연설",
-   "zh-Hans": "历史演讲",
-   "pt-BR": "Discursos históricos"
-  },
-  "Hours, tickets and entry rules change. Check the official site before you go.": {
-   "es": "Los horarios, las entradas y las normas de acceso cambian. Consulta el sitio oficial antes de ir.",
-   "fr": "Les horaires, les billets et les règles d'accès changent. Consultez le site officiel avant d'y aller.",
-   "de": "Öffnungszeiten, Tickets und Einlassregeln ändern sich. Prüfe vor dem Besuch die offizielle Website.",
-   "ja": "開館時間、チケット、入場ルールは変わることがあります。お出かけの前に公式サイトをご確認ください。",
-   "ko": "운영 시간, 티켓, 입장 규정은 바뀔 수 있습니다. 방문하기 전에 공식 웹사이트를 확인하세요.",
-   "zh-Hans": "开放时间、门票和入场规定可能会变动。出发前请查看官方网站。",
-   "pt-BR": "Horários, ingressos e regras de entrada mudam. Confira o site oficial antes de ir."
-  },
-  "Inside": {
-   "es": "Dentro",
-   "fr": "À l’intérieur",
-   "de": "Im Inneren",
-   "ja": "館内",
-   "ko": "내부",
-   "zh-Hans": "内部",
-   "pt-BR": "Por dentro"
-  },
-  "Language": {
-   "es": "Idioma",
-   "fr": "Langue",
-   "de": "Sprache",
-   "ja": "言語",
-   "ko": "언어",
-   "zh-Hans": "语言",
-   "pt-BR": "Idioma"
-  },
-  "Listen": {
-   "es": "Escuchar",
-   "fr": "Écouter",
-   "de": "Anhören",
-   "ja": "聴く",
-   "ko": "듣기",
-   "zh-Hans": "收听",
-   "pt-BR": "Ouvir"
-  },
-  "Location": {
-   "es": "Ubicación",
-   "fr": "Localisation",
-   "de": "Standort",
-   "ja": "位置情報",
-   "ko": "위치",
-   "zh-Hans": "位置",
-   "pt-BR": "Localização"
-  },
-  "More": {
-   "es": "Más",
-   "fr": "Plus",
-   "de": "Mehr",
-   "ja": "もっと",
-   "ko": "더보기",
-   "zh-Hans": "更多",
-   "pt-BR": "Mais"
-  },
-  "Most visitors start with one walkable area or one themed story. You can always open the full catalog after that.": {
-   "es": "La mayoría de los visitantes empieza con una zona para recorrer a pie o con una historia temática. Después siempre puedes abrir el catálogo completo.",
-   "fr": "La plupart des visiteurs commencent par un quartier à parcourir à pied ou par une histoire thématique. Vous pourrez ensuite ouvrir tout le catalogue.",
-   "de": "Die meisten Besucher beginnen mit einem Viertel zu Fuß oder mit einer Themen-Geschichte. Danach können Sie jederzeit den gesamten Katalog öffnen.",
-   "ja": "多くの方は、歩いて回れる1つのエリアか、1つのテーマ別ストーリーから始めます。そのあとで全カタログをいつでも開けます。",
-   "ko": "대부분의 방문객은 걸어서 둘러볼 수 있는 한 지역이나 하나의 테마 이야기로 시작합니다. 그 후에 전체 카탈로그를 언제든 열어볼 수 있습니다.",
-   "zh-Hans": "大多数游客会从一个适合步行的街区或一个主题故事开始。之后您随时可以打开完整目录。",
-   "pt-BR": "A maioria dos visitantes começa com uma região para explorar a pé ou com uma história temática. Depois, você pode abrir o catálogo completo quando quiser."
-  },
-  "Nearby": {
-   "es": "Cerca",
-   "fr": "À proximité",
-   "de": "In der Nähe",
-   "ja": "近く",
-   "ko": "주변",
-   "zh-Hans": "附近",
-   "pt-BR": "Por perto"
-  },
-  "Next": {
-   "es": "Siguiente",
-   "fr": "Suivant",
-   "de": "Weiter",
-   "ja": "次へ",
-   "ko": "다음",
-   "zh-Hans": "下一个",
-   "pt-BR": "Próximo"
-  },
-  "Next stop": {
-   "es": "Siguiente parada",
-   "fr": "Arrêt suivant",
-   "de": "Nächster Stopp",
-   "ja": "次のストップ",
-   "ko": "다음 정류장",
-   "zh-Hans": "下一站",
-   "pt-BR": "Próxima parada"
-  },
-  "Next: %@": {
-   "es": "Siguiente: %@",
-   "fr": "Suivant : %@",
-   "de": "Weiter: %@",
-   "ja": "次: %@",
-   "ko": "다음: %@",
-   "zh-Hans": "下一站：%@",
-   "pt-BR": "Próxima: %@"
-  },
-  "No audio is available for this stop.": {
-   "es": "No hay audio disponible para esta parada.",
-   "fr": "Aucun audio n’est disponible pour cet arrêt.",
-   "de": "Für diesen Stopp ist kein Audio verfügbar.",
-   "ja": "このストップの音声はありません。",
-   "ko": "이 정류장의 오디오가 없습니다.",
-   "zh-Hans": "此站暂无音频。",
-   "pt-BR": "Não há áudio disponível para esta parada."
-  },
-  "Not set": {
-   "es": "Sin definir",
-   "fr": "Non défini",
-   "de": "Nicht festgelegt",
-   "ja": "未設定",
-   "ko": "설정 안 됨",
-   "zh-Hans": "未设置",
-   "pt-BR": "Não definido"
-  },
-  "Nothing playing": {
-   "es": "No hay nada reproduciéndose",
-   "fr": "Aucune lecture en cours",
-   "de": "Keine Wiedergabe",
-   "ja": "再生中のものはありません",
-   "ko": "재생 중인 항목 없음",
-   "zh-Hans": "暂无播放内容",
-   "pt-BR": "Nada em reprodução"
-  },
-  "Off": {
-   "es": "Desactivado",
-   "fr": "Désactivé",
-   "de": "Aus",
-   "ja": "オフ",
-   "ko": "꺼짐",
-   "zh-Hans": "关闭",
-   "pt-BR": "Desativado"
-  },
-  "Official site": {
-   "es": "Sitio oficial",
-   "fr": "Site officiel",
-   "de": "Offizielle Website",
-   "ja": "公式サイト",
-   "ko": "공식 웹사이트",
-   "zh-Hans": "官方网站",
-   "pt-BR": "Site oficial"
-  },
-  "Open Settings": {
-   "es": "Abrir Ajustes",
-   "fr": "Ouvrir les Réglages",
-   "de": "Einstellungen öffnen",
-   "ja": "設定を開く",
-   "ko": "설정 열기",
-   "zh-Hans": "打开设置",
-   "pt-BR": "Abrir Ajustes"
-  },
-  "Open in Apple Maps": {
-   "es": "Abrir en Mapas",
-   "fr": "Ouvrir dans Plans",
-   "de": "In Karten öffnen",
-   "ja": "マップで開く",
-   "ko": "지도에서 열기",
-   "zh-Hans": "在“地图”中打开",
-   "pt-BR": "Abrir no Mapas"
-  },
-  "Opens the player": {
-   "es": "Abre el reproductor",
-   "fr": "Ouvre le lecteur",
-   "de": "Öffnet den Player",
-   "ja": "プレーヤーを開く",
-   "ko": "플레이어 열기",
-   "zh-Hans": "打开播放器",
-   "pt-BR": "Abre o player"
-  },
-  "Orange Line": {
-   "es": "Línea Naranja",
-   "fr": "Ligne orange",
-   "de": "Orange Linie",
-   "ja": "オレンジライン",
-   "ko": "오렌지 라인",
-   "zh-Hans": "橙线",
-   "pt-BR": "Linha Laranja"
-  },
-  "Owned": {
-   "es": "Comprado",
-   "fr": "Acheté",
-   "de": "Gekauft",
-   "ja": "購入済み",
-   "ko": "구매 완료",
-   "zh-Hans": "已购买",
-   "pt-BR": "Comprado"
-  },
-  "Pause": {
-   "es": "Pausa",
-   "fr": "Pause",
-   "de": "Pause",
-   "ja": "一時停止",
-   "ko": "일시정지",
-   "zh-Hans": "暂停",
-   "pt-BR": "Pausar"
-  },
-  "Pick a story": {
-   "es": "ELIGE UNA HISTORIA",
-   "fr": "CHOISIR UNE HISTOIRE",
-   "de": "EINE GESCHICHTE WÄHLEN",
-   "ja": "ストーリーを選ぶ",
-   "ko": "이야기 고르기",
-   "zh-Hans": "挑选一个故事",
-   "pt-BR": "ESCOLHA UMA HISTÓRIA"
-  },
-  "Play": {
-   "es": "Reproducir",
-   "fr": "Lire",
-   "de": "Abspielen",
-   "ja": "再生",
-   "ko": "재생",
-   "zh-Hans": "播放",
-   "pt-BR": "Reproduzir"
-  },
-  "Playback": {
-   "es": "Reproducción",
-   "fr": "Lecture",
-   "de": "Wiedergabe",
-   "ja": "再生",
-   "ko": "재생",
-   "zh-Hans": "播放",
-   "pt-BR": "Reprodução"
-  },
-  "Playback position": {
-   "es": "Posición de reproducción",
-   "fr": "Position de lecture",
-   "de": "Wiedergabeposition",
-   "ja": "再生位置",
-   "ko": "재생 위치",
-   "zh-Hans": "播放进度",
-   "pt-BR": "Posição de reprodução"
-  },
-  "Playback speed": {
-   "es": "Velocidad de reproducción",
-   "fr": "Vitesse de lecture",
-   "de": "Wiedergabegeschwindigkeit",
-   "ja": "再生速度",
-   "ko": "재생 속도",
-   "zh-Hans": "播放速度",
-   "pt-BR": "Velocidade de reprodução"
-  },
-  "Prev": {
-   "es": "Anterior",
-   "fr": "Précédent",
-   "de": "Zurück",
-   "ja": "前へ",
-   "ko": "이전",
-   "zh-Hans": "上一个",
-   "pt-BR": "Anterior"
-  },
-  "Previous stop": {
-   "es": "Parada anterior",
-   "fr": "Arrêt précédent",
-   "de": "Vorheriger Stopp",
-   "ja": "前のストップ",
-   "ko": "이전 정류장",
-   "zh-Hans": "上一站",
-   "pt-BR": "Parada anterior"
-  },
-  "Red Line": {
-   "es": "Línea Roja",
-   "fr": "Ligne rouge",
-   "de": "Rote Linie",
-   "ja": "レッドライン",
-   "ko": "레드 라인",
-   "zh-Hans": "红线",
-   "pt-BR": "Linha Vermelha"
-  },
-  "Restaurants and cafés within a short walk of this stop.": {
-   "es": "Restaurantes y cafés a poca distancia a pie de esta parada.",
-   "fr": "Restaurants et cafés à quelques pas de cet arrêt.",
-   "de": "Restaurants und Cafés in kurzer Gehentfernung von diesem Stopp.",
-   "ja": "このストップから歩いてすぐのレストランとカフェ。",
-   "ko": "이 정류장에서 가까운 식당과 카페.",
-   "zh-Hans": "本站步行可达的餐厅和咖啡馆。",
-   "pt-BR": "Restaurantes e cafés a uma curta caminhada desta parada."
-  },
-  "Room by room inside museums": {
-   "es": "Sala por sala dentro de los museos",
-   "fr": "Salle par salle dans les musées",
-   "de": "Raum für Raum in den Museen",
-   "ja": "博物館内を展示室ごとに案内",
-   "ko": "박물관 안을 전시실별로 안내",
-   "zh-Hans": "博物馆内逐间展厅讲解",
-   "pt-BR": "Sala por sala dentro dos museus"
-  },
-  "Self-guided · 8 languages · first stop free": {
-   "es": "AUTOGUIADO · 8 IDIOMAS · PRIMERA PARADA GRATIS",
-   "fr": "EN AUTONOMIE · 8 LANGUES · PREMIER ARRÊT GRATUIT",
-   "de": "SELBSTGEFÜHRT · 8 SPRACHEN · ERSTER STOPP KOSTENLOS",
-   "ja": "セルフガイド · 8言語 · 最初のストップは無料",
-   "ko": "셀프 가이드 · 8개 언어 · 첫 정류장 무료",
-   "zh-Hans": "自助导览 · 8 种语言 · 第一站免费",
-   "pt-BR": "AUTOGUIADO · 8 IDIOMAS · PRIMEIRA PARADA GRÁTIS"
-  },
-  "Show all %lld area walks": {
-   "es": "Ver los %lld paseos por zonas",
-   "fr": "Voir les %lld balades par quartier",
-   "de": "Alle %lld Viertel-Spaziergänge anzeigen",
-   "ja": "%lld件のエリア散策をすべて表示",
-   "ko": "지역 워킹 투어 %lld개 모두 보기",
-   "zh-Hans": "显示全部 %lld 条街区步行路线",
-   "pt-BR": "Ver todos os %lld passeios por região"
-  },
-  "Show all %lld themed tours": {
-   "es": "Ver los %lld tours temáticos",
-   "fr": "Voir les %lld visites thématiques",
-   "de": "Alle %lld Themen-Touren anzeigen",
-   "ja": "%lld件のテーマ別ツアーをすべて表示",
-   "ko": "테마 투어 %lld개 모두 보기",
-   "zh-Hans": "显示全部 %lld 个主题导览",
-   "pt-BR": "Ver todos os %lld tours temáticos"
-  },
-  "Show fewer area walks": {
-   "es": "Ver menos paseos por zonas",
-   "fr": "Voir moins de balades par quartier",
-   "de": "Weniger Viertel-Spaziergänge anzeigen",
-   "ja": "エリア散策の表示を減らす",
-   "ko": "지역 워킹 투어 줄여 보기",
-   "zh-Hans": "收起街区步行路线",
-   "pt-BR": "Ver menos passeios por região"
-  },
-  "Show fewer themed tours": {
-   "es": "Ver menos tours temáticos",
-   "fr": "Voir moins de visites thématiques",
-   "de": "Weniger Themen-Touren anzeigen",
-   "ja": "テーマ別ツアーの表示を減らす",
-   "ko": "테마 투어 줄여 보기",
-   "zh-Hans": "收起主题导览",
-   "pt-BR": "Ver menos tours temáticos"
-  },
-  "Show food nearby": {
-   "es": "Mostrar comida cerca",
-   "fr": "Afficher les adresses proches",
-   "de": "Essen in der Nähe anzeigen",
-   "ja": "近くの食事を表示",
-   "ko": "근처 식당 보기",
-   "zh-Hans": "显示附近美食",
-   "pt-BR": "Mostrar comida por perto"
-  },
-  "Show stop": {
-   "es": "Mostrar parada",
-   "fr": "Afficher l’arrêt",
-   "de": "Stopp anzeigen",
-   "ja": "ストップを表示",
-   "ko": "정류장 보기",
-   "zh-Hans": "查看站点",
-   "pt-BR": "Mostrar parada"
-  },
-  "Silver Line": {
-   "es": "Línea Plateada",
-   "fr": "Ligne argentée",
-   "de": "Silberne Linie",
-   "ja": "シルバーライン",
-   "ko": "실버 라인",
-   "zh-Hans": "银线",
-   "pt-BR": "Linha Prata"
-  },
-  "Speed": {
-   "es": "Velocidad",
-   "fr": "Vitesse",
-   "de": "Geschwindigkeit",
-   "ja": "速度",
-   "ko": "속도",
-   "zh-Hans": "速度",
-   "pt-BR": "Velocidade"
-  },
-  "Start at a Metro stop, listen as you walk, and let us guide you inside too. In the museums, we take you room by room: the Hope Diamond, the T. rex, the flag that inspired the anthem.": {
-   "es": "Empieza en una parada de Metro, escucha mientras caminas y deja que te guiemos también por dentro. En los museos te llevamos sala por sala: el diamante Hope, el T. rex, la bandera que inspiró el himno.",
-   "fr": "Partez d'une station de métro, écoutez en marchant, et laissez-nous vous guider aussi à l'intérieur. Dans les musées, nous vous emmenons salle par salle : le diamant Hope, le T. rex, le drapeau qui a inspiré l'hymne.",
-   "de": "Starten Sie an einer Metrostation, hören Sie beim Gehen zu und lassen Sie sich auch drinnen führen. In den Museen nehmen wir Sie Raum für Raum mit: der Hope-Diamant, der T. rex, die Flagge, die die Hymne inspirierte.",
-   "ja": "地下鉄の駅からスタートして、歩きながら聞き、館内でもご案内します。博物館では展示室ごとにご案内します。ホープダイヤモンド、ティラノサウルス、国歌の着想を与えた旗。",
-   "ko": "지하철역에서 출발해 걸으며 듣고, 실내에서도 안내를 받아 보세요. 박물관에서는 전시실마다 안내합니다. 호프 다이아몬드, 티라노사우루스, 국가에 영감을 준 깃발까지.",
-   "zh-Hans": "从地铁站出发，边走边听，进到馆内我们也带你逛。在博物馆里，我们带你一间展厅一间展厅地看：希望之钻、霸王龙、激发国歌灵感的那面旗。",
-   "pt-BR": "Comece numa estação de metrô, ouça enquanto caminha e deixe a gente guiar você também lá dentro. Nos museus, levamos você sala por sala: o diamante Hope, o T. rex, a bandeira que inspirou o hino."
-  },
-  "Start free": {
-   "es": "Empieza gratis",
-   "fr": "Commencer gratuitement",
-   "de": "Kostenlos starten",
-   "ja": "無料で始める",
-   "ko": "무료로 시작하기",
-   "zh-Hans": "免费开始",
-   "pt-BR": "Começar grátis"
-  },
-  "Start here": {
-   "es": "Empieza aquí",
-   "fr": "Commencez ici",
-   "de": "Hier starten",
-   "ja": "ここから始めよう",
-   "ko": "여기서 시작하세요",
-   "zh-Hans": "从这里开始",
-   "pt-BR": "Comece aqui"
-  },
-  "Start tour": {
-   "es": "Empezar tour",
-   "fr": "Démarrer la visite",
-   "de": "Tour starten",
-   "ja": "ツアーを開始",
-   "ko": "투어 시작",
-   "zh-Hans": "开始导览",
-   "pt-BR": "Iniciar tour"
-  },
-  "Stop %lld of %lld": {
-   "es": "Parada %1$lld de %2$lld",
-   "fr": "Arrêt %1$lld sur %2$lld",
-   "de": "Stopp %1$lld von %2$lld",
-   "ja": "スポット %1$lld / %2$lld",
-   "ko": "스팟 %1$lld / %2$lld",
-   "zh-Hans": "第 %1$lld 站，共 %2$lld 站",
-   "pt-BR": "Parada %1$lld de %2$lld"
-  },
-  "Stop not found": {
-   "es": "Parada no encontrada",
-   "fr": "Arrêt introuvable",
-   "de": "Stopp nicht gefunden",
-   "ja": "ストップが見つかりません",
-   "ko": "정류장을 찾을 수 없습니다",
-   "zh-Hans": "未找到该站点",
-   "pt-BR": "Parada não encontrada"
-  },
-  "Stop overview": {
-   "es": "Resumen de paradas",
-   "fr": "Aperçu des arrêts",
-   "de": "Stopps im Überblick",
-   "ja": "ストップ一覧",
-   "ko": "정류장 개요",
-   "zh-Hans": "站点总览",
-   "pt-BR": "Visão geral das paradas"
-  },
-  "Text and narration": {
-   "es": "Texto y narración",
-   "fr": "Texte et narration",
-   "de": "Text und Erzählung",
-   "ja": "テキストと音声ガイド",
-   "ko": "텍스트 및 내레이션",
-   "zh-Hans": "文字与讲解",
-   "pt-BR": "Texto e narração"
-  },
-  "The first stop of every tour is free. Unlock %@ to hear every stop.": {
-   "es": "La primera parada de cada tour es gratis. Desbloquea %@ para escuchar todas las paradas.",
-   "fr": "Le premier arrêt de chaque visite est gratuit. Débloquez %@ pour écouter tous les arrêts.",
-   "de": "Der erste Stopp jeder Tour ist kostenlos. Schalten Sie %@ frei, um alle Stopps zu hören.",
-   "ja": "各ツアーの最初のストップは無料です。%@をアンロックすると、すべてのストップを聴けます。",
-   "ko": "모든 투어의 첫 정류장은 무료입니다. %@을(를) 잠금 해제하면 모든 정류장을 들을 수 있습니다.",
-   "zh-Hans": "每个导览的第一站免费。解锁“%@”即可收听全部站点。",
-   "pt-BR": "A primeira parada de cada tour é grátis. Desbloqueie %@ para ouvir todas as paradas."
-  },
-  "This stop is part of the full tour": {
-   "es": "Esta parada forma parte del tour completo",
-   "fr": "Cet arrêt fait partie de la visite complète",
-   "de": "Dieser Stopp gehört zur vollständigen Tour",
-   "ja": "このストップは完全版ツアーに含まれます",
-   "ko": "이 정류장은 전체 투어에 포함되어 있습니다",
-   "zh-Hans": "此站属于完整导览",
-   "pt-BR": "Esta parada faz parte do tour completo"
-  },
-  "Tour not found": {
-   "es": "Tour no encontrado",
-   "fr": "Visite introuvable",
-   "de": "Tour nicht gefunden",
-   "ja": "ツアーが見つかりません",
-   "ko": "투어를 찾을 수 없습니다",
-   "zh-Hans": "未找到该导览",
-   "pt-BR": "Tour não encontrado"
-  },
-  "Tours": {
-   "es": "Tours",
-   "fr": "Visites",
-   "de": "Touren",
-   "ja": "ツアー",
-   "ko": "투어",
-   "zh-Hans": "导览",
-   "pt-BR": "Passeios"
-  },
-  "Try again": {
-   "es": "Reintentar",
-   "fr": "Réessayer",
-   "de": "Erneut versuchen",
-   "ja": "もう一度試す",
-   "ko": "다시 시도",
-   "zh-Hans": "重试",
-   "pt-BR": "Tentar de novo"
-  },
-  "Turn on Location in Settings to see stops near you.": {
-   "es": "Activa la ubicación en Ajustes para ver las paradas cercanas.",
-   "fr": "Activez la localisation dans les Réglages pour voir les arrêts à proximité.",
-   "de": "Aktivieren Sie die Ortungsdienste in den Einstellungen, um Stopps in Ihrer Nähe zu sehen.",
-   "ja": "近くのストップを表示するには、設定で位置情報をオンにしてください。",
-   "ko": "주변 정류장을 보려면 설정에서 위치를 켜 주세요.",
-   "zh-Hans": "请在“设置”中开启定位，以查看附近的站点。",
-   "pt-BR": "Ative a localização em Ajustes para ver as paradas por perto."
-  },
-  "Turn-by-turn": {
-   "es": "Paso a paso",
-   "fr": "Pas à pas",
-   "de": "Schritt für Schritt",
-   "ja": "ターンバイターン",
-   "ko": "턴바이턴 안내",
-   "zh-Hans": "逐向导航",
-   "pt-BR": "Passo a passo"
-  },
-  "Turn-by-turn Metro": {
-   "es": "Metro paso a paso",
-   "fr": "Métro étape par étape",
-   "de": "Metro Schritt für Schritt",
-   "ja": "メトロを一歩ずつ案内",
-   "ko": "메트로 단계별 안내",
-   "zh-Hans": "地铁逐步指引",
-   "pt-BR": "Metrô passo a passo"
-  },
-  "Version": {
-   "es": "Versión",
-   "fr": "Version",
-   "de": "Version",
-   "ja": "バージョン",
-   "ko": "버전",
-   "zh-Hans": "版本",
-   "pt-BR": "Versão"
-  },
-  "Walk one area": {
-   "es": "RECORRE UNA ZONA",
-   "fr": "PARCOURIR UN QUARTIER",
-   "de": "EIN VIERTEL ERLAUFEN",
-   "ja": "エリアを歩く",
-   "ko": "한 지역 걷기",
-   "zh-Hans": "步行一个街区",
-   "pt-BR": "CAMINHE POR UMA REGIÃO"
-  },
-  "Walking directions aren't available right now.": {
-   "es": "Las indicaciones a pie no están disponibles ahora.",
-   "fr": "Les itinéraires à pied ne sont pas disponibles pour le moment.",
-   "de": "Wegbeschreibungen zu Fuß sind derzeit nicht verfügbar.",
-   "ja": "現在、徒歩ルートを取得できません。",
-   "ko": "지금은 도보 길 안내를 이용할 수 없습니다.",
-   "zh-Hans": "暂时无法获取步行路线。",
-   "pt-BR": "As direções a pé não estão disponíveis no momento."
-  },
-  "Walking times are estimates; each stop shows a live route from Apple Maps.": {
-   "es": "Los tiempos a pie son estimaciones; cada parada muestra una ruta actualizada de Mapas.",
-   "fr": "Les durées de marche sont estimées ; chaque arrêt affiche un itinéraire en direct de Plans.",
-   "de": "Gehzeiten sind Schätzungen; bei jedem Stopp wird eine aktuelle Route aus Karten angezeigt.",
-   "ja": "徒歩時間は目安です。各ストップではマップのリアルタイムのルートを表示します。",
-   "ko": "도보 시간은 예상치이며, 각 정류장에서 지도의 실시간 경로를 확인할 수 있습니다.",
-   "zh-Hans": "步行时间仅为估算；每个站点都会显示“地图”提供的实时路线。",
-   "pt-BR": "Os tempos a pé são estimativas; cada parada mostra uma rota em tempo real do Mapas."
-  },
-  "Washington DC self-guided audio tours, walkable and accessible by Metro": {
-   "es": "Tours autoguiados en audio por Washington DC, recorribles a pie y accesibles en Metro",
-   "fr": "Visites audio autoguidées de Washington DC, à pied et accessibles en métro",
-   "de": "Selbstgeführte Audio-Touren durch Washington DC – zu Fuß erkundbar und mit der Metro erreichbar",
-   "ja": "ワシントンDCのセルフガイド音声ツアー — 徒歩で巡れて地下鉄でアクセス可能",
-   "ko": "워싱턴 DC 셀프 가이드 오디오 투어 — 도보로 즐기고 메트로로 편하게",
-   "zh-Hans": "华盛顿 DC 自助语音导览 — 可步行游览，地铁直达",
-   "pt-BR": "Passeios em áudio autoguiados por Washington DC, a pé e acessíveis de metrô"
-  },
-  "While using the app": {
-   "es": "Al usar la app",
-   "fr": "Pendant l’utilisation",
-   "de": "Beim Verwenden der App",
-   "ja": "App使用中",
-   "ko": "앱 사용 중",
-   "zh-Hans": "使用应用时",
-   "pt-BR": "Ao usar o app"
-  },
-  "With “Always” location, your phone tells you when you reach the next stop even with the screen off. Your location never leaves your device.": {
-   "es": "Con la ubicación «Siempre», tu teléfono te avisa al llegar a la siguiente parada aunque la pantalla esté apagada. Tu ubicación nunca sale de tu dispositivo.",
-   "fr": "Avec la localisation « Toujours », votre téléphone vous prévient à l’arrivée au prochain arrêt, même écran éteint. Votre position ne quitte jamais votre appareil.",
-   "de": "Mit dem Standortzugriff „Immer“ benachrichtigt Sie Ihr Telefon, sobald Sie den nächsten Stopp erreichen – auch bei ausgeschaltetem Bildschirm. Ihr Standort verlässt nie Ihr Gerät.",
-   "ja": "位置情報を「常に」にすると、画面がオフでも次のストップに着いたときに通知します。位置情報がデバイスの外に出ることはありません。",
-   "ko": "위치를 ‘항상’으로 설정하면 화면이 꺼져 있어도 다음 정류장에 도착했을 때 알려 드립니다. 위치 정보는 기기 밖으로 나가지 않습니다.",
-   "zh-Hans": "将定位设为“始终”后，即使屏幕关闭，到达下一站时手机也会提醒您。您的位置信息不会离开设备。",
-   "pt-BR": "Com a localização “Sempre”, seu telefone avisa quando você chega à próxima parada, mesmo com a tela apagada. Sua localização nunca sai do seu dispositivo."
-  },
-  "Yellow Line": {
-   "es": "Línea Amarilla",
-   "fr": "Ligne jaune",
-   "de": "Gelbe Linie",
-   "ja": "イエローライン",
-   "ko": "옐로 라인",
-   "zh-Hans": "黄线",
-   "pt-BR": "Linha Amarela"
-  },
-  "You've arrived": {
-   "es": "Has llegado",
-   "fr": "Vous êtes arrivé",
-   "de": "Sie sind angekommen",
-   "ja": "到着しました",
-   "ko": "도착했습니다",
-   "zh-Hans": "您已到达",
-   "pt-BR": "Você chegou"
-  },
-  "Unlock tours": {
-   "es": "Desbloquear tours",
-   "fr": "Débloquer les visites",
-   "de": "Touren freischalten",
-   "ja": "ツアーを解放",
-   "ko": "투어 잠금 해제",
-   "zh-Hans": "解锁导览",
-   "pt-BR": "Desbloquear tours"
-  },
-  "One-time purchase": {
-   "es": "Compra única",
-   "fr": "Achat unique",
-   "de": "Einmalkauf",
-   "ja": "1回払いの購入",
-   "ko": "일회성 구매",
-   "zh-Hans": "一次性购买",
-   "pt-BR": "Compra única"
-  },
-  "The first stop of every tour is free. Buy once to hear every stop, with no subscription.": {
-   "es": "La primera parada de cada tour es gratis. Compra una vez para escuchar todas las paradas, sin suscripción.",
-   "fr": "Le premier arrêt de chaque visite est gratuit. Achetez une fois pour écouter tous les arrêts, sans abonnement.",
-   "de": "Die erste Station jeder Tour ist kostenlos. Einmal kaufen, alle Stationen hören – ohne Abo.",
-   "ja": "各ツアーの最初のスポットは無料です。一度購入すれば、サブスクなしですべてのスポットを聴けます。",
-   "ko": "모든 투어의 첫 번째 장소는 무료입니다. 한 번 구매하면 구독 없이 모든 장소를 들을 수 있습니다.",
-   "zh-Hans": "每条导览的第一站免费。一次购买即可收听所有站点，无需订阅。",
-   "pt-BR": "A primeira parada de cada tour é grátis. Compre uma vez para ouvir todas as paradas, sem assinatura."
-  },
-  "Prices are unavailable right now. Check your connection and try again.": {
-   "es": "Los precios no están disponibles ahora. Comprueba tu conexión e inténtalo de nuevo.",
-   "fr": "Les prix ne sont pas disponibles pour le moment. Vérifiez votre connexion et réessayez.",
-   "de": "Die Preise sind gerade nicht verfügbar. Prüfe deine Verbindung und versuche es erneut.",
-   "ja": "現在、価格を取得できません。接続を確認して、もう一度お試しください。",
-   "ko": "지금은 가격을 불러올 수 없습니다. 연결을 확인하고 다시 시도하세요.",
-   "zh-Hans": "目前无法获取价格。请检查网络连接后重试。",
-   "pt-BR": "Os preços não estão disponíveis agora. Verifique sua conexão e tente novamente."
-  },
-  "The purchase didn’t go through. Please try again.": {
-   "es": "La compra no se completó. Inténtalo de nuevo.",
-   "fr": "L’achat n’a pas abouti. Veuillez réessayer.",
-   "de": "Der Kauf wurde nicht abgeschlossen. Bitte versuche es erneut.",
-   "ja": "購入を完了できませんでした。もう一度お試しください。",
-   "ko": "구매가 완료되지 않았습니다. 다시 시도하세요.",
-   "zh-Hans": "购买未能完成。请重试。",
-   "pt-BR": "A compra não foi concluída. Tente novamente."
-  },
-  "The App Store couldn’t verify this purchase.": {
-   "es": "App Store no pudo verificar esta compra.",
-   "fr": "L’App Store n’a pas pu vérifier cet achat.",
-   "de": "Der App Store konnte diesen Kauf nicht überprüfen.",
-   "ja": "App Storeでこの購入を確認できませんでした。",
-   "ko": "App Store에서 이 구매를 확인할 수 없습니다.",
-   "zh-Hans": "App Store 无法验证此次购买。",
-   "pt-BR": "A App Store não conseguiu verificar esta compra."
-  },
-  "Couldn’t restore purchases. Check your connection and try again.": {
-   "es": "No se pudieron restaurar las compras. Comprueba tu conexión e inténtalo de nuevo.",
-   "fr": "Impossible de restaurer les achats. Vérifiez votre connexion et réessayez.",
-   "de": "Käufe konnten nicht wiederhergestellt werden. Prüfe deine Verbindung und versuche es erneut.",
-   "ja": "購入を復元できませんでした。接続を確認して、もう一度お試しください。",
-   "ko": "구매 항목을 복원할 수 없습니다. 연결을 확인하고 다시 시도하세요.",
-   "zh-Hans": "无法恢复购买。请检查网络连接后重试。",
-   "pt-BR": "Não foi possível restaurar as compras. Verifique sua conexão e tente novamente."
-  },
-  "Purchases are turned off on this device.": {
-   "es": "Las compras están desactivadas en este dispositivo.",
-   "fr": "Les achats sont désactivés sur cet appareil.",
-   "de": "Käufe sind auf diesem Gerät deaktiviert.",
-   "ja": "このデバイスでは購入が無効になっています。",
-   "ko": "이 기기에서는 구매가 비활성화되어 있습니다.",
-   "zh-Hans": "此设备已关闭购买功能。",
-   "pt-BR": "As compras estão desativadas neste dispositivo."
-  },
-  "Thanks! Your purchase is unlocked.": {
-   "es": "¡Gracias! Tu compra está desbloqueada.",
-   "fr": "Merci ! Votre achat est débloqué.",
-   "de": "Danke! Dein Kauf ist freigeschaltet.",
-   "ja": "ありがとうございます！購入した内容が解放されました。",
-   "ko": "감사합니다! 구매한 항목이 잠금 해제되었습니다.",
-   "zh-Hans": "谢谢！您购买的内容已解锁。",
-   "pt-BR": "Obrigado! Sua compra foi desbloqueada."
-  },
-  "Your purchase is waiting for approval. It unlocks automatically once approved.": {
-   "es": "Tu compra está pendiente de aprobación. Se desbloqueará automáticamente cuando se apruebe.",
-   "fr": "Votre achat est en attente d’approbation. Il sera débloqué automatiquement une fois approuvé.",
-   "de": "Dein Kauf wartet auf Genehmigung. Er wird automatisch freigeschaltet, sobald er genehmigt ist.",
-   "ja": "購入は承認待ちです。承認されると自動的に解放されます。",
-   "ko": "구매가 승인을 기다리고 있습니다. 승인되면 자동으로 잠금 해제됩니다.",
-   "zh-Hans": "您的购买正在等待批准，批准后将自动解锁。",
-   "pt-BR": "Sua compra está aguardando aprovação. Ela será desbloqueada automaticamente quando for aprovada."
-  },
-  "Purchases restored.": {
-   "es": "Compras restauradas.",
-   "fr": "Achats restaurés.",
-   "de": "Käufe wiederhergestellt.",
-   "ja": "購入を復元しました。",
-   "ko": "구매 항목이 복원되었습니다.",
-   "zh-Hans": "购买已恢复。",
-   "pt-BR": "Compras restauradas."
-  },
-  "No earlier purchases were found for this Apple Account.": {
-   "es": "No se encontraron compras anteriores para esta cuenta de Apple.",
-   "fr": "Aucun achat antérieur n’a été trouvé pour ce compte Apple.",
-   "de": "Für diesen Apple-Account wurden keine früheren Käufe gefunden.",
-   "ja": "この Apple アカウントでは過去の購入が見つかりませんでした。",
-   "ko": "이 Apple 계정에서 이전 구매 내역을 찾을 수 없습니다.",
-   "zh-Hans": "未找到此 Apple 账户的过往购买记录。",
-   "pt-BR": "Nenhuma compra anterior foi encontrada para esta conta Apple."
-  },
-  "Loading prices…": {
-   "es": "Cargando precios…",
-   "fr": "Chargement des prix…",
-   "de": "Preise werden geladen…",
-   "ja": "価格を読み込み中…",
-   "ko": "가격을 불러오는 중…",
-   "zh-Hans": "正在加载价格…",
-   "pt-BR": "Carregando preços…"
-  },
-  "This tour": {
-   "es": "Este tour",
-   "fr": "Cette visite",
-   "de": "Diese Tour",
-   "ja": "このツアー",
-   "ko": "이 투어",
-   "zh-Hans": "此导览",
-   "pt-BR": "Este tour"
-  },
-  "Starter bundle": {
-   "es": "Pack inicial",
-   "fr": "Pack de démarrage",
-   "de": "Starterpaket",
-   "ja": "スターターバンドル",
-   "ko": "스타터 번들",
-   "zh-Hans": "入门套装",
-   "pt-BR": "Pacote inicial"
-  },
-  "Includes %@": {
-   "es": "Incluye %@",
-   "fr": "Comprend %@",
-   "de": "Enthält %@",
-   "ja": "含まれるもの：%@",
-   "ko": "포함: %@",
-   "zh-Hans": "包含：%@",
-   "pt-BR": "Inclui %@"
-  },
-  "All-access pass": {
-   "es": "Pase de acceso total",
-   "fr": "Pass accès illimité",
-   "de": "Alle-Touren-Pass",
-   "ja": "全ツアーパス",
-   "ko": "전체 이용권",
-   "zh-Hans": "全部导览通行证",
-   "pt-BR": "Passe de acesso total"
-  },
-  "Every paid tour, including tours added later.": {
-   "es": "Todos los tours de pago, incluidos los que se añadan más adelante.",
-   "fr": "Toutes les visites payantes, y compris celles ajoutées plus tard.",
-   "de": "Alle kostenpflichtigen Touren, auch später hinzugefügte.",
-   "ja": "すべての有料ツアー（今後追加されるものを含む）。",
-   "ko": "모든 유료 투어, 이후 추가되는 투어 포함.",
-   "zh-Hans": "所有付费导览，包括日后新增的导览。",
-   "pt-BR": "Todos os tours pagos, inclusive os adicionados no futuro."
-  },
-  "Best value": {
-   "es": "Mejor valor",
-   "fr": "Meilleure offre",
-   "de": "Bestes Angebot",
-   "ja": "いちばんお得",
-   "ko": "최고의 가치",
-   "zh-Hans": "超值之选",
-   "pt-BR": "Melhor custo-benefício"
-  },
-  "Buy": {
-   "es": "Comprar",
-   "fr": "Acheter",
-   "de": "Kaufen",
-   "ja": "購入",
-   "ko": "구매",
-   "zh-Hans": "购买",
-   "pt-BR": "Comprar"
-  },
-  "Restore Purchases": {
-   "es": "Restaurar compras",
-   "fr": "Restaurer les achats",
-   "de": "Käufe wiederherstellen",
-   "ja": "購入を復元",
-   "ko": "구매 복원",
-   "zh-Hans": "恢复购买",
-   "pt-BR": "Restaurar compras"
-  },
-  "These are one-time purchases, not subscriptions. You pay once and there are no recurring charges.": {
-   "es": "Son compras únicas, no suscripciones. Pagas una vez y no hay cargos recurrentes.",
-   "fr": "Ce sont des achats uniques, pas des abonnements. Vous payez une seule fois, sans frais récurrents.",
-   "de": "Dies sind Einmalkäufe, keine Abos. Du zahlst einmal, es fallen keine wiederkehrenden Kosten an.",
-   "ja": "これらは1回払いの購入であり、サブスクリプションではありません。お支払いは一度だけで、継続課金はありません。",
-   "ko": "구독이 아닌 일회성 구매입니다. 한 번만 결제하며 반복 결제는 없습니다.",
-   "zh-Hans": "这些是一次性购买，不是订阅。只需支付一次，不会产生续费。",
-   "pt-BR": "São compras únicas, não assinaturas. Você paga uma vez e não há cobranças recorrentes."
-  },
-  "Purchases are charged to your Apple Account and can be restored on any device signed in to it.": {
-   "es": "Las compras se cargan a tu cuenta de Apple y se pueden restaurar en cualquier dispositivo con tu sesión iniciada.",
-   "fr": "Les achats sont facturés à votre compte Apple et peuvent être restaurés sur tout appareil connecté à celui-ci.",
-   "de": "Käufe werden deinem Apple-Account belastet und lassen sich auf jedem Gerät wiederherstellen, auf dem du angemeldet bist.",
-   "ja": "購入代金は Apple アカウントに請求され、同じアカウントでサインインしている任意のデバイスで復元できます。",
-   "ko": "구매 금액은 Apple 계정으로 청구되며, 같은 계정으로 로그인한 모든 기기에서 복원할 수 있습니다.",
-   "zh-Hans": "购买费用将计入您的 Apple 账户，并可在任何登录该账户的设备上恢复。",
-   "pt-BR": "As compras são cobradas na sua conta Apple e podem ser restauradas em qualquer dispositivo conectado a ela."
-  },
-  "Terms of Use": {
-   "es": "Términos de uso",
-   "fr": "Conditions d’utilisation",
-   "de": "Nutzungsbedingungen",
-   "ja": "利用規約",
-   "ko": "이용 약관",
-   "zh-Hans": "使用条款",
-   "pt-BR": "Termos de Uso"
-  },
-  "Privacy Policy": {
-   "es": "Política de privacidad",
-   "fr": "Politique de confidentialité",
-   "de": "Datenschutzerklärung",
-   "ja": "プライバシーポリシー",
-   "ko": "개인정보 처리방침",
-   "zh-Hans": "隐私政策",
-   "pt-BR": "Política de Privacidade"
-  },
-  "Terms & Privacy": {
-   "es": "Términos y privacidad",
-   "fr": "Conditions et confidentialité",
-   "de": "Nutzungsbedingungen & Datenschutz",
-   "ja": "利用規約とプライバシー",
-   "ko": "약관 및 개인정보",
-   "zh-Hans": "条款与隐私",
-   "pt-BR": "Termos e privacidade"
-  },
-  "Close": {
-   "es": "Cerrar",
-   "fr": "Fermer",
-   "de": "Schließen",
-   "ja": "閉じる",
-   "ko": "닫기",
-   "zh-Hans": "关闭",
-   "pt-BR": "Fechar"
-  },
-  "Unlock this tour": {
-   "es": "Desbloquear este tour",
-   "fr": "Débloquer cette visite",
-   "de": "Diese Tour freischalten",
-   "ja": "このツアーを解放",
-   "ko": "이 투어 잠금 해제",
-   "zh-Hans": "解锁此导览",
-   "pt-BR": "Desbloquear este tour"
-  },
-  "Unlock all stops": {
-   "es": "Desbloquear todas las paradas",
-   "fr": "Débloquer tous les arrêts",
-   "de": "Alle Stationen freischalten",
-   "ja": "すべてのスポットを解放",
-   "ko": "모든 장소 잠금 해제",
-   "zh-Hans": "解锁所有站点",
-   "pt-BR": "Desbloquear todas as paradas"
-  },
-  "Purchases": {
-   "es": "Compras",
-   "fr": "Achats",
-   "de": "Käufe",
-   "ja": "購入",
-   "ko": "구매",
-   "zh-Hans": "购买",
-   "pt-BR": "Compras"
-  },
-  "One-time purchases, not subscriptions. Restore them on any device signed in to your Apple Account.": {
-   "es": "Compras únicas, no suscripciones. Restáuralas en cualquier dispositivo con tu cuenta de Apple.",
-   "fr": "Achats uniques, pas d’abonnement. Restaurez-les sur tout appareil connecté à votre compte Apple.",
-   "de": "Einmalkäufe, keine Abos. Stelle sie auf jedem Gerät wieder her, auf dem du mit deinem Apple-Account angemeldet bist.",
-   "ja": "1回払いの購入で、サブスクリプションではありません。Apple アカウントでサインインしたデバイスで復元できます。",
-   "ko": "구독이 아닌 일회성 구매입니다. Apple 계정으로 로그인한 모든 기기에서 복원할 수 있습니다.",
-   "zh-Hans": "一次性购买，非订阅。可在任何登录您 Apple 账户的设备上恢复。",
-   "pt-BR": "Compras únicas, não assinaturas. Restaure-as em qualquer dispositivo conectado à sua conta Apple."
-  },
-  "%lld tours unlocked": {
-   "es": "%lld tours desbloqueados",
-   "fr": "%lld visites débloquées",
-   "de": "%lld Touren freigeschaltet",
-   "ja": "%lld件のツアーをアンロック済み",
-   "ko": "투어 %lld개 잠금 해제됨",
-   "zh-Hans": "已解锁%lld个导览",
-   "pt-BR": "%lld passeios desbloqueados"
-  },
-  "1 tour unlocked": {
-   "es": "1 tour desbloqueado",
-   "fr": "1 visite débloquée",
-   "de": "1 Tour freigeschaltet",
-   "ja": "1件のツアーをアンロック済み",
-   "ko": "투어 1개 잠금 해제됨",
-   "zh-Hans": "已解锁1个导览",
-   "pt-BR": "1 passeio desbloqueado"
-  },
-  "6-digit code": {
-   "es": "Código de 6 dígitos",
-   "fr": "Code à 6 chiffres",
-   "de": "6-stelliger Code",
-   "ja": "6桁のコード",
-   "ko": "6자리 코드",
-   "zh-Hans": "6位验证码",
-   "pt-BR": "Código de 6 dígitos"
-  },
-  "All tours unlocked": {
-   "es": "Todos los tours desbloqueados",
-   "fr": "Toutes les visites sont débloquées",
-   "de": "Alle Touren freigeschaltet",
-   "ja": "すべてのツアーをアンロック済み",
-   "ko": "모든 투어 잠금 해제됨",
-   "zh-Hans": "已解锁全部导览",
-   "pt-BR": "Todos os passeios desbloqueados"
-  },
-  "Bought on the website? Restore with your email": {
-   "es": "¿Compraste en la web? Restaura con tu correo",
-   "fr": "Acheté sur le site ? Restaurez avec votre e-mail",
-   "de": "Auf der Website gekauft? Mit deiner E-Mail wiederherstellen",
-   "ja": "ウェブサイトで購入しましたか？メールアドレスで復元",
-   "ko": "웹사이트에서 구매하셨나요? 이메일로 복원",
-   "zh-Hans": "在网站购买过？用邮箱恢复",
-   "pt-BR": "Comprou no site? Restaure com seu e-mail"
-  },
-  "Code sent. Check your inbox and spam folder.": {
-   "es": "Código enviado. Revisa tu bandeja de entrada y la carpeta de spam.",
-   "fr": "Code envoyé. Vérifiez votre boîte de réception et vos spams.",
-   "de": "Code gesendet. Prüfe dein Postfach und den Spam-Ordner.",
-   "ja": "コードを送信しました。受信トレイと迷惑メールフォルダを確認してください。",
-   "ko": "코드를 보냈습니다. 받은편지함과 스팸함을 확인하세요.",
-   "zh-Hans": "验证码已发送，请查看收件箱和垃圾邮件文件夹。",
-   "pt-BR": "Código enviado. Verifique sua caixa de entrada e a pasta de spam."
-  },
-  "Done": {
-   "es": "Listo",
-   "fr": "OK",
-   "de": "Fertig",
-   "ja": "完了",
-   "ko": "완료",
-   "zh-Hans": "完成",
-   "pt-BR": "Concluir"
-  },
-  "Email address": {
-   "es": "Correo electrónico",
-   "fr": "Adresse e-mail",
-   "de": "E-Mail-Adresse",
-   "ja": "メールアドレス",
-   "ko": "이메일 주소",
-   "zh-Hans": "邮箱地址",
-   "pt-BR": "Endereço de e-mail"
-  },
-  "Enter a valid email address.": {
-   "es": "Introduce un correo electrónico válido.",
-   "fr": "Saisissez une adresse e-mail valide.",
-   "de": "Gib eine gültige E-Mail-Adresse ein.",
-   "ja": "有効なメールアドレスを入力してください。",
-   "ko": "올바른 이메일 주소를 입력하세요.",
-   "zh-Hans": "请输入有效的邮箱地址。",
-   "pt-BR": "Digite um e-mail válido."
-  },
-  "Enter the 6-digit code we sent to %@. It expires in 10 minutes.": {
-   "es": "Introduce el código de 6 dígitos que enviamos a %@. Caduca en 10 minutos.",
-   "fr": "Saisissez le code à 6 chiffres envoyé à %@. Il expire dans 10 minutes.",
-   "de": "Gib den 6-stelligen Code ein, den wir an %@ gesendet haben. Er ist 10 Minuten gültig.",
-   "ja": "%@ に送信した6桁のコードを入力してください。有効期限は10分です。",
-   "ko": "%@(으)로 보낸 6자리 코드를 입력하세요. 10분 후 만료됩니다.",
-   "zh-Hans": "请输入发送到 %@ 的6位验证码，10分钟内有效。",
-   "pt-BR": "Digite o código de 6 dígitos enviado para %@. Ele expira em 10 minutos."
-  },
-  "Enter the email you used on dcaudiotours.com. We’ll send you a 6-digit code.": {
-   "es": "Introduce el correo que usaste en dcaudiotours.com. Te enviaremos un código de 6 dígitos.",
-   "fr": "Saisissez l’e-mail utilisé sur dcaudiotours.com. Nous vous enverrons un code à 6 chiffres.",
-   "de": "Gib die E-Mail-Adresse ein, die du auf dcaudiotours.com verwendet hast. Wir senden dir einen 6-stelligen Code.",
-   "ja": "dcaudiotours.com で使用したメールアドレスを入力してください。6桁のコードをお送りします。",
-   "ko": "dcaudiotours.com에서 사용한 이메일을 입력하세요. 6자리 코드를 보내 드립니다.",
-   "zh-Hans": "请输入您在 dcaudiotours.com 使用的邮箱，我们会发送一个6位验证码。",
-   "pt-BR": "Digite o e-mail que você usou no dcaudiotours.com. Enviaremos um código de 6 dígitos."
-  },
-  "No purchases were found for this email. Make sure it’s the one you used at checkout.": {
-   "es": "No se encontraron compras con este correo. Asegúrate de que sea el que usaste al pagar.",
-   "fr": "Aucun achat trouvé pour cet e-mail. Vérifiez qu’il s’agit de celui utilisé lors du paiement.",
-   "de": "Für diese E-Mail-Adresse wurden keine Käufe gefunden. Prüfe, ob es die Adresse ist, die du beim Bezahlen verwendet hast.",
-   "ja": "このメールアドレスでの購入は見つかりませんでした。決済時に使用したメールアドレスか確認してください。",
-   "ko": "이 이메일로 구매 내역을 찾을 수 없습니다. 결제 시 사용한 이메일인지 확인하세요.",
-   "zh-Hans": "未找到与此邮箱关联的购买记录。请确认它是结账时使用的邮箱。",
-   "pt-BR": "Nenhuma compra encontrada para este e-mail. Confirme se é o que você usou no pagamento."
-  },
-  "Resend code": {
-   "es": "Reenviar código",
-   "fr": "Renvoyer le code",
-   "de": "Code erneut senden",
-   "ja": "コードを再送信",
-   "ko": "코드 다시 보내기",
-   "zh-Hans": "重新发送验证码",
-   "pt-BR": "Reenviar código"
-  },
-  "Resend code in %lld s": {
-   "es": "Reenviar código en %lld s",
-   "fr": "Renvoyer le code dans %lld s",
-   "de": "Code erneut senden in %lld s",
-   "ja": "%lld 秒後に再送信できます",
-   "ko": "%lld초 후 다시 보내기",
-   "zh-Hans": "%lld 秒后可重新发送",
-   "pt-BR": "Reenviar código em %lld s"
-  },
-  "Restore from website purchase": {
-   "es": "Restaurar compra de la web",
-   "fr": "Restaurer un achat du site web",
-   "de": "Webkauf wiederherstellen",
-   "ja": "ウェブサイトでの購入を復元",
-   "ko": "웹사이트 구매 복원",
-   "zh-Hans": "恢复网站购买",
-   "pt-BR": "Restaurar compra do site"
-  },
-  "Send code": {
-   "es": "Enviar código",
-   "fr": "Envoyer le code",
-   "de": "Code senden",
-   "ja": "コードを送信",
-   "ko": "코드 보내기",
-   "zh-Hans": "发送验证码",
-   "pt-BR": "Enviar código"
-  },
-  "Something went wrong on our side. Please try again later.": {
-   "es": "Algo salió mal por nuestra parte. Inténtalo de nuevo más tarde.",
-   "fr": "Un problème est survenu de notre côté. Réessayez plus tard.",
-   "de": "Auf unserer Seite ist etwas schiefgelaufen. Bitte versuche es später erneut.",
-   "ja": "サーバー側で問題が発生しました。しばらくしてからもう一度お試しください。",
-   "ko": "서버에 문제가 발생했습니다. 나중에 다시 시도하세요.",
-   "zh-Hans": "我们这边出了点问题，请稍后再试。",
-   "pt-BR": "Algo deu errado do nosso lado. Tente novamente mais tarde."
-  },
-  "That code is wrong or has expired. Check it or request a new one.": {
-   "es": "El código es incorrecto o ha caducado. Compruébalo o solicita uno nuevo.",
-   "fr": "Ce code est incorrect ou a expiré. Vérifiez-le ou demandez-en un nouveau.",
-   "de": "Der Code ist falsch oder abgelaufen. Prüfe ihn oder fordere einen neuen an.",
-   "ja": "コードが正しくないか、期限切れです。確認するか、新しいコードを請求してください。",
-   "ko": "코드가 올바르지 않거나 만료되었습니다. 확인하거나 새 코드를 요청하세요.",
-   "zh-Hans": "验证码错误或已过期。请检查或重新获取。",
-   "pt-BR": "O código está incorreto ou expirou. Confira ou peça um novo."
-  },
-  "Too many attempts. Please wait a few minutes and try again.": {
-   "es": "Demasiados intentos. Espera unos minutos e inténtalo de nuevo.",
-   "fr": "Trop de tentatives. Patientez quelques minutes puis réessayez.",
-   "de": "Zu viele Versuche. Bitte warte einige Minuten und versuche es erneut.",
-   "ja": "試行回数が多すぎます。数分待ってからもう一度お試しください。",
-   "ko": "시도 횟수가 너무 많습니다. 몇 분 후에 다시 시도하세요.",
-   "zh-Hans": "尝试次数过多，请等待几分钟后重试。",
-   "pt-BR": "Muitas tentativas. Aguarde alguns minutos e tente novamente."
-  },
-  "Tours unlocked": {
-   "es": "Tours desbloqueados",
-   "fr": "Visites débloquées",
-   "de": "Touren freigeschaltet",
-   "ja": "ツアーをアンロックしました",
-   "ko": "투어 잠금 해제됨",
-   "zh-Hans": "已解锁的导览",
-   "pt-BR": "Passeios desbloqueados"
-  },
-  "Unlock": {
-   "es": "Desbloquear",
-   "fr": "Débloquer",
-   "de": "Freischalten",
-   "ja": "アンロック",
-   "ko": "잠금 해제",
-   "zh-Hans": "解锁",
-   "pt-BR": "Desbloquear"
-  },
-  "Use a different email": {
-   "es": "Usar otro correo",
-   "fr": "Utiliser une autre adresse e-mail",
-   "de": "Andere E-Mail-Adresse verwenden",
-   "ja": "別のメールアドレスを使う",
-   "ko": "다른 이메일 사용",
-   "zh-Hans": "使用其他邮箱",
-   "pt-BR": "Usar outro e-mail"
-  },
-  "You appear to be offline. Check your connection and try again.": {
-   "es": "Parece que no tienes conexión. Comprueba tu conexión e inténtalo de nuevo.",
-   "fr": "Vous semblez être hors ligne. Vérifiez votre connexion et réessayez.",
-   "de": "Du bist anscheinend offline. Prüfe deine Verbindung und versuche es erneut.",
-   "ja": "オフラインのようです。接続を確認して、もう一度お試しください。",
-   "ko": "오프라인 상태인 것 같습니다. 연결을 확인하고 다시 시도하세요.",
-   "zh-Hans": "您似乎已离线。请检查网络连接后重试。",
-   "pt-BR": "Você parece estar offline. Verifique a conexão e tente novamente."
+  "languages": [
+    "en",
+    "es",
+    "fr",
+    "de",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "pt-BR"
+  ],
+  "strings": {
+    "%@ of %@": {
+      "es": "%1$@ de %2$@",
+      "fr": "%1$@ sur %2$@",
+      "de": "%1$@ von %2$@",
+      "ja": "%2$@中 %1$@",
+      "ko": "%2$@ 중 %1$@",
+      "zh-Hans": "共 %2$@，已播放 %1$@",
+      "pt-BR": "%1$@ de %2$@"
+    },
+    "%@ · about %@": {
+      "es": "%1$@ · unos %2$@",
+      "fr": "%1$@ · environ %2$@",
+      "de": "%1$@ · etwa %2$@",
+      "ja": "%1$@ · 約%2$@",
+      "ko": "%1$@ · 약 %2$@",
+      "zh-Hans": "%1$@ · 约 %2$@",
+      "pt-BR": "%1$@ · cerca de %2$@"
+    },
+    "%lld exhibits, with directions between them": {
+      "es": "%lld exhibiciones, con indicaciones entre ellas",
+      "fr": "%lld expositions, avec l’itinéraire de l’une à l’autre",
+      "de": "%lld Exponate, mit Wegbeschreibung dazwischen",
+      "ja": "展示%lld件、展示間の道順つき",
+      "ko": "전시 %lld곳, 전시 간 길 안내 포함",
+      "zh-Hans": "%lld处展品，附带展品之间的路线",
+      "pt-BR": "%lld exposições, com direções entre elas"
+    },
+    "%lld min walk from station": {
+      "es": "%lld min a pie desde la estación",
+      "fr": "%lld min à pied depuis la station",
+      "de": "%lld Min. Fußweg von der Station",
+      "ja": "駅から徒歩%lld分",
+      "ko": "역에서 도보 %lld분",
+      "zh-Hans": "距车站步行%lld分钟",
+      "pt-BR": "%lld min a pé da estação"
+    },
+    "%lld stops": {
+      "es": "%lld paradas",
+      "fr": "%lld arrêts",
+      "de": "%lld Stopps",
+      "ja": "%lldストップ",
+      "ko": "%lld개 정류장",
+      "zh-Hans": "%lld 站",
+      "pt-BR": "%lld paradas"
+    },
+    "%lld stops · %@ on foot": {
+      "es": "%1$lld paradas · %2$@ a pie",
+      "fr": "%1$lld arrêts · %2$@ à pied",
+      "de": "%1$lld Stopps · %2$@ zu Fuß",
+      "ja": "%1$lldストップ · 徒歩 %2$@",
+      "ko": "정류장 %1$lld개 · 도보 %2$@",
+      "zh-Hans": "%1$lld 站 · 步行 %2$@",
+      "pt-BR": "%1$lld paradas · %2$@ a pé"
+    },
+    "%lld stops · %lld exhibits inside · first stop free": {
+      "es": "%lld paradas · %lld exhibiciones por dentro · primera parada gratis",
+      "fr": "%lld arrêts · %lld expositions à l'intérieur · premier arrêt gratuit",
+      "de": "%lld Stopps · %lld Exponate drinnen · erster Stopp gratis",
+      "ja": "%lldストップ · 館内の展示%lld件 · 最初のストップは無料",
+      "ko": "%lld개 정류장 · 실내 전시 %lld곳 · 첫 정류장 무료",
+      "zh-Hans": "%lld个站点 · 馆内%lld处展品 · 第一站免费",
+      "pt-BR": "%lld paradas · %lld exposições por dentro · primeira parada grátis"
+    },
+    "%lld stops · first stop free": {
+      "es": "%lld paradas · primera parada gratis",
+      "fr": "%lld arrêts · premier arrêt gratuit",
+      "de": "%lld Stopps · erster Stopp gratis",
+      "ja": "%lldストップ · 最初のストップは無料",
+      "ko": "%lld개 정류장 · 첫 정류장 무료",
+      "zh-Hans": "%lld 站 · 首站免费",
+      "pt-BR": "%lld paradas · primeira parada grátis"
+    },
+    "%lld stops · free": {
+      "es": "%lld paradas · gratis",
+      "fr": "%lld arrêts · gratuit",
+      "de": "%lld Stopps · kostenlos",
+      "ja": "%lldストップ · 無料",
+      "ko": "정류장 %lld개 · 무료",
+      "zh-Hans": "%lld 站 · 免费",
+      "pt-BR": "%lld paradas · grátis"
+    },
+    "About": {
+      "es": "Acerca de",
+      "fr": "À propos",
+      "de": "Info",
+      "ja": "情報",
+      "ko": "정보",
+      "zh-Hans": "关于",
+      "pt-BR": "Sobre"
+    },
+    "About this": {
+      "es": "Sobre esto",
+      "fr": "À propos",
+      "de": "Mehr dazu",
+      "ja": "詳細",
+      "ko": "자세히",
+      "zh-Hans": "关于此处",
+      "pt-BR": "Sobre isto"
+    },
+    "Allow alerts while walking": {
+      "es": "Permitir avisos al caminar",
+      "fr": "Autoriser les alertes pendant la marche",
+      "de": "Hinweise beim Gehen erlauben",
+      "ja": "歩行中の通知を許可",
+      "ko": "걷는 동안 알림 허용",
+      "zh-Hans": "允许步行时提醒",
+      "pt-BR": "Permitir alertas durante a caminhada"
+    },
+    "Always": {
+      "es": "Siempre",
+      "fr": "Toujours",
+      "de": "Immer",
+      "ja": "常に",
+      "ko": "항상",
+      "zh-Hans": "始终",
+      "pt-BR": "Sempre"
+    },
+    "Arrival alerts": {
+      "es": "Avisos de llegada",
+      "fr": "Alertes d’arrivée",
+      "de": "Ankunftshinweise",
+      "ja": "到着通知",
+      "ko": "도착 알림",
+      "zh-Hans": "到达提醒",
+      "pt-BR": "Alertas de chegada"
+    },
+    "Audio isn't available for this stop yet.": {
+      "es": "El audio de esta parada aún no está disponible.",
+      "fr": "L’audio de cet arrêt n’est pas encore disponible.",
+      "de": "Das Audio für diesen Stopp ist noch nicht verfügbar.",
+      "ja": "このストップの音声はまだ利用できません。",
+      "ko": "이 정류장의 오디오는 아직 제공되지 않습니다.",
+      "zh-Hans": "此站音频暂未上线。",
+      "pt-BR": "O áudio desta parada ainda não está disponível."
+    },
+    "Back 15 seconds": {
+      "es": "Retroceder 15 segundos",
+      "fr": "Reculer de 15 secondes",
+      "de": "15 Sekunden zurück",
+      "ja": "15秒戻る",
+      "ko": "15초 뒤로",
+      "zh-Hans": "后退15秒",
+      "pt-BR": "Voltar 15 segundos"
+    },
+    "Before you go": {
+      "es": "Antes de ir",
+      "fr": "Avant d'y aller",
+      "de": "Vor dem Besuch",
+      "ja": "お出かけの前に",
+      "ko": "방문하기 전에",
+      "zh-Hans": "出发之前",
+      "pt-BR": "Antes de ir"
+    },
+    "Blue Line": {
+      "es": "Línea Azul",
+      "fr": "Ligne bleue",
+      "de": "Blaue Linie",
+      "ja": "ブルーライン",
+      "ko": "블루 라인",
+      "zh-Hans": "蓝线",
+      "pt-BR": "Linha Azul"
+    },
+    "Browse all tours": {
+      "es": "Ver todos los tours",
+      "fr": "Parcourir toutes les visites",
+      "de": "Alle Touren ansehen",
+      "ja": "すべてのツアーを見る",
+      "ko": "모든 투어 둘러보기",
+      "zh-Hans": "浏览全部导览",
+      "pt-BR": "Ver todos os tours"
+    },
+    "Choose a neighborhood or a story": {
+      "es": "Elige un barrio o una historia",
+      "fr": "Choisissez un quartier ou une histoire",
+      "de": "Wählen Sie ein Viertel oder eine Geschichte",
+      "ja": "エリアかストーリーを選ぶ",
+      "ko": "동네 또는 이야기를 선택하세요",
+      "zh-Hans": "选择一个街区或一个故事",
+      "pt-BR": "Escolha um bairro ou uma história"
+    },
+    "Continue": {
+      "es": "Continuar",
+      "fr": "Continuer",
+      "de": "Weiter",
+      "ja": "続ける",
+      "ko": "계속",
+      "zh-Hans": "继续",
+      "pt-BR": "Continuar"
+    },
+    "Continue tour": {
+      "es": "Continuar tour",
+      "fr": "Reprendre la visite",
+      "de": "Tour fortsetzen",
+      "ja": "ツアーを続ける",
+      "ko": "투어 이어가기",
+      "zh-Hans": "继续导览",
+      "pt-BR": "Continuar tour"
+    },
+    "Couldn't load tours": {
+      "es": "No se pudieron cargar los tours",
+      "fr": "Impossible de charger les visites",
+      "de": "Touren konnten nicht geladen werden",
+      "ja": "ツアーを読み込めませんでした",
+      "ko": "투어를 불러오지 못했습니다",
+      "zh-Hans": "无法加载导览",
+      "pt-BR": "Não foi possível carregar os tours"
+    },
+    "Couldn’t find food spots right now.": {
+      "es": "No se pudieron encontrar lugares para comer ahora.",
+      "fr": "Impossible de trouver des adresses pour le moment.",
+      "de": "Im Moment konnten keine Lokale gefunden werden.",
+      "ja": "今は食事スポットを見つけられませんでした。",
+      "ko": "지금은 식당을 찾을 수 없습니다.",
+      "zh-Hans": "暂时无法找到用餐地点。",
+      "pt-BR": "Não foi possível encontrar lugares para comer agora."
+    },
+    "Directions": {
+      "es": "Cómo llegar",
+      "fr": "Itinéraire",
+      "de": "Wegbeschreibung",
+      "ja": "道順",
+      "ko": "길 안내",
+      "zh-Hans": "路线",
+      "pt-BR": "Como chegar"
+    },
+    "Every stop, in tour order — route paths are approximate.": {
+      "es": "Todas las paradas, en orden del tour; los trayectos son aproximados.",
+      "fr": "Tous les arrêts, dans l’ordre de la visite ; les tracés sont approximatifs.",
+      "de": "Alle Stopps in Tourreihenfolge – die Routenverläufe sind ungefähr.",
+      "ja": "すべてのストップをツアー順に表示。ルートは目安です。",
+      "ko": "모든 정류장을 투어 순서대로 표시하며, 경로는 대략적입니다.",
+      "zh-Hans": "所有站点按导览顺序排列；路线仅供参考。",
+      "pt-BR": "Todas as paradas, na ordem do tour; os trajetos são aproximados."
+    },
+    "Every stop, in walking order.": {
+      "es": "Todas las paradas, en orden de recorrido.",
+      "fr": "Tous les arrêts, dans l’ordre de la marche.",
+      "de": "Alle Stopps in Gehreihenfolge.",
+      "ja": "すべてのストップを歩く順に表示。",
+      "ko": "모든 정류장을 걷는 순서대로.",
+      "zh-Hans": "所有站点，按步行顺序排列。",
+      "pt-BR": "Todas as paradas, na ordem do percurso."
+    },
+    "Exit: %@": {
+      "es": "Salida: %@",
+      "fr": "Sortie : %@",
+      "de": "Ausgang: %@",
+      "ja": "出口：%@",
+      "ko": "출구: %@",
+      "zh-Hans": "出口：%@",
+      "pt-BR": "Saída: %@"
+    },
+    "FREE": {
+      "es": "GRATIS",
+      "fr": "GRATUIT",
+      "de": "GRATIS",
+      "ja": "無料",
+      "ko": "무료",
+      "zh-Hans": "免费",
+      "pt-BR": "GRÁTIS"
+    },
+    "Featured": {
+      "es": "Destacado",
+      "fr": "À la une",
+      "de": "Empfohlen",
+      "ja": "注目",
+      "ko": "추천",
+      "zh-Hans": "精选",
+      "pt-BR": "Destaque"
+    },
+    "Food nearby": {
+      "es": "Comida cerca",
+      "fr": "Où manger à proximité",
+      "de": "Essen in der Nähe",
+      "ja": "近くの食事",
+      "ko": "근처 식당",
+      "zh-Hans": "附近美食",
+      "pt-BR": "Comida por perto"
+    },
+    "Forward 15 seconds": {
+      "es": "Avanzar 15 segundos",
+      "fr": "Avancer de 15 secondes",
+      "de": "15 Sekunden vor",
+      "ja": "15秒進む",
+      "ko": "15초 앞으로",
+      "zh-Hans": "快进15秒",
+      "pt-BR": "Avançar 15 segundos"
+    },
+    "Free": {
+      "es": "Gratis",
+      "fr": "Gratuit",
+      "de": "Gratis",
+      "ja": "無料",
+      "ko": "무료",
+      "zh-Hans": "免费",
+      "pt-BR": "Grátis"
+    },
+    "From %@ station": {
+      "es": "Desde la estación %@",
+      "fr": "Depuis la station %@",
+      "de": "Von der Station %@",
+      "ja": "%@駅から",
+      "ko": "%@역에서",
+      "zh-Hans": "从%@站出发",
+      "pt-BR": "Da estação %@"
+    },
+    "Good to know": {
+      "es": "Bueno saber",
+      "fr": "Bon à savoir",
+      "de": "Gut zu wissen",
+      "ja": "知っておくと便利",
+      "ko": "알아두면 좋아요",
+      "zh-Hans": "实用提示",
+      "pt-BR": "Bom saber"
+    },
+    "Green Line": {
+      "es": "Línea Verde",
+      "fr": "Ligne verte",
+      "de": "Grüne Linie",
+      "ja": "グリーンライン",
+      "ko": "그린 라인",
+      "zh-Hans": "绿线",
+      "pt-BR": "Linha Verde"
+    },
+    "Help & FAQ": {
+      "es": "Ayuda y preguntas frecuentes",
+      "fr": "Aide et FAQ",
+      "de": "Hilfe & FAQ",
+      "ja": "ヘルプ＆FAQ",
+      "ko": "도움말 및 FAQ",
+      "zh-Hans": "帮助与常见问题",
+      "pt-BR": "Ajuda e perguntas frequentes"
+    },
+    "Historic speeches": {
+      "es": "Discursos históricos",
+      "fr": "Discours historiques",
+      "de": "Historische Reden",
+      "ja": "歴史的な演説",
+      "ko": "역사적 연설",
+      "zh-Hans": "历史演讲",
+      "pt-BR": "Discursos históricos"
+    },
+    "Hours, tickets and entry rules change. Check the official site before you go.": {
+      "es": "Los horarios, las entradas y las normas de acceso cambian. Consulta el sitio oficial antes de ir.",
+      "fr": "Les horaires, les billets et les règles d'accès changent. Consultez le site officiel avant d'y aller.",
+      "de": "Öffnungszeiten, Tickets und Einlassregeln ändern sich. Prüfe vor dem Besuch die offizielle Website.",
+      "ja": "開館時間、チケット、入場ルールは変わることがあります。お出かけの前に公式サイトをご確認ください。",
+      "ko": "운영 시간, 티켓, 입장 규정은 바뀔 수 있습니다. 방문하기 전에 공식 웹사이트를 확인하세요.",
+      "zh-Hans": "开放时间、门票和入场规定可能会变动。出发前请查看官方网站。",
+      "pt-BR": "Horários, ingressos e regras de entrada mudam. Confira o site oficial antes de ir."
+    },
+    "Inside": {
+      "es": "Dentro",
+      "fr": "À l’intérieur",
+      "de": "Im Inneren",
+      "ja": "館内",
+      "ko": "내부",
+      "zh-Hans": "内部",
+      "pt-BR": "Por dentro"
+    },
+    "Language": {
+      "es": "Idioma",
+      "fr": "Langue",
+      "de": "Sprache",
+      "ja": "言語",
+      "ko": "언어",
+      "zh-Hans": "语言",
+      "pt-BR": "Idioma"
+    },
+    "Listen": {
+      "es": "Escuchar",
+      "fr": "Écouter",
+      "de": "Anhören",
+      "ja": "聴く",
+      "ko": "듣기",
+      "zh-Hans": "收听",
+      "pt-BR": "Ouvir"
+    },
+    "Location": {
+      "es": "Ubicación",
+      "fr": "Localisation",
+      "de": "Standort",
+      "ja": "位置情報",
+      "ko": "위치",
+      "zh-Hans": "位置",
+      "pt-BR": "Localização"
+    },
+    "More": {
+      "es": "Más",
+      "fr": "Plus",
+      "de": "Mehr",
+      "ja": "もっと",
+      "ko": "더보기",
+      "zh-Hans": "更多",
+      "pt-BR": "Mais"
+    },
+    "Most visitors start with one walkable area or one themed story. You can always open the full catalog after that.": {
+      "es": "La mayoría de los visitantes empieza con una zona para recorrer a pie o con una historia temática. Después siempre puedes abrir el catálogo completo.",
+      "fr": "La plupart des visiteurs commencent par un quartier à parcourir à pied ou par une histoire thématique. Vous pourrez ensuite ouvrir tout le catalogue.",
+      "de": "Die meisten Besucher beginnen mit einem Viertel zu Fuß oder mit einer Themen-Geschichte. Danach können Sie jederzeit den gesamten Katalog öffnen.",
+      "ja": "多くの方は、歩いて回れる1つのエリアか、1つのテーマ別ストーリーから始めます。そのあとで全カタログをいつでも開けます。",
+      "ko": "대부분의 방문객은 걸어서 둘러볼 수 있는 한 지역이나 하나의 테마 이야기로 시작합니다. 그 후에 전체 카탈로그를 언제든 열어볼 수 있습니다.",
+      "zh-Hans": "大多数游客会从一个适合步行的街区或一个主题故事开始。之后您随时可以打开完整目录。",
+      "pt-BR": "A maioria dos visitantes começa com uma região para explorar a pé ou com uma história temática. Depois, você pode abrir o catálogo completo quando quiser."
+    },
+    "Nearby": {
+      "es": "Cerca",
+      "fr": "À proximité",
+      "de": "In der Nähe",
+      "ja": "近く",
+      "ko": "주변",
+      "zh-Hans": "附近",
+      "pt-BR": "Por perto"
+    },
+    "Next": {
+      "es": "Siguiente",
+      "fr": "Suivant",
+      "de": "Weiter",
+      "ja": "次へ",
+      "ko": "다음",
+      "zh-Hans": "下一个",
+      "pt-BR": "Próximo"
+    },
+    "Next stop": {
+      "es": "Siguiente parada",
+      "fr": "Arrêt suivant",
+      "de": "Nächster Stopp",
+      "ja": "次のストップ",
+      "ko": "다음 정류장",
+      "zh-Hans": "下一站",
+      "pt-BR": "Próxima parada"
+    },
+    "Next: %@": {
+      "es": "Siguiente: %@",
+      "fr": "Suivant : %@",
+      "de": "Weiter: %@",
+      "ja": "次: %@",
+      "ko": "다음: %@",
+      "zh-Hans": "下一站：%@",
+      "pt-BR": "Próxima: %@"
+    },
+    "No audio is available for this stop.": {
+      "es": "No hay audio disponible para esta parada.",
+      "fr": "Aucun audio n’est disponible pour cet arrêt.",
+      "de": "Für diesen Stopp ist kein Audio verfügbar.",
+      "ja": "このストップの音声はありません。",
+      "ko": "이 정류장의 오디오가 없습니다.",
+      "zh-Hans": "此站暂无音频。",
+      "pt-BR": "Não há áudio disponível para esta parada."
+    },
+    "Not set": {
+      "es": "Sin definir",
+      "fr": "Non défini",
+      "de": "Nicht festgelegt",
+      "ja": "未設定",
+      "ko": "설정 안 됨",
+      "zh-Hans": "未设置",
+      "pt-BR": "Não definido"
+    },
+    "Nothing playing": {
+      "es": "No hay nada reproduciéndose",
+      "fr": "Aucune lecture en cours",
+      "de": "Keine Wiedergabe",
+      "ja": "再生中のものはありません",
+      "ko": "재생 중인 항목 없음",
+      "zh-Hans": "暂无播放内容",
+      "pt-BR": "Nada em reprodução"
+    },
+    "Off": {
+      "es": "Desactivado",
+      "fr": "Désactivé",
+      "de": "Aus",
+      "ja": "オフ",
+      "ko": "꺼짐",
+      "zh-Hans": "关闭",
+      "pt-BR": "Desativado"
+    },
+    "Official site": {
+      "es": "Sitio oficial",
+      "fr": "Site officiel",
+      "de": "Offizielle Website",
+      "ja": "公式サイト",
+      "ko": "공식 웹사이트",
+      "zh-Hans": "官方网站",
+      "pt-BR": "Site oficial"
+    },
+    "Open Settings": {
+      "es": "Abrir Ajustes",
+      "fr": "Ouvrir les Réglages",
+      "de": "Einstellungen öffnen",
+      "ja": "設定を開く",
+      "ko": "설정 열기",
+      "zh-Hans": "打开设置",
+      "pt-BR": "Abrir Ajustes"
+    },
+    "Open in Apple Maps": {
+      "es": "Abrir en Mapas",
+      "fr": "Ouvrir dans Plans",
+      "de": "In Karten öffnen",
+      "ja": "マップで開く",
+      "ko": "지도에서 열기",
+      "zh-Hans": "在“地图”中打开",
+      "pt-BR": "Abrir no Mapas"
+    },
+    "Opens the player": {
+      "es": "Abre el reproductor",
+      "fr": "Ouvre le lecteur",
+      "de": "Öffnet den Player",
+      "ja": "プレーヤーを開く",
+      "ko": "플레이어 열기",
+      "zh-Hans": "打开播放器",
+      "pt-BR": "Abre o player"
+    },
+    "Orange Line": {
+      "es": "Línea Naranja",
+      "fr": "Ligne orange",
+      "de": "Orange Linie",
+      "ja": "オレンジライン",
+      "ko": "오렌지 라인",
+      "zh-Hans": "橙线",
+      "pt-BR": "Linha Laranja"
+    },
+    "Owned": {
+      "es": "Comprado",
+      "fr": "Acheté",
+      "de": "Gekauft",
+      "ja": "購入済み",
+      "ko": "구매 완료",
+      "zh-Hans": "已购买",
+      "pt-BR": "Comprado"
+    },
+    "Pause": {
+      "es": "Pausa",
+      "fr": "Pause",
+      "de": "Pause",
+      "ja": "一時停止",
+      "ko": "일시정지",
+      "zh-Hans": "暂停",
+      "pt-BR": "Pausar"
+    },
+    "Pick a story": {
+      "es": "ELIGE UNA HISTORIA",
+      "fr": "CHOISIR UNE HISTOIRE",
+      "de": "EINE GESCHICHTE WÄHLEN",
+      "ja": "ストーリーを選ぶ",
+      "ko": "이야기 고르기",
+      "zh-Hans": "挑选一个故事",
+      "pt-BR": "ESCOLHA UMA HISTÓRIA"
+    },
+    "Play": {
+      "es": "Reproducir",
+      "fr": "Lire",
+      "de": "Abspielen",
+      "ja": "再生",
+      "ko": "재생",
+      "zh-Hans": "播放",
+      "pt-BR": "Reproduzir"
+    },
+    "Playback": {
+      "es": "Reproducción",
+      "fr": "Lecture",
+      "de": "Wiedergabe",
+      "ja": "再生",
+      "ko": "재생",
+      "zh-Hans": "播放",
+      "pt-BR": "Reprodução"
+    },
+    "Playback position": {
+      "es": "Posición de reproducción",
+      "fr": "Position de lecture",
+      "de": "Wiedergabeposition",
+      "ja": "再生位置",
+      "ko": "재생 위치",
+      "zh-Hans": "播放进度",
+      "pt-BR": "Posição de reprodução"
+    },
+    "Playback speed": {
+      "es": "Velocidad de reproducción",
+      "fr": "Vitesse de lecture",
+      "de": "Wiedergabegeschwindigkeit",
+      "ja": "再生速度",
+      "ko": "재생 속도",
+      "zh-Hans": "播放速度",
+      "pt-BR": "Velocidade de reprodução"
+    },
+    "Prev": {
+      "es": "Anterior",
+      "fr": "Précédent",
+      "de": "Zurück",
+      "ja": "前へ",
+      "ko": "이전",
+      "zh-Hans": "上一个",
+      "pt-BR": "Anterior"
+    },
+    "Previous stop": {
+      "es": "Parada anterior",
+      "fr": "Arrêt précédent",
+      "de": "Vorheriger Stopp",
+      "ja": "前のストップ",
+      "ko": "이전 정류장",
+      "zh-Hans": "上一站",
+      "pt-BR": "Parada anterior"
+    },
+    "Red Line": {
+      "es": "Línea Roja",
+      "fr": "Ligne rouge",
+      "de": "Rote Linie",
+      "ja": "レッドライン",
+      "ko": "레드 라인",
+      "zh-Hans": "红线",
+      "pt-BR": "Linha Vermelha"
+    },
+    "Restaurants and cafés within a short walk of this stop.": {
+      "es": "Restaurantes y cafés a poca distancia a pie de esta parada.",
+      "fr": "Restaurants et cafés à quelques pas de cet arrêt.",
+      "de": "Restaurants und Cafés in kurzer Gehentfernung von diesem Stopp.",
+      "ja": "このストップから歩いてすぐのレストランとカフェ。",
+      "ko": "이 정류장에서 가까운 식당과 카페.",
+      "zh-Hans": "本站步行可达的餐厅和咖啡馆。",
+      "pt-BR": "Restaurantes e cafés a uma curta caminhada desta parada."
+    },
+    "Room by room inside museums": {
+      "es": "Sala por sala dentro de los museos",
+      "fr": "Salle par salle dans les musées",
+      "de": "Raum für Raum in den Museen",
+      "ja": "博物館内を展示室ごとに案内",
+      "ko": "박물관 안을 전시실별로 안내",
+      "zh-Hans": "博物馆内逐间展厅讲解",
+      "pt-BR": "Sala por sala dentro dos museus"
+    },
+    "Self-guided · 8 languages · first stop free": {
+      "es": "AUTOGUIADO · 8 IDIOMAS · PRIMERA PARADA GRATIS",
+      "fr": "EN AUTONOMIE · 8 LANGUES · PREMIER ARRÊT GRATUIT",
+      "de": "SELBSTGEFÜHRT · 8 SPRACHEN · ERSTER STOPP KOSTENLOS",
+      "ja": "セルフガイド · 8言語 · 最初のストップは無料",
+      "ko": "셀프 가이드 · 8개 언어 · 첫 정류장 무료",
+      "zh-Hans": "自助导览 · 8 种语言 · 第一站免费",
+      "pt-BR": "AUTOGUIADO · 8 IDIOMAS · PRIMEIRA PARADA GRÁTIS"
+    },
+    "Show all %lld area walks": {
+      "es": "Ver los %lld paseos por zonas",
+      "fr": "Voir les %lld balades par quartier",
+      "de": "Alle %lld Viertel-Spaziergänge anzeigen",
+      "ja": "%lld件のエリア散策をすべて表示",
+      "ko": "지역 워킹 투어 %lld개 모두 보기",
+      "zh-Hans": "显示全部 %lld 条街区步行路线",
+      "pt-BR": "Ver todos os %lld passeios por região"
+    },
+    "Show all %lld themed tours": {
+      "es": "Ver los %lld tours temáticos",
+      "fr": "Voir les %lld visites thématiques",
+      "de": "Alle %lld Themen-Touren anzeigen",
+      "ja": "%lld件のテーマ別ツアーをすべて表示",
+      "ko": "테마 투어 %lld개 모두 보기",
+      "zh-Hans": "显示全部 %lld 个主题导览",
+      "pt-BR": "Ver todos os %lld tours temáticos"
+    },
+    "Show fewer area walks": {
+      "es": "Ver menos paseos por zonas",
+      "fr": "Voir moins de balades par quartier",
+      "de": "Weniger Viertel-Spaziergänge anzeigen",
+      "ja": "エリア散策の表示を減らす",
+      "ko": "지역 워킹 투어 줄여 보기",
+      "zh-Hans": "收起街区步行路线",
+      "pt-BR": "Ver menos passeios por região"
+    },
+    "Show fewer themed tours": {
+      "es": "Ver menos tours temáticos",
+      "fr": "Voir moins de visites thématiques",
+      "de": "Weniger Themen-Touren anzeigen",
+      "ja": "テーマ別ツアーの表示を減らす",
+      "ko": "테마 투어 줄여 보기",
+      "zh-Hans": "收起主题导览",
+      "pt-BR": "Ver menos tours temáticos"
+    },
+    "Show food nearby": {
+      "es": "Mostrar comida cerca",
+      "fr": "Afficher les adresses proches",
+      "de": "Essen in der Nähe anzeigen",
+      "ja": "近くの食事を表示",
+      "ko": "근처 식당 보기",
+      "zh-Hans": "显示附近美食",
+      "pt-BR": "Mostrar comida por perto"
+    },
+    "Show stop": {
+      "es": "Mostrar parada",
+      "fr": "Afficher l’arrêt",
+      "de": "Stopp anzeigen",
+      "ja": "ストップを表示",
+      "ko": "정류장 보기",
+      "zh-Hans": "查看站点",
+      "pt-BR": "Mostrar parada"
+    },
+    "Silver Line": {
+      "es": "Línea Plateada",
+      "fr": "Ligne argentée",
+      "de": "Silberne Linie",
+      "ja": "シルバーライン",
+      "ko": "실버 라인",
+      "zh-Hans": "银线",
+      "pt-BR": "Linha Prata"
+    },
+    "Speed": {
+      "es": "Velocidad",
+      "fr": "Vitesse",
+      "de": "Geschwindigkeit",
+      "ja": "速度",
+      "ko": "속도",
+      "zh-Hans": "速度",
+      "pt-BR": "Velocidade"
+    },
+    "Start at a Metro stop, listen as you walk, and let us guide you inside too. In the museums, we take you room by room: the Hope Diamond, the T. rex, the flag that inspired the anthem.": {
+      "es": "Empieza en una parada de Metro, escucha mientras caminas y deja que te guiemos también por dentro. En los museos te llevamos sala por sala: el diamante Hope, el T. rex, la bandera que inspiró el himno.",
+      "fr": "Partez d'une station de métro, écoutez en marchant, et laissez-nous vous guider aussi à l'intérieur. Dans les musées, nous vous emmenons salle par salle : le diamant Hope, le T. rex, le drapeau qui a inspiré l'hymne.",
+      "de": "Starten Sie an einer Metrostation, hören Sie beim Gehen zu und lassen Sie sich auch drinnen führen. In den Museen nehmen wir Sie Raum für Raum mit: der Hope-Diamant, der T. rex, die Flagge, die die Hymne inspirierte.",
+      "ja": "地下鉄の駅からスタートして、歩きながら聞き、館内でもご案内します。博物館では展示室ごとにご案内します。ホープダイヤモンド、ティラノサウルス、国歌の着想を与えた旗。",
+      "ko": "지하철역에서 출발해 걸으며 듣고, 실내에서도 안내를 받아 보세요. 박물관에서는 전시실마다 안내합니다. 호프 다이아몬드, 티라노사우루스, 국가에 영감을 준 깃발까지.",
+      "zh-Hans": "从地铁站出发，边走边听，进到馆内我们也带你逛。在博物馆里，我们带你一间展厅一间展厅地看：希望之钻、霸王龙、激发国歌灵感的那面旗。",
+      "pt-BR": "Comece numa estação de metrô, ouça enquanto caminha e deixe a gente guiar você também lá dentro. Nos museus, levamos você sala por sala: o diamante Hope, o T. rex, a bandeira que inspirou o hino."
+    },
+    "Start free": {
+      "es": "Empieza gratis",
+      "fr": "Commencer gratuitement",
+      "de": "Kostenlos starten",
+      "ja": "無料で始める",
+      "ko": "무료로 시작하기",
+      "zh-Hans": "免费开始",
+      "pt-BR": "Começar grátis"
+    },
+    "Start here": {
+      "es": "Empieza aquí",
+      "fr": "Commencez ici",
+      "de": "Hier starten",
+      "ja": "ここから始めよう",
+      "ko": "여기서 시작하세요",
+      "zh-Hans": "从这里开始",
+      "pt-BR": "Comece aqui"
+    },
+    "Start tour": {
+      "es": "Empezar tour",
+      "fr": "Démarrer la visite",
+      "de": "Tour starten",
+      "ja": "ツアーを開始",
+      "ko": "투어 시작",
+      "zh-Hans": "开始导览",
+      "pt-BR": "Iniciar tour"
+    },
+    "Stop %lld of %lld": {
+      "es": "Parada %1$lld de %2$lld",
+      "fr": "Arrêt %1$lld sur %2$lld",
+      "de": "Stopp %1$lld von %2$lld",
+      "ja": "スポット %1$lld / %2$lld",
+      "ko": "스팟 %1$lld / %2$lld",
+      "zh-Hans": "第 %1$lld 站，共 %2$lld 站",
+      "pt-BR": "Parada %1$lld de %2$lld"
+    },
+    "Stop not found": {
+      "es": "Parada no encontrada",
+      "fr": "Arrêt introuvable",
+      "de": "Stopp nicht gefunden",
+      "ja": "ストップが見つかりません",
+      "ko": "정류장을 찾을 수 없습니다",
+      "zh-Hans": "未找到该站点",
+      "pt-BR": "Parada não encontrada"
+    },
+    "Stop overview": {
+      "es": "Resumen de paradas",
+      "fr": "Aperçu des arrêts",
+      "de": "Stopps im Überblick",
+      "ja": "ストップ一覧",
+      "ko": "정류장 개요",
+      "zh-Hans": "站点总览",
+      "pt-BR": "Visão geral das paradas"
+    },
+    "Text and narration": {
+      "es": "Texto y narración",
+      "fr": "Texte et narration",
+      "de": "Text und Erzählung",
+      "ja": "テキストと音声ガイド",
+      "ko": "텍스트 및 내레이션",
+      "zh-Hans": "文字与讲解",
+      "pt-BR": "Texto e narração"
+    },
+    "The first stop of every tour is free. Unlock %@ to hear every stop.": {
+      "es": "La primera parada de cada tour es gratis. Desbloquea %@ para escuchar todas las paradas.",
+      "fr": "Le premier arrêt de chaque visite est gratuit. Débloquez %@ pour écouter tous les arrêts.",
+      "de": "Der erste Stopp jeder Tour ist kostenlos. Schalten Sie %@ frei, um alle Stopps zu hören.",
+      "ja": "各ツアーの最初のストップは無料です。%@をアンロックすると、すべてのストップを聴けます。",
+      "ko": "모든 투어의 첫 정류장은 무료입니다. %@을(를) 잠금 해제하면 모든 정류장을 들을 수 있습니다.",
+      "zh-Hans": "每个导览的第一站免费。解锁“%@”即可收听全部站点。",
+      "pt-BR": "A primeira parada de cada tour é grátis. Desbloqueie %@ para ouvir todas as paradas."
+    },
+    "This stop is part of the full tour": {
+      "es": "Esta parada forma parte del tour completo",
+      "fr": "Cet arrêt fait partie de la visite complète",
+      "de": "Dieser Stopp gehört zur vollständigen Tour",
+      "ja": "このストップは完全版ツアーに含まれます",
+      "ko": "이 정류장은 전체 투어에 포함되어 있습니다",
+      "zh-Hans": "此站属于完整导览",
+      "pt-BR": "Esta parada faz parte do tour completo"
+    },
+    "Tour not found": {
+      "es": "Tour no encontrado",
+      "fr": "Visite introuvable",
+      "de": "Tour nicht gefunden",
+      "ja": "ツアーが見つかりません",
+      "ko": "투어를 찾을 수 없습니다",
+      "zh-Hans": "未找到该导览",
+      "pt-BR": "Tour não encontrado"
+    },
+    "Tours": {
+      "es": "Tours",
+      "fr": "Visites",
+      "de": "Touren",
+      "ja": "ツアー",
+      "ko": "투어",
+      "zh-Hans": "导览",
+      "pt-BR": "Passeios"
+    },
+    "Try again": {
+      "es": "Reintentar",
+      "fr": "Réessayer",
+      "de": "Erneut versuchen",
+      "ja": "もう一度試す",
+      "ko": "다시 시도",
+      "zh-Hans": "重试",
+      "pt-BR": "Tentar de novo"
+    },
+    "Turn on Location in Settings to see stops near you.": {
+      "es": "Activa la ubicación en Ajustes para ver las paradas cercanas.",
+      "fr": "Activez la localisation dans les Réglages pour voir les arrêts à proximité.",
+      "de": "Aktivieren Sie die Ortungsdienste in den Einstellungen, um Stopps in Ihrer Nähe zu sehen.",
+      "ja": "近くのストップを表示するには、設定で位置情報をオンにしてください。",
+      "ko": "주변 정류장을 보려면 설정에서 위치를 켜 주세요.",
+      "zh-Hans": "请在“设置”中开启定位，以查看附近的站点。",
+      "pt-BR": "Ative a localização em Ajustes para ver as paradas por perto."
+    },
+    "Turn-by-turn": {
+      "es": "Paso a paso",
+      "fr": "Pas à pas",
+      "de": "Schritt für Schritt",
+      "ja": "ターンバイターン",
+      "ko": "턴바이턴 안내",
+      "zh-Hans": "逐向导航",
+      "pt-BR": "Passo a passo"
+    },
+    "Turn-by-turn Metro": {
+      "es": "Metro paso a paso",
+      "fr": "Métro étape par étape",
+      "de": "Metro Schritt für Schritt",
+      "ja": "メトロを一歩ずつ案内",
+      "ko": "메트로 단계별 안내",
+      "zh-Hans": "地铁逐步指引",
+      "pt-BR": "Metrô passo a passo"
+    },
+    "Version": {
+      "es": "Versión",
+      "fr": "Version",
+      "de": "Version",
+      "ja": "バージョン",
+      "ko": "버전",
+      "zh-Hans": "版本",
+      "pt-BR": "Versão"
+    },
+    "Walk one area": {
+      "es": "RECORRE UNA ZONA",
+      "fr": "PARCOURIR UN QUARTIER",
+      "de": "EIN VIERTEL ERLAUFEN",
+      "ja": "エリアを歩く",
+      "ko": "한 지역 걷기",
+      "zh-Hans": "步行一个街区",
+      "pt-BR": "CAMINHE POR UMA REGIÃO"
+    },
+    "Walking directions aren't available right now.": {
+      "es": "Las indicaciones a pie no están disponibles ahora.",
+      "fr": "Les itinéraires à pied ne sont pas disponibles pour le moment.",
+      "de": "Wegbeschreibungen zu Fuß sind derzeit nicht verfügbar.",
+      "ja": "現在、徒歩ルートを取得できません。",
+      "ko": "지금은 도보 길 안내를 이용할 수 없습니다.",
+      "zh-Hans": "暂时无法获取步行路线。",
+      "pt-BR": "As direções a pé não estão disponíveis no momento."
+    },
+    "Walking times are estimates; each stop shows a live route from Apple Maps.": {
+      "es": "Los tiempos a pie son estimaciones; cada parada muestra una ruta actualizada de Mapas.",
+      "fr": "Les durées de marche sont estimées ; chaque arrêt affiche un itinéraire en direct de Plans.",
+      "de": "Gehzeiten sind Schätzungen; bei jedem Stopp wird eine aktuelle Route aus Karten angezeigt.",
+      "ja": "徒歩時間は目安です。各ストップではマップのリアルタイムのルートを表示します。",
+      "ko": "도보 시간은 예상치이며, 각 정류장에서 지도의 실시간 경로를 확인할 수 있습니다.",
+      "zh-Hans": "步行时间仅为估算；每个站点都会显示“地图”提供的实时路线。",
+      "pt-BR": "Os tempos a pé são estimativas; cada parada mostra uma rota em tempo real do Mapas."
+    },
+    "Washington DC self-guided audio tours, walkable and accessible by Metro": {
+      "es": "Tours autoguiados en audio por Washington DC, recorribles a pie y accesibles en Metro",
+      "fr": "Visites audio autoguidées de Washington DC, à pied et accessibles en métro",
+      "de": "Selbstgeführte Audio-Touren durch Washington DC – zu Fuß erkundbar und mit der Metro erreichbar",
+      "ja": "ワシントンDCのセルフガイド音声ツアー — 徒歩で巡れて地下鉄でアクセス可能",
+      "ko": "워싱턴 DC 셀프 가이드 오디오 투어 — 도보로 즐기고 메트로로 편하게",
+      "zh-Hans": "华盛顿 DC 自助语音导览 — 可步行游览，地铁直达",
+      "pt-BR": "Passeios em áudio autoguiados por Washington DC, a pé e acessíveis de metrô"
+    },
+    "While using the app": {
+      "es": "Al usar la app",
+      "fr": "Pendant l’utilisation",
+      "de": "Beim Verwenden der App",
+      "ja": "App使用中",
+      "ko": "앱 사용 중",
+      "zh-Hans": "使用应用时",
+      "pt-BR": "Ao usar o app"
+    },
+    "With “Always” location, your phone tells you when you reach the next stop even with the screen off. Your location never leaves your device.": {
+      "es": "Con la ubicación «Siempre», tu teléfono te avisa al llegar a la siguiente parada aunque la pantalla esté apagada. Tu ubicación nunca sale de tu dispositivo.",
+      "fr": "Avec la localisation « Toujours », votre téléphone vous prévient à l’arrivée au prochain arrêt, même écran éteint. Votre position ne quitte jamais votre appareil.",
+      "de": "Mit dem Standortzugriff „Immer“ benachrichtigt Sie Ihr Telefon, sobald Sie den nächsten Stopp erreichen – auch bei ausgeschaltetem Bildschirm. Ihr Standort verlässt nie Ihr Gerät.",
+      "ja": "位置情報を「常に」にすると、画面がオフでも次のストップに着いたときに通知します。位置情報がデバイスの外に出ることはありません。",
+      "ko": "위치를 ‘항상’으로 설정하면 화면이 꺼져 있어도 다음 정류장에 도착했을 때 알려 드립니다. 위치 정보는 기기 밖으로 나가지 않습니다.",
+      "zh-Hans": "将定位设为“始终”后，即使屏幕关闭，到达下一站时手机也会提醒您。您的位置信息不会离开设备。",
+      "pt-BR": "Com a localização “Sempre”, seu telefone avisa quando você chega à próxima parada, mesmo com a tela apagada. Sua localização nunca sai do seu dispositivo."
+    },
+    "Yellow Line": {
+      "es": "Línea Amarilla",
+      "fr": "Ligne jaune",
+      "de": "Gelbe Linie",
+      "ja": "イエローライン",
+      "ko": "옐로 라인",
+      "zh-Hans": "黄线",
+      "pt-BR": "Linha Amarela"
+    },
+    "You've arrived": {
+      "es": "Has llegado",
+      "fr": "Vous êtes arrivé",
+      "de": "Sie sind angekommen",
+      "ja": "到着しました",
+      "ko": "도착했습니다",
+      "zh-Hans": "您已到达",
+      "pt-BR": "Você chegou"
+    },
+    "Unlock tours": {
+      "es": "Desbloquear tours",
+      "fr": "Débloquer les visites",
+      "de": "Touren freischalten",
+      "ja": "ツアーを解放",
+      "ko": "투어 잠금 해제",
+      "zh-Hans": "解锁导览",
+      "pt-BR": "Desbloquear tours"
+    },
+    "One-time purchase": {
+      "es": "Compra única",
+      "fr": "Achat unique",
+      "de": "Einmalkauf",
+      "ja": "1回払いの購入",
+      "ko": "일회성 구매",
+      "zh-Hans": "一次性购买",
+      "pt-BR": "Compra única"
+    },
+    "The first stop of every tour is free. Buy once to hear every stop, with no subscription.": {
+      "es": "La primera parada de cada tour es gratis. Compra una vez para escuchar todas las paradas, sin suscripción.",
+      "fr": "Le premier arrêt de chaque visite est gratuit. Achetez une fois pour écouter tous les arrêts, sans abonnement.",
+      "de": "Die erste Station jeder Tour ist kostenlos. Einmal kaufen, alle Stationen hören – ohne Abo.",
+      "ja": "各ツアーの最初のスポットは無料です。一度購入すれば、サブスクなしですべてのスポットを聴けます。",
+      "ko": "모든 투어의 첫 번째 장소는 무료입니다. 한 번 구매하면 구독 없이 모든 장소를 들을 수 있습니다.",
+      "zh-Hans": "每条导览的第一站免费。一次购买即可收听所有站点，无需订阅。",
+      "pt-BR": "A primeira parada de cada tour é grátis. Compre uma vez para ouvir todas as paradas, sem assinatura."
+    },
+    "Prices are unavailable right now. Check your connection and try again.": {
+      "es": "Los precios no están disponibles ahora. Comprueba tu conexión e inténtalo de nuevo.",
+      "fr": "Les prix ne sont pas disponibles pour le moment. Vérifiez votre connexion et réessayez.",
+      "de": "Die Preise sind gerade nicht verfügbar. Prüfe deine Verbindung und versuche es erneut.",
+      "ja": "現在、価格を取得できません。接続を確認して、もう一度お試しください。",
+      "ko": "지금은 가격을 불러올 수 없습니다. 연결을 확인하고 다시 시도하세요.",
+      "zh-Hans": "目前无法获取价格。请检查网络连接后重试。",
+      "pt-BR": "Os preços não estão disponíveis agora. Verifique sua conexão e tente novamente."
+    },
+    "The purchase didn’t go through. Please try again.": {
+      "es": "La compra no se completó. Inténtalo de nuevo.",
+      "fr": "L’achat n’a pas abouti. Veuillez réessayer.",
+      "de": "Der Kauf wurde nicht abgeschlossen. Bitte versuche es erneut.",
+      "ja": "購入を完了できませんでした。もう一度お試しください。",
+      "ko": "구매가 완료되지 않았습니다. 다시 시도하세요.",
+      "zh-Hans": "购买未能完成。请重试。",
+      "pt-BR": "A compra não foi concluída. Tente novamente."
+    },
+    "The App Store couldn’t verify this purchase.": {
+      "es": "App Store no pudo verificar esta compra.",
+      "fr": "L’App Store n’a pas pu vérifier cet achat.",
+      "de": "Der App Store konnte diesen Kauf nicht überprüfen.",
+      "ja": "App Storeでこの購入を確認できませんでした。",
+      "ko": "App Store에서 이 구매를 확인할 수 없습니다.",
+      "zh-Hans": "App Store 无法验证此次购买。",
+      "pt-BR": "A App Store não conseguiu verificar esta compra."
+    },
+    "Couldn’t restore purchases. Check your connection and try again.": {
+      "es": "No se pudieron restaurar las compras. Comprueba tu conexión e inténtalo de nuevo.",
+      "fr": "Impossible de restaurer les achats. Vérifiez votre connexion et réessayez.",
+      "de": "Käufe konnten nicht wiederhergestellt werden. Prüfe deine Verbindung und versuche es erneut.",
+      "ja": "購入を復元できませんでした。接続を確認して、もう一度お試しください。",
+      "ko": "구매 항목을 복원할 수 없습니다. 연결을 확인하고 다시 시도하세요.",
+      "zh-Hans": "无法恢复购买。请检查网络连接后重试。",
+      "pt-BR": "Não foi possível restaurar as compras. Verifique sua conexão e tente novamente."
+    },
+    "Purchases are turned off on this device.": {
+      "es": "Las compras están desactivadas en este dispositivo.",
+      "fr": "Les achats sont désactivés sur cet appareil.",
+      "de": "Käufe sind auf diesem Gerät deaktiviert.",
+      "ja": "このデバイスでは購入が無効になっています。",
+      "ko": "이 기기에서는 구매가 비활성화되어 있습니다.",
+      "zh-Hans": "此设备已关闭购买功能。",
+      "pt-BR": "As compras estão desativadas neste dispositivo."
+    },
+    "Thanks! Your purchase is unlocked.": {
+      "es": "¡Gracias! Tu compra está desbloqueada.",
+      "fr": "Merci ! Votre achat est débloqué.",
+      "de": "Danke! Dein Kauf ist freigeschaltet.",
+      "ja": "ありがとうございます！購入した内容が解放されました。",
+      "ko": "감사합니다! 구매한 항목이 잠금 해제되었습니다.",
+      "zh-Hans": "谢谢！您购买的内容已解锁。",
+      "pt-BR": "Obrigado! Sua compra foi desbloqueada."
+    },
+    "Your purchase is waiting for approval. It unlocks automatically once approved.": {
+      "es": "Tu compra está pendiente de aprobación. Se desbloqueará automáticamente cuando se apruebe.",
+      "fr": "Votre achat est en attente d’approbation. Il sera débloqué automatiquement une fois approuvé.",
+      "de": "Dein Kauf wartet auf Genehmigung. Er wird automatisch freigeschaltet, sobald er genehmigt ist.",
+      "ja": "購入は承認待ちです。承認されると自動的に解放されます。",
+      "ko": "구매가 승인을 기다리고 있습니다. 승인되면 자동으로 잠금 해제됩니다.",
+      "zh-Hans": "您的购买正在等待批准，批准后将自动解锁。",
+      "pt-BR": "Sua compra está aguardando aprovação. Ela será desbloqueada automaticamente quando for aprovada."
+    },
+    "Purchases restored.": {
+      "es": "Compras restauradas.",
+      "fr": "Achats restaurés.",
+      "de": "Käufe wiederhergestellt.",
+      "ja": "購入を復元しました。",
+      "ko": "구매 항목이 복원되었습니다.",
+      "zh-Hans": "购买已恢复。",
+      "pt-BR": "Compras restauradas."
+    },
+    "No earlier purchases were found for this Apple Account.": {
+      "es": "No se encontraron compras anteriores para esta cuenta de Apple.",
+      "fr": "Aucun achat antérieur n’a été trouvé pour ce compte Apple.",
+      "de": "Für diesen Apple-Account wurden keine früheren Käufe gefunden.",
+      "ja": "この Apple アカウントでは過去の購入が見つかりませんでした。",
+      "ko": "이 Apple 계정에서 이전 구매 내역을 찾을 수 없습니다.",
+      "zh-Hans": "未找到此 Apple 账户的过往购买记录。",
+      "pt-BR": "Nenhuma compra anterior foi encontrada para esta conta Apple."
+    },
+    "Loading prices…": {
+      "es": "Cargando precios…",
+      "fr": "Chargement des prix…",
+      "de": "Preise werden geladen…",
+      "ja": "価格を読み込み中…",
+      "ko": "가격을 불러오는 중…",
+      "zh-Hans": "正在加载价格…",
+      "pt-BR": "Carregando preços…"
+    },
+    "This tour": {
+      "es": "Este tour",
+      "fr": "Cette visite",
+      "de": "Diese Tour",
+      "ja": "このツアー",
+      "ko": "이 투어",
+      "zh-Hans": "此导览",
+      "pt-BR": "Este tour"
+    },
+    "Starter bundle": {
+      "es": "Pack inicial",
+      "fr": "Pack de démarrage",
+      "de": "Starterpaket",
+      "ja": "スターターバンドル",
+      "ko": "스타터 번들",
+      "zh-Hans": "入门套装",
+      "pt-BR": "Pacote inicial"
+    },
+    "Includes %@": {
+      "es": "Incluye %@",
+      "fr": "Comprend %@",
+      "de": "Enthält %@",
+      "ja": "含まれるもの：%@",
+      "ko": "포함: %@",
+      "zh-Hans": "包含：%@",
+      "pt-BR": "Inclui %@"
+    },
+    "All-access pass": {
+      "es": "Pase de acceso total",
+      "fr": "Pass accès illimité",
+      "de": "Alle-Touren-Pass",
+      "ja": "全ツアーパス",
+      "ko": "전체 이용권",
+      "zh-Hans": "全部导览通行证",
+      "pt-BR": "Passe de acesso total"
+    },
+    "Every paid tour, including tours added later.": {
+      "es": "Todos los tours de pago, incluidos los que se añadan más adelante.",
+      "fr": "Toutes les visites payantes, y compris celles ajoutées plus tard.",
+      "de": "Alle kostenpflichtigen Touren, auch später hinzugefügte.",
+      "ja": "すべての有料ツアー（今後追加されるものを含む）。",
+      "ko": "모든 유료 투어, 이후 추가되는 투어 포함.",
+      "zh-Hans": "所有付费导览，包括日后新增的导览。",
+      "pt-BR": "Todos os tours pagos, inclusive os adicionados no futuro."
+    },
+    "Best value": {
+      "es": "Mejor valor",
+      "fr": "Meilleure offre",
+      "de": "Bestes Angebot",
+      "ja": "いちばんお得",
+      "ko": "최고의 가치",
+      "zh-Hans": "超值之选",
+      "pt-BR": "Melhor custo-benefício"
+    },
+    "Buy": {
+      "es": "Comprar",
+      "fr": "Acheter",
+      "de": "Kaufen",
+      "ja": "購入",
+      "ko": "구매",
+      "zh-Hans": "购买",
+      "pt-BR": "Comprar"
+    },
+    "Restore Purchases": {
+      "es": "Restaurar compras",
+      "fr": "Restaurer les achats",
+      "de": "Käufe wiederherstellen",
+      "ja": "購入を復元",
+      "ko": "구매 복원",
+      "zh-Hans": "恢复购买",
+      "pt-BR": "Restaurar compras"
+    },
+    "These are one-time purchases, not subscriptions. You pay once and there are no recurring charges.": {
+      "es": "Son compras únicas, no suscripciones. Pagas una vez y no hay cargos recurrentes.",
+      "fr": "Ce sont des achats uniques, pas des abonnements. Vous payez une seule fois, sans frais récurrents.",
+      "de": "Dies sind Einmalkäufe, keine Abos. Du zahlst einmal, es fallen keine wiederkehrenden Kosten an.",
+      "ja": "これらは1回払いの購入であり、サブスクリプションではありません。お支払いは一度だけで、継続課金はありません。",
+      "ko": "구독이 아닌 일회성 구매입니다. 한 번만 결제하며 반복 결제는 없습니다.",
+      "zh-Hans": "这些是一次性购买，不是订阅。只需支付一次，不会产生续费。",
+      "pt-BR": "São compras únicas, não assinaturas. Você paga uma vez e não há cobranças recorrentes."
+    },
+    "Purchases are charged to your Apple Account and can be restored on any device signed in to it.": {
+      "es": "Las compras se cargan a tu cuenta de Apple y se pueden restaurar en cualquier dispositivo con tu sesión iniciada.",
+      "fr": "Les achats sont facturés à votre compte Apple et peuvent être restaurés sur tout appareil connecté à celui-ci.",
+      "de": "Käufe werden deinem Apple-Account belastet und lassen sich auf jedem Gerät wiederherstellen, auf dem du angemeldet bist.",
+      "ja": "購入代金は Apple アカウントに請求され、同じアカウントでサインインしている任意のデバイスで復元できます。",
+      "ko": "구매 금액은 Apple 계정으로 청구되며, 같은 계정으로 로그인한 모든 기기에서 복원할 수 있습니다.",
+      "zh-Hans": "购买费用将计入您的 Apple 账户，并可在任何登录该账户的设备上恢复。",
+      "pt-BR": "As compras são cobradas na sua conta Apple e podem ser restauradas em qualquer dispositivo conectado a ela."
+    },
+    "Terms of Use": {
+      "es": "Términos de uso",
+      "fr": "Conditions d’utilisation",
+      "de": "Nutzungsbedingungen",
+      "ja": "利用規約",
+      "ko": "이용 약관",
+      "zh-Hans": "使用条款",
+      "pt-BR": "Termos de Uso"
+    },
+    "Privacy Policy": {
+      "es": "Política de privacidad",
+      "fr": "Politique de confidentialité",
+      "de": "Datenschutzerklärung",
+      "ja": "プライバシーポリシー",
+      "ko": "개인정보 처리방침",
+      "zh-Hans": "隐私政策",
+      "pt-BR": "Política de Privacidade"
+    },
+    "Terms & Privacy": {
+      "es": "Términos y privacidad",
+      "fr": "Conditions et confidentialité",
+      "de": "Nutzungsbedingungen & Datenschutz",
+      "ja": "利用規約とプライバシー",
+      "ko": "약관 및 개인정보",
+      "zh-Hans": "条款与隐私",
+      "pt-BR": "Termos e privacidade"
+    },
+    "Close": {
+      "es": "Cerrar",
+      "fr": "Fermer",
+      "de": "Schließen",
+      "ja": "閉じる",
+      "ko": "닫기",
+      "zh-Hans": "关闭",
+      "pt-BR": "Fechar"
+    },
+    "Unlock this tour": {
+      "es": "Desbloquear este tour",
+      "fr": "Débloquer cette visite",
+      "de": "Diese Tour freischalten",
+      "ja": "このツアーを解放",
+      "ko": "이 투어 잠금 해제",
+      "zh-Hans": "解锁此导览",
+      "pt-BR": "Desbloquear este tour"
+    },
+    "Unlock all stops": {
+      "es": "Desbloquear todas las paradas",
+      "fr": "Débloquer tous les arrêts",
+      "de": "Alle Stationen freischalten",
+      "ja": "すべてのスポットを解放",
+      "ko": "모든 장소 잠금 해제",
+      "zh-Hans": "解锁所有站点",
+      "pt-BR": "Desbloquear todas as paradas"
+    },
+    "Purchases": {
+      "es": "Compras",
+      "fr": "Achats",
+      "de": "Käufe",
+      "ja": "購入",
+      "ko": "구매",
+      "zh-Hans": "购买",
+      "pt-BR": "Compras"
+    },
+    "One-time purchases, not subscriptions. Restore them on any device signed in to your Apple Account.": {
+      "es": "Compras únicas, no suscripciones. Restáuralas en cualquier dispositivo con tu cuenta de Apple.",
+      "fr": "Achats uniques, pas d’abonnement. Restaurez-les sur tout appareil connecté à votre compte Apple.",
+      "de": "Einmalkäufe, keine Abos. Stelle sie auf jedem Gerät wieder her, auf dem du mit deinem Apple-Account angemeldet bist.",
+      "ja": "1回払いの購入で、サブスクリプションではありません。Apple アカウントでサインインしたデバイスで復元できます。",
+      "ko": "구독이 아닌 일회성 구매입니다. Apple 계정으로 로그인한 모든 기기에서 복원할 수 있습니다.",
+      "zh-Hans": "一次性购买，非订阅。可在任何登录您 Apple 账户的设备上恢复。",
+      "pt-BR": "Compras únicas, não assinaturas. Restaure-as em qualquer dispositivo conectado à sua conta Apple."
+    },
+    "%lld tours unlocked": {
+      "es": "%lld tours desbloqueados",
+      "fr": "%lld visites débloquées",
+      "de": "%lld Touren freigeschaltet",
+      "ja": "%lld件のツアーをアンロック済み",
+      "ko": "투어 %lld개 잠금 해제됨",
+      "zh-Hans": "已解锁%lld个导览",
+      "pt-BR": "%lld passeios desbloqueados"
+    },
+    "1 tour unlocked": {
+      "es": "1 tour desbloqueado",
+      "fr": "1 visite débloquée",
+      "de": "1 Tour freigeschaltet",
+      "ja": "1件のツアーをアンロック済み",
+      "ko": "투어 1개 잠금 해제됨",
+      "zh-Hans": "已解锁1个导览",
+      "pt-BR": "1 passeio desbloqueado"
+    },
+    "6-digit code": {
+      "es": "Código de 6 dígitos",
+      "fr": "Code à 6 chiffres",
+      "de": "6-stelliger Code",
+      "ja": "6桁のコード",
+      "ko": "6자리 코드",
+      "zh-Hans": "6位验证码",
+      "pt-BR": "Código de 6 dígitos"
+    },
+    "All tours unlocked": {
+      "es": "Todos los tours desbloqueados",
+      "fr": "Toutes les visites sont débloquées",
+      "de": "Alle Touren freigeschaltet",
+      "ja": "すべてのツアーをアンロック済み",
+      "ko": "모든 투어 잠금 해제됨",
+      "zh-Hans": "已解锁全部导览",
+      "pt-BR": "Todos os passeios desbloqueados"
+    },
+    "Bought on the website? Restore with your email": {
+      "es": "¿Compraste en la web? Restaura con tu correo",
+      "fr": "Acheté sur le site ? Restaurez avec votre e-mail",
+      "de": "Auf der Website gekauft? Mit deiner E-Mail wiederherstellen",
+      "ja": "ウェブサイトで購入しましたか？メールアドレスで復元",
+      "ko": "웹사이트에서 구매하셨나요? 이메일로 복원",
+      "zh-Hans": "在网站购买过？用邮箱恢复",
+      "pt-BR": "Comprou no site? Restaure com seu e-mail"
+    },
+    "Code sent. Check your inbox and spam folder.": {
+      "es": "Código enviado. Revisa tu bandeja de entrada y la carpeta de spam.",
+      "fr": "Code envoyé. Vérifiez votre boîte de réception et vos spams.",
+      "de": "Code gesendet. Prüfe dein Postfach und den Spam-Ordner.",
+      "ja": "コードを送信しました。受信トレイと迷惑メールフォルダを確認してください。",
+      "ko": "코드를 보냈습니다. 받은편지함과 스팸함을 확인하세요.",
+      "zh-Hans": "验证码已发送，请查看收件箱和垃圾邮件文件夹。",
+      "pt-BR": "Código enviado. Verifique sua caixa de entrada e a pasta de spam."
+    },
+    "Done": {
+      "es": "Listo",
+      "fr": "OK",
+      "de": "Fertig",
+      "ja": "完了",
+      "ko": "완료",
+      "zh-Hans": "完成",
+      "pt-BR": "Concluir"
+    },
+    "Email address": {
+      "es": "Correo electrónico",
+      "fr": "Adresse e-mail",
+      "de": "E-Mail-Adresse",
+      "ja": "メールアドレス",
+      "ko": "이메일 주소",
+      "zh-Hans": "邮箱地址",
+      "pt-BR": "Endereço de e-mail"
+    },
+    "Enter a valid email address.": {
+      "es": "Introduce un correo electrónico válido.",
+      "fr": "Saisissez une adresse e-mail valide.",
+      "de": "Gib eine gültige E-Mail-Adresse ein.",
+      "ja": "有効なメールアドレスを入力してください。",
+      "ko": "올바른 이메일 주소를 입력하세요.",
+      "zh-Hans": "请输入有效的邮箱地址。",
+      "pt-BR": "Digite um e-mail válido."
+    },
+    "Enter the 6-digit code we sent to %@. It expires in 10 minutes.": {
+      "es": "Introduce el código de 6 dígitos que enviamos a %@. Caduca en 10 minutos.",
+      "fr": "Saisissez le code à 6 chiffres envoyé à %@. Il expire dans 10 minutes.",
+      "de": "Gib den 6-stelligen Code ein, den wir an %@ gesendet haben. Er ist 10 Minuten gültig.",
+      "ja": "%@ に送信した6桁のコードを入力してください。有効期限は10分です。",
+      "ko": "%@(으)로 보낸 6자리 코드를 입력하세요. 10분 후 만료됩니다.",
+      "zh-Hans": "请输入发送到 %@ 的6位验证码，10分钟内有效。",
+      "pt-BR": "Digite o código de 6 dígitos enviado para %@. Ele expira em 10 minutos."
+    },
+    "Enter the email you used on dcaudiotours.com. We’ll send you a 6-digit code.": {
+      "es": "Introduce el correo que usaste en dcaudiotours.com. Te enviaremos un código de 6 dígitos.",
+      "fr": "Saisissez l’e-mail utilisé sur dcaudiotours.com. Nous vous enverrons un code à 6 chiffres.",
+      "de": "Gib die E-Mail-Adresse ein, die du auf dcaudiotours.com verwendet hast. Wir senden dir einen 6-stelligen Code.",
+      "ja": "dcaudiotours.com で使用したメールアドレスを入力してください。6桁のコードをお送りします。",
+      "ko": "dcaudiotours.com에서 사용한 이메일을 입력하세요. 6자리 코드를 보내 드립니다.",
+      "zh-Hans": "请输入您在 dcaudiotours.com 使用的邮箱，我们会发送一个6位验证码。",
+      "pt-BR": "Digite o e-mail que você usou no dcaudiotours.com. Enviaremos um código de 6 dígitos."
+    },
+    "No purchases were found for this email. Make sure it’s the one you used at checkout.": {
+      "es": "No se encontraron compras con este correo. Asegúrate de que sea el que usaste al pagar.",
+      "fr": "Aucun achat trouvé pour cet e-mail. Vérifiez qu’il s’agit de celui utilisé lors du paiement.",
+      "de": "Für diese E-Mail-Adresse wurden keine Käufe gefunden. Prüfe, ob es die Adresse ist, die du beim Bezahlen verwendet hast.",
+      "ja": "このメールアドレスでの購入は見つかりませんでした。決済時に使用したメールアドレスか確認してください。",
+      "ko": "이 이메일로 구매 내역을 찾을 수 없습니다. 결제 시 사용한 이메일인지 확인하세요.",
+      "zh-Hans": "未找到与此邮箱关联的购买记录。请确认它是结账时使用的邮箱。",
+      "pt-BR": "Nenhuma compra encontrada para este e-mail. Confirme se é o que você usou no pagamento."
+    },
+    "Resend code": {
+      "es": "Reenviar código",
+      "fr": "Renvoyer le code",
+      "de": "Code erneut senden",
+      "ja": "コードを再送信",
+      "ko": "코드 다시 보내기",
+      "zh-Hans": "重新发送验证码",
+      "pt-BR": "Reenviar código"
+    },
+    "Resend code in %lld s": {
+      "es": "Reenviar código en %lld s",
+      "fr": "Renvoyer le code dans %lld s",
+      "de": "Code erneut senden in %lld s",
+      "ja": "%lld 秒後に再送信できます",
+      "ko": "%lld초 후 다시 보내기",
+      "zh-Hans": "%lld 秒后可重新发送",
+      "pt-BR": "Reenviar código em %lld s"
+    },
+    "Restore from website purchase": {
+      "es": "Restaurar compra de la web",
+      "fr": "Restaurer un achat du site web",
+      "de": "Webkauf wiederherstellen",
+      "ja": "ウェブサイトでの購入を復元",
+      "ko": "웹사이트 구매 복원",
+      "zh-Hans": "恢复网站购买",
+      "pt-BR": "Restaurar compra do site"
+    },
+    "Send code": {
+      "es": "Enviar código",
+      "fr": "Envoyer le code",
+      "de": "Code senden",
+      "ja": "コードを送信",
+      "ko": "코드 보내기",
+      "zh-Hans": "发送验证码",
+      "pt-BR": "Enviar código"
+    },
+    "Something went wrong on our side. Please try again later.": {
+      "es": "Algo salió mal por nuestra parte. Inténtalo de nuevo más tarde.",
+      "fr": "Un problème est survenu de notre côté. Réessayez plus tard.",
+      "de": "Auf unserer Seite ist etwas schiefgelaufen. Bitte versuche es später erneut.",
+      "ja": "サーバー側で問題が発生しました。しばらくしてからもう一度お試しください。",
+      "ko": "서버에 문제가 발생했습니다. 나중에 다시 시도하세요.",
+      "zh-Hans": "我们这边出了点问题，请稍后再试。",
+      "pt-BR": "Algo deu errado do nosso lado. Tente novamente mais tarde."
+    },
+    "That code is wrong or has expired. Check it or request a new one.": {
+      "es": "El código es incorrecto o ha caducado. Compruébalo o solicita uno nuevo.",
+      "fr": "Ce code est incorrect ou a expiré. Vérifiez-le ou demandez-en un nouveau.",
+      "de": "Der Code ist falsch oder abgelaufen. Prüfe ihn oder fordere einen neuen an.",
+      "ja": "コードが正しくないか、期限切れです。確認するか、新しいコードを請求してください。",
+      "ko": "코드가 올바르지 않거나 만료되었습니다. 확인하거나 새 코드를 요청하세요.",
+      "zh-Hans": "验证码错误或已过期。请检查或重新获取。",
+      "pt-BR": "O código está incorreto ou expirou. Confira ou peça um novo."
+    },
+    "Too many attempts. Please wait a few minutes and try again.": {
+      "es": "Demasiados intentos. Espera unos minutos e inténtalo de nuevo.",
+      "fr": "Trop de tentatives. Patientez quelques minutes puis réessayez.",
+      "de": "Zu viele Versuche. Bitte warte einige Minuten und versuche es erneut.",
+      "ja": "試行回数が多すぎます。数分待ってからもう一度お試しください。",
+      "ko": "시도 횟수가 너무 많습니다. 몇 분 후에 다시 시도하세요.",
+      "zh-Hans": "尝试次数过多，请等待几分钟后重试。",
+      "pt-BR": "Muitas tentativas. Aguarde alguns minutos e tente novamente."
+    },
+    "Tours unlocked": {
+      "es": "Tours desbloqueados",
+      "fr": "Visites débloquées",
+      "de": "Touren freigeschaltet",
+      "ja": "ツアーをアンロックしました",
+      "ko": "투어 잠금 해제됨",
+      "zh-Hans": "已解锁的导览",
+      "pt-BR": "Passeios desbloqueados"
+    },
+    "Unlock": {
+      "es": "Desbloquear",
+      "fr": "Débloquer",
+      "de": "Freischalten",
+      "ja": "アンロック",
+      "ko": "잠금 해제",
+      "zh-Hans": "解锁",
+      "pt-BR": "Desbloquear"
+    },
+    "Use a different email": {
+      "es": "Usar otro correo",
+      "fr": "Utiliser une autre adresse e-mail",
+      "de": "Andere E-Mail-Adresse verwenden",
+      "ja": "別のメールアドレスを使う",
+      "ko": "다른 이메일 사용",
+      "zh-Hans": "使用其他邮箱",
+      "pt-BR": "Usar outro e-mail"
+    },
+    "You appear to be offline. Check your connection and try again.": {
+      "es": "Parece que no tienes conexión. Comprueba tu conexión e inténtalo de nuevo.",
+      "fr": "Vous semblez être hors ligne. Vérifiez votre connexion et réessayez.",
+      "de": "Du bist anscheinend offline. Prüfe deine Verbindung und versuche es erneut.",
+      "ja": "オフラインのようです。接続を確認して、もう一度お試しください。",
+      "ko": "오프라인 상태인 것 같습니다. 연결을 확인하고 다시 시도하세요.",
+      "zh-Hans": "您似乎已离线。请检查网络连接后重试。",
+      "pt-BR": "Você parece estar offline. Verifique a conexão e tente novamente."
+    },
+    "Terms of Service": {
+      "es": "Términos de servicio",
+      "fr": "Conditions d'utilisation",
+      "de": "Nutzungsbedingungen",
+      "ja": "利用規約",
+      "ko": "이용약관",
+      "zh-Hans": "服务条款",
+      "pt-BR": "Termos de Serviço"
+    },
+    "Terms and Privacy on the website": {
+      "es": "Términos y privacidad en el sitio web",
+      "fr": "Conditions et confidentialité sur le site web",
+      "de": "Bedingungen und Datenschutz auf der Website",
+      "ja": "ウェブサイトの利用規約とプライバシー",
+      "ko": "웹사이트의 이용약관 및 개인정보",
+      "zh-Hans": "网站上的条款与隐私",
+      "pt-BR": "Termos e privacidade no site"
+    },
+    "The text could not be loaded. Please see dcaudiotours.com.": {
+      "es": "No se pudo cargar el texto. Visita dcaudiotours.com.",
+      "fr": "Le texte n'a pas pu être chargé. Consultez dcaudiotours.com.",
+      "de": "Der Text konnte nicht geladen werden. Bitte besuchen Sie dcaudiotours.com.",
+      "ja": "テキストを読み込めませんでした。dcaudiotours.com をご覧ください。",
+      "ko": "텍스트를 불러올 수 없습니다. dcaudiotours.com을 확인해 주세요.",
+      "zh-Hans": "无法加载文本。请访问 dcaudiotours.com。",
+      "pt-BR": "Não foi possível carregar o texto. Visite dcaudiotours.com."
+    },
+    "Please agree to the Terms of Service to continue.": {
+      "es": "Acepta los Términos de servicio para continuar.",
+      "fr": "Acceptez les Conditions d'utilisation pour continuer.",
+      "de": "Bitte stimmen Sie den Nutzungsbedingungen zu, um fortzufahren.",
+      "ja": "続けるには利用規約に同意してください。",
+      "ko": "계속하려면 이용약관에 동의해 주세요.",
+      "zh-Hans": "请同意服务条款后继续。",
+      "pt-BR": "Aceite os Termos de Serviço para continuar."
+    }
+  },
+  "infoPlist": {
+    "NSLocationWhenInUseUsageDescription": {
+      "en": "DC Audio Tours shows where you are on the walk and tells you when you reach the next stop.",
+      "es": "DC Audio Tours muestra dónde estás en el recorrido y te avisa cuando llegas a la siguiente parada.",
+      "fr": "DC Audio Tours affiche votre position sur le parcours et vous prévient à l’arrivée au prochain arrêt.",
+      "de": "DC Audio Tours zeigt Ihnen, wo Sie auf der Route sind, und meldet sich, wenn Sie den nächsten Stopp erreichen.",
+      "ja": "DC Audio Toursは、ルート上の現在地を表示し、次のストップに着いたときにお知らせします。",
+      "ko": "DC Audio Tours는 경로에서 내 위치를 보여 주고 다음 정류장에 도착하면 알려 드립니다.",
+      "zh-Hans": "DC Audio Tours 会在导览路线上显示您的位置，并在您到达下一站时提醒您。",
+      "pt-BR": "O DC Audio Tours mostra onde você está no percurso e avisa quando você chega à próxima parada."
+    },
+    "NSLocationAlwaysAndWhenInUseUsageDescription": {
+      "en": "Allow location in the background so your phone can tell you when you arrive at the next stop, even with the screen off.",
+      "es": "Permite la ubicación en segundo plano para que tu teléfono te avise al llegar a la siguiente parada, incluso con la pantalla apagada.",
+      "fr": "Autorisez la localisation en arrière-plan pour que votre téléphone vous prévienne à l’arrivée au prochain arrêt, même écran éteint.",
+      "de": "Erlauben Sie den Standortzugriff im Hintergrund, damit Ihr Telefon Sie bei der Ankunft am nächsten Stopp benachrichtigt – auch bei ausgeschaltetem Bildschirm.",
+      "ja": "バックグラウンドでの位置情報を許可すると、画面がオフでも次のストップに着いたときにお知らせします。",
+      "ko": "백그라운드 위치를 허용하면 화면이 꺼져 있어도 다음 정류장에 도착했을 때 알려 드립니다.",
+      "zh-Hans": "允许后台定位后，即使屏幕关闭，到达下一站时手机也会提醒您。",
+      "pt-BR": "Permita a localização em segundo plano para que seu telefone avise quando você chegar à próxima parada, mesmo com a tela apagada."
+    }
   }
- },
- "infoPlist": {
-  "NSLocationWhenInUseUsageDescription": {
-   "en": "DC Audio Tours shows where you are on the walk and tells you when you reach the next stop.",
-   "es": "DC Audio Tours muestra dónde estás en el recorrido y te avisa cuando llegas a la siguiente parada.",
-   "fr": "DC Audio Tours affiche votre position sur le parcours et vous prévient à l’arrivée au prochain arrêt.",
-   "de": "DC Audio Tours zeigt Ihnen, wo Sie auf der Route sind, und meldet sich, wenn Sie den nächsten Stopp erreichen.",
-   "ja": "DC Audio Toursは、ルート上の現在地を表示し、次のストップに着いたときにお知らせします。",
-   "ko": "DC Audio Tours는 경로에서 내 위치를 보여 주고 다음 정류장에 도착하면 알려 드립니다.",
-   "zh-Hans": "DC Audio Tours 会在导览路线上显示您的位置，并在您到达下一站时提醒您。",
-   "pt-BR": "O DC Audio Tours mostra onde você está no percurso e avisa quando você chega à próxima parada."
-  },
-  "NSLocationAlwaysAndWhenInUseUsageDescription": {
-   "en": "Allow location in the background so your phone can tell you when you arrive at the next stop, even with the screen off.",
-   "es": "Permite la ubicación en segundo plano para que tu teléfono te avise al llegar a la siguiente parada, incluso con la pantalla apagada.",
-   "fr": "Autorisez la localisation en arrière-plan pour que votre téléphone vous prévienne à l’arrivée au prochain arrêt, même écran éteint.",
-   "de": "Erlauben Sie den Standortzugriff im Hintergrund, damit Ihr Telefon Sie bei der Ankunft am nächsten Stopp benachrichtigt – auch bei ausgeschaltetem Bildschirm.",
-   "ja": "バックグラウンドでの位置情報を許可すると、画面がオフでも次のストップに着いたときにお知らせします。",
-   "ko": "백그라운드 위치를 허용하면 화면이 꺼져 있어도 다음 정류장에 도착했을 때 알려 드립니다.",
-   "zh-Hans": "允许后台定位后，即使屏幕关闭，到达下一站时手机也会提醒您。",
-   "pt-BR": "Permita a localização em segundo plano para que seu telefone avise quando você chegar à próxima parada, mesmo com a tela apagada."
-  }
- }
 }

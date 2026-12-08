@@ -69,6 +69,7 @@ struct SettingsView: View {
                         }
                     }
                 }
+                LegalSettingsSection()
 
                 Section("About") {
                     LabeledContent("Version", value: version)

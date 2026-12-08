@@ -1,0 +1,861 @@
+{
+  "version": "v1",
+  "languages": {
+    "en": {
+      "terms": {
+        "title": "Terms of Service & Liability Waiver",
+        "updated": "Last updated: May 2026",
+        "agreeLabel": "I have read and agree to the Terms of Service and Liability Waiver, including the full assumption of all risks associated with using this app.",
+        "sections": [
+          {
+            "id": "what",
+            "title": "What This App Is",
+            "body": "What's Up Metro DC is an unofficial self-guided audio tour and Metro exploration app operated by Fettink LLC. It is not affiliated with, endorsed by, sponsored by, or connected to WMATA, the Washington Metropolitan Area Transit Authority, the District of Columbia government, or any venue, business, attraction, or landmark mentioned in the app."
+          },
+          {
+            "id": "risk",
+            "title": "Assumption of Risk",
+            "body": "Self-guided tours take place in real public spaces and involve real-world navigation, walking, and transit use. You voluntarily assume all risks associated with using this app, including but not limited to physical injury, property damage, theft, illness, exposure to weather or crowds, accidents, missed transportation, and reliance on inaccurate or outdated information. You are solely responsible for your own safety, decisions, surroundings, and conduct at all times. Always obey traffic laws, transit rules, posted signs, venue policies, and instructions from public officials."
+          },
+          {
+            "id": "warranty",
+            "title": "No Warranties",
+            "body": "This app and all tours are provided AS-IS and AS-AVAILABLE without warranties of any kind, express or implied. Fettink LLC expressly disclaims all warranties including merchantability, fitness for a particular purpose, accuracy, and non-infringement. Train times, route conditions, accessibility, neighborhood information, and place listings may be inaccurate, delayed, or unavailable. We make no guarantee that the app will be uninterrupted, error-free, or free of harmful components."
+          },
+          {
+            "id": "liability",
+            "title": "Limitation of Liability",
+            "body": "TO THE MAXIMUM EXTENT PERMITTED BY LAW, FETTINK LLC AND ITS OWNERS, OFFICERS, EMPLOYEES, AND AGENTS SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES — INCLUDING PERSONAL INJURY, PROPERTY DAMAGE, LOST PROFITS, OR LOSS OF DATA — ARISING FROM YOUR USE OF OR INABILITY TO USE THE APP OR ANY TOUR, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. OUR TOTAL LIABILITY SHALL NOT EXCEED THE GREATER OF THE AMOUNT YOU PAID TO FETTINK LLC IN THE PAST 12 MONTHS OR TWENTY DOLLARS ($20)."
+          },
+          {
+            "id": "thirdParty",
+            "title": "Third-Party Services",
+            "body": "The app relies on third-party services including WMATA (train data), Stripe (payments), Google Analytics (usage analytics), and Google Firebase and Google Cloud (hosting and storage). The audio narration is produced with AI voices from ElevenLabs. We do not control and are not responsible for the accuracy, availability, or conduct of these services. Your use of payment processing is also subject to Stripe's terms of service."
+          },
+          {
+            "id": "ai",
+            "title": "AI-Generated Content",
+            "body": "The audio narration in this app is read by AI-generated voices, and the written scripts and translations were prepared with the help of AI tools and reviewed by us. We work to keep them accurate, but they can contain errors, and facts such as hours, ticket rules, prices, entrances and closures change often. Always check the official site of a place before you go. Treat the tours as entertainment and general information, not as professional, safety or navigation advice."
+          },
+          {
+            "id": "privacy",
+            "title": "Privacy",
+            "body": "We do not sell your data or run ads. Location is used only in your browser and never transmitted to our servers. We collect anonymous usage analytics via Google Analytics and lightweight internal analytics. We store email addresses only when you voluntarily provide them for purchase restoration or updates. You may request deletion of your data by emailing customerservice@fettink.com."
+          },
+          {
+            "id": "changes",
+            "title": "Changes to These Terms",
+            "body": "Fettink LLC reserves the right to update these terms at any time. Changes take effect upon posting. Continued use of the app after changes constitutes acceptance of the revised terms. The date at the top of this document reflects the most recent update."
+          },
+          {
+            "id": "operator",
+            "title": "Governing Law & Disputes",
+            "body": "These terms are governed by the laws of the District of Columbia, United States. Any dispute arising from these terms or your use of the app shall be resolved by binding individual arbitration — not class action — under AAA rules in Washington, DC. You waive any right to a jury trial or participation in any class or collective proceeding."
+          },
+          {
+            "id": "contact",
+            "title": "Contact",
+            "body": "For support or legal notices, contact Fettink LLC at customerservice@fettink.com. We are a small team and will respond promptly."
+          }
+        ]
+      },
+      "privacy": {
+        "title": "Privacy Policy",
+        "updated": "Last updated: May 2026",
+        "draft": true,
+        "draftNotice": "DRAFT, pending legal review. This summary describes how the iOS app handles data. Where it differs from the Terms of Service, please contact us.",
+        "sections": [
+          {
+            "id": "termsSummary",
+            "title": "Privacy",
+            "body": "We do not sell your data or run ads. Location is used only in your browser and never transmitted to our servers. We collect anonymous usage analytics via Google Analytics and lightweight internal analytics. We store email addresses only when you voluntarily provide them for purchase restoration or updates. You may request deletion of your data by emailing customerservice@fettink.com."
+          },
+          {
+            "id": "collect",
+            "title": "What we collect",
+            "body": "The app has no accounts and does not ask for your name or email address. We do not sell your data, and the app contains no advertising and no tracking of you across other companies' apps or websites."
+          },
+          {
+            "id": "location",
+            "title": "Location",
+            "body": "Your location is used on your device to show where you are on the map, to alert you when you arrive at the next stop (including with the screen off, if you allow Always access), and to start walking directions. It is not sent to our servers. To calculate a walking route, the app asks Apple Maps, so Apple receives the start and end points of that route under Apple's privacy policy. You can change location access at any time in iOS Settings."
+          },
+          {
+            "id": "audio",
+            "title": "Audio streaming",
+            "body": "Narration is streamed from dcaudiotours.com. Like any web server, it receives technical information that comes with each request, such as your IP address and the audio file you asked for. Audio is hosted on Google Firebase and Google Cloud."
+          },
+          {
+            "id": "purchases",
+            "title": "Purchases",
+            "body": "Purchases are made through the App Store and processed by Apple. We never see your card or payment details. To unlock the audio you bought, the app sends Apple's proof of purchase to our server for verification."
+          },
+          {
+            "id": "device",
+            "title": "Stored on your device",
+            "body": "The app keeps your language choice, listening progress, playback speed and your acceptance of the Terms on your device only."
+          },
+          {
+            "id": "thirdparties",
+            "title": "Third parties",
+            "body": "Apple (App Store, Maps), Google Firebase and Google Cloud (hosting and storage) and ElevenLabs (the AI voices, produced in advance; no data about you is sent to ElevenLabs by the app) are involved in providing the app. See Third-Party Services in the Terms of Service."
+          },
+          {
+            "id": "deletion",
+            "title": "Questions and deletion requests",
+            "body": "To ask a question or to request deletion of any data we hold about you, email customerservice@fettink.com."
+          }
+        ]
+      }
+    },
+    "es": {
+      "terms": {
+        "title": "Términos de servicio y exención de responsabilidad",
+        "updated": "Última actualización: mayo de 2026",
+        "agreeLabel": "He leído y acepto los Términos de servicio y la exención de responsabilidad, incluida la asunción total de todos los riesgos asociados al uso de esta aplicación.",
+        "sections": [
+          {
+            "id": "what",
+            "title": "Qué es esta app",
+            "body": "What's Up Metro DC es una app no oficial de exploración urbana autoguiada operada por Fettink LLC. No está afiliada, respaldada ni conectada con WMATA, el gobierno de DC ni con ningún lugar, negocio o atracción mencionados en la app."
+          },
+          {
+            "id": "risk",
+            "title": "Úsela bajo su propio riesgo",
+            "body": "Usted es el único responsable de sus decisiones, ruta, horarios, entorno y seguridad personal al usar la app o realizar cualquier tour autoguiado. Siga siempre las leyes de tránsito, las normas del transporte, la señalización, las políticas de los lugares, el clima y las instrucciones oficiales."
+          },
+          {
+            "id": "warranty",
+            "title": "Sin garantías",
+            "body": "Esta app y todos los tours se ofrecen tal cual, solo con fines informativos y de entretenimiento. Los horarios, direcciones a pie, condiciones de la ruta, accesibilidad, información del vecindario, lugares y eventos pueden ser inexactos, tardíos, no estar disponibles o cambiar sin previo aviso."
+          },
+          {
+            "id": "liability",
+            "title": "Asunción de riesgo y exención de responsabilidad",
+            "body": "Al usar la app o participar en cualquier tour, usted asume todo riesgo de lesión, pérdida, daño, robo, demora, pérdida de transporte, clima, accidentes u otros perjuicios. Fettink LLC y los creadores de la app no son responsables de nada que pueda ocurrir antes, durante o después de su tour o del uso de la app."
+          },
+          {
+            "id": "thirdParty",
+            "title": "Servicios y lugares de terceros",
+            "body": "La app usa servicios de terceros como WMATA (datos de trenes), Stripe (pagos), Google Analytics (analítica de uso) y Google Firebase y Google Cloud (alojamiento y almacenamiento). La narración en audio se produce con voces de IA de ElevenLabs. La app enlaza a datos, mapas, negocios, lugares y fuentes de entradas de terceros. No controlamos ni garantizamos su exactitud, seguridad, disponibilidad, precios o conducta, y cualquier visita es completamente bajo su propia decisión y riesgo."
+          },
+          {
+            "id": "ai",
+            "title": "Contenido generado con IA",
+            "body": "La narración en audio de esta app la leen voces generadas por IA, y los guiones escritos y las traducciones se prepararon con ayuda de herramientas de IA y fueron revisados por nosotros. Procuramos que sean exactos, pero pueden contener errores, y datos como horarios, normas de entradas, precios, accesos y cierres cambian a menudo. Consulta siempre el sitio oficial de cada lugar antes de ir. Considera los tours como entretenimiento e información general, no como asesoramiento profesional, de seguridad o de navegación."
+          },
+          {
+            "id": "privacy",
+            "title": "Privacidad",
+            "body": "No vendemos sus datos ni mostramos anuncios. La ubicación permanece local en su navegador. Usamos analítica anónima ligera para el rendimiento de las vistas previas y el pago, y solo almacenamos correos electrónicos cuando usted los envía voluntariamente para actualizaciones, ofertas o restauración de compras."
+          },
+          {
+            "id": "changes",
+            "title": "Cambios",
+            "body": "Podemos actualizar estos términos en cualquier momento. El uso continuado de la app significa que acepta la versión vigente de estos términos."
+          },
+          {
+            "id": "operator",
+            "title": "Operador",
+            "body": "Este proyecto es operado por Fettink LLC. El nombre de la app sigue siendo What's Up Metro DC."
+          },
+          {
+            "id": "contact",
+            "title": "Contacto",
+            "body": "Para atención al cliente, escriba a customerservice@fettink.com."
+          }
+        ]
+      },
+      "privacy": {
+        "title": "Política de privacidad",
+        "updated": "Última actualización: mayo de 2026",
+        "draft": true,
+        "draftNotice": "BORRADOR, pendiente de revisión legal. Este resumen describe cómo la app de iOS trata los datos. Si difiere de los Términos de servicio, contáctanos.",
+        "sections": [
+          {
+            "id": "termsSummary",
+            "title": "Privacidad",
+            "body": "No vendemos sus datos ni mostramos anuncios. La ubicación permanece local en su navegador. Usamos analítica anónima ligera para el rendimiento de las vistas previas y el pago, y solo almacenamos correos electrónicos cuando usted los envía voluntariamente para actualizaciones, ofertas o restauración de compras."
+          },
+          {
+            "id": "collect",
+            "title": "Qué recopilamos",
+            "body": "La app no tiene cuentas y no te pide tu nombre ni tu correo electrónico. No vendemos tus datos, y la app no contiene publicidad ni te rastrea en apps o sitios web de otras empresas."
+          },
+          {
+            "id": "location",
+            "title": "Ubicación",
+            "body": "Tu ubicación se usa en tu dispositivo para mostrarte en el mapa, avisarte cuando llegas a la siguiente parada (incluso con la pantalla apagada, si permites el acceso «Siempre») e iniciar indicaciones a pie. No se envía a nuestros servidores. Para calcular una ruta a pie, la app consulta Apple Maps, por lo que Apple recibe los puntos de inicio y fin de esa ruta según la política de privacidad de Apple. Puedes cambiar el acceso a la ubicación en cualquier momento en Ajustes de iOS."
+          },
+          {
+            "id": "audio",
+            "title": "Transmisión de audio",
+            "body": "La narración se transmite desde dcaudiotours.com. Como cualquier servidor web, recibe la información técnica que acompaña a cada solicitud, como tu dirección IP y el archivo de audio solicitado. El audio está alojado en Google Firebase y Google Cloud."
+          },
+          {
+            "id": "purchases",
+            "title": "Compras",
+            "body": "Las compras se realizan a través de la App Store y las procesa Apple. Nunca vemos los datos de tu tarjeta ni de pago. Para desbloquear el audio que compraste, la app envía a nuestro servidor el comprobante de compra de Apple para verificarlo."
+          },
+          {
+            "id": "device",
+            "title": "Guardado en tu dispositivo",
+            "body": "La app guarda únicamente en tu dispositivo tu idioma, tu progreso de escucha, la velocidad de reproducción y tu aceptación de los Términos."
+          },
+          {
+            "id": "thirdparties",
+            "title": "Terceros",
+            "body": "Apple (App Store, Mapas), Google Firebase y Google Cloud (alojamiento y almacenamiento) y ElevenLabs (las voces de IA, producidas con antelación; la app no envía a ElevenLabs ningún dato sobre ti) intervienen en la prestación de la app. Consulta Servicios de terceros en los Términos de servicio."
+          },
+          {
+            "id": "deletion",
+            "title": "Preguntas y solicitudes de eliminación",
+            "body": "Para hacer una pregunta o solicitar la eliminación de los datos que tengamos sobre ti, escribe a customerservice@fettink.com."
+          }
+        ]
+      }
+    },
+    "fr": {
+      "terms": {
+        "title": "Conditions d'utilisation et décharge de responsabilité",
+        "updated": "Dernière mise à jour : mai 2026",
+        "agreeLabel": "J'ai lu et j'accepte les conditions d'utilisation et la décharge de responsabilité, y compris l'acceptation pleine et entière de tous les risques liés à l'utilisation de cette application.",
+        "sections": [
+          {
+            "id": "what",
+            "title": "Ce qu'est cette application",
+            "body": "What's Up Metro DC est une application non officielle d'exploration urbaine autoguidée exploitée par Fettink LLC. Elle n'est ni affiliée, ni approuvée, ni liée à WMATA, au gouvernement de DC, ni à un lieu, commerce ou site mentionné dans l'application."
+          },
+          {
+            "id": "risk",
+            "title": "Utilisation à vos risques",
+            "body": "Vous êtes seul responsable de vos choix, de votre itinéraire, de votre timing, de votre environnement et de votre sécurité personnelle lorsque vous utilisez l'application ou participez à une visite autoguidée. Respectez toujours les lois, les règles du transport, la signalisation, la météo et les consignes officielles."
+          },
+          {
+            "id": "warranty",
+            "title": "Aucune garantie",
+            "body": "Cette application et toutes les visites sont fournies en l'état à des fins d'information et de divertissement uniquement. Les horaires, itinéraires, conditions, informations d'accessibilité, lieux et événements peuvent être inexacts, retardés, indisponibles ou changer sans préavis."
+          },
+          {
+            "id": "liability",
+            "title": "Acceptation des risques et exonération de responsabilité",
+            "body": "En utilisant l'application ou en participant à une visite, vous assumez tous les risques de blessure, perte, dommage, vol, retard, transport manqué, exposition aux intempéries, accident ou autre préjudice. Fettink LLC et les créateurs de l'application ne sont pas responsables de ce qui pourrait arriver avant, pendant ou après votre visite."
+          },
+          {
+            "id": "thirdParty",
+            "title": "Services et lieux tiers",
+            "body": "L'application s'appuie sur des services tiers, dont WMATA (données des trains), Stripe (paiements), Google Analytics (statistiques d'usage) et Google Firebase et Google Cloud (hébergement et stockage). La narration audio est produite avec des voix d'IA d'ElevenLabs. L'application renvoie vers des données, cartes, commerces, lieux et billetteries tiers. Nous ne contrôlons ni ne garantissons leur exactitude, leur sécurité, leur disponibilité, leurs prix ou leur conduite."
+          },
+          {
+            "id": "ai",
+            "title": "Contenu généré par IA",
+            "body": "La narration audio de cette application est lue par des voix générées par IA, et les textes et traductions ont été préparés avec l'aide d'outils d'IA, puis relus par nos soins. Nous veillons à leur exactitude, mais ils peuvent contenir des erreurs, et des informations comme les horaires, les règles de billetterie, les prix, les entrées et les fermetures changent souvent. Consultez toujours le site officiel d'un lieu avant d'y aller. Considérez les visites comme un divertissement et une information générale, et non comme un conseil professionnel, de sécurité ou de navigation."
+          },
+          {
+            "id": "privacy",
+            "title": "Confidentialité",
+            "body": "Nous ne vendons pas vos données et n'affichons pas de publicité. La localisation reste locale dans votre navigateur. Nous utilisons une analyse anonyme légère pour les aperçus et le paiement, et nous ne stockons les adresses e-mail que lorsque vous les soumettez volontairement."
+          },
+          {
+            "id": "changes",
+            "title": "Modifications",
+            "body": "Nous pouvons mettre à jour ces conditions à tout moment. La poursuite de l'utilisation de l'application vaut acceptation de la version actuelle."
+          },
+          {
+            "id": "operator",
+            "title": "Exploitant",
+            "body": "Ce projet est exploité par Fettink LLC. Le nom public de l'application reste What's Up Metro DC."
+          },
+          {
+            "id": "contact",
+            "title": "Contact",
+            "body": "Pour l'assistance client, contactez customerservice@fettink.com."
+          }
+        ]
+      },
+      "privacy": {
+        "title": "Politique de confidentialité",
+        "updated": "Dernière mise à jour : mai 2026",
+        "draft": true,
+        "draftNotice": "BROUILLON, en attente de validation juridique. Ce résumé décrit comment l'app iOS traite les données. En cas de différence avec les Conditions d'utilisation, contactez-nous.",
+        "sections": [
+          {
+            "id": "termsSummary",
+            "title": "Confidentialité",
+            "body": "Nous ne vendons pas vos données et n'affichons pas de publicité. La localisation reste locale dans votre navigateur. Nous utilisons une analyse anonyme légère pour les aperçus et le paiement, et nous ne stockons les adresses e-mail que lorsque vous les soumettez volontairement."
+          },
+          {
+            "id": "collect",
+            "title": "Ce que nous collectons",
+            "body": "L'app n'a pas de comptes et ne vous demande ni votre nom ni votre adresse e-mail. Nous ne vendons pas vos données, et l'app ne contient aucune publicité ni aucun suivi de votre activité dans les apps ou sites d'autres entreprises."
+          },
+          {
+            "id": "location",
+            "title": "Localisation",
+            "body": "Votre position est utilisée sur votre appareil pour vous situer sur la carte, vous avertir à l'arrivée au prochain arrêt (même écran éteint, si vous autorisez l'accès « Toujours ») et lancer l'itinéraire à pied. Elle n'est pas envoyée à nos serveurs. Pour calculer un itinéraire à pied, l'app interroge Apple Plans : Apple reçoit donc les points de départ et d'arrivée de cet itinéraire, selon sa propre politique de confidentialité. Vous pouvez modifier l'accès à la localisation à tout moment dans les Réglages iOS."
+          },
+          {
+            "id": "audio",
+            "title": "Lecture audio en streaming",
+            "body": "La narration est diffusée depuis dcaudiotours.com. Comme tout serveur web, celui-ci reçoit les informations techniques qui accompagnent chaque requête, comme votre adresse IP et le fichier audio demandé. L'audio est hébergé sur Google Firebase et Google Cloud."
+          },
+          {
+            "id": "purchases",
+            "title": "Achats",
+            "body": "Les achats se font via l'App Store et sont traités par Apple. Nous ne voyons jamais vos données de carte ou de paiement. Pour débloquer l'audio acheté, l'app envoie à notre serveur la preuve d'achat d'Apple afin de la vérifier."
+          },
+          {
+            "id": "device",
+            "title": "Stocké sur votre appareil",
+            "body": "L'app conserve uniquement sur votre appareil votre choix de langue, votre progression d'écoute, la vitesse de lecture et votre acceptation des Conditions."
+          },
+          {
+            "id": "thirdparties",
+            "title": "Tiers",
+            "body": "Apple (App Store, Plans), Google Firebase et Google Cloud (hébergement et stockage) et ElevenLabs (les voix IA, produites à l'avance ; l'app n'envoie aucune donnée vous concernant à ElevenLabs) interviennent dans le fonctionnement de l'app. Voir Services tiers dans les Conditions d'utilisation."
+          },
+          {
+            "id": "deletion",
+            "title": "Questions et demandes de suppression",
+            "body": "Pour poser une question ou demander la suppression des données que nous détenons sur vous, écrivez à customerservice@fettink.com."
+          }
+        ]
+      }
+    },
+    "de": {
+      "terms": {
+        "title": "Nutzungsbedingungen & Haftungsausschluss",
+        "updated": "Zuletzt aktualisiert: Mai 2026",
+        "agreeLabel": "Ich habe die Nutzungsbedingungen und den Haftungsausschluss gelesen und stimme ihnen zu, einschließlich der vollständigen Übernahme aller mit der Nutzung dieser App verbundenen Risiken.",
+        "sections": [
+          {
+            "id": "what",
+            "title": "Was diese App ist",
+            "body": "What's Up Metro DC ist eine inoffizielle, selbstgeführte Stadterkundungs-App von Fettink LLC. Sie ist nicht mit WMATA, der Stadtregierung von DC oder genannten Orten oder Unternehmen verbunden oder von ihnen unterstützt."
+          },
+          {
+            "id": "risk",
+            "title": "Nutzung auf eigenes Risiko",
+            "body": "Sie sind allein für Ihre Entscheidungen, Route, Zeitplanung, Umgebung und persönliche Sicherheit verantwortlich, wenn Sie die App oder eine selbstgeführte Tour nutzen. Beachten Sie stets Verkehrsregeln, ÖPNV-Regeln, Beschilderungen, Wetterhinweise und offizielle Anweisungen."
+          },
+          {
+            "id": "warranty",
+            "title": "Keine Gewährleistung",
+            "body": "Diese App und alle Touren werden wie besehen nur zu Informations- und Unterhaltungszwecken bereitgestellt. Fahrzeiten, Fußwege, Routenbedingungen, Barrierefreiheit, Ortsinformationen und Eventdaten können ungenau, verspätet, nicht verfügbar oder ohne Vorankündigung geändert sein."
+          },
+          {
+            "id": "liability",
+            "title": "Risikoübernahme und Haftungsausschluss",
+            "body": "Durch die Nutzung der App oder Teilnahme an einer Tour übernehmen Sie sämtliche Risiken für Verletzungen, Verlust, Schäden, Diebstahl, Verzögerungen, verpasste Verkehrsmittel, Wetterbelastung, Unfälle oder sonstige Schäden. Fettink LLC und die Ersteller der App haften nicht für Ereignisse vor, während oder nach Ihrer Tour."
+          },
+          {
+            "id": "thirdParty",
+            "title": "Drittanbieter-Dienste und Orte",
+            "body": "Die App nutzt Drittanbieter-Dienste, darunter WMATA (Zugdaten), Stripe (Zahlungen), Google Analytics (Nutzungsanalyse) sowie Google Firebase und Google Cloud (Hosting und Speicher). Die Audio-Erzählung wird mit KI-Stimmen von ElevenLabs erzeugt. Die App verlinkt auf Daten, Karten, Unternehmen, Orte und Ticketquellen von Drittanbietern. Wir kontrollieren oder garantieren deren Genauigkeit, Sicherheit, Verfügbarkeit, Preise oder Verhalten nicht."
+          },
+          {
+            "id": "ai",
+            "title": "KI-generierte Inhalte",
+            "body": "Die Audio-Erzählung in dieser App wird von KI-generierten Stimmen gesprochen, und die Texte und Übersetzungen wurden mit Hilfe von KI-Werkzeugen erstellt und von uns überprüft. Wir bemühen uns um Genauigkeit, sie können aber Fehler enthalten, und Angaben wie Öffnungszeiten, Ticketregeln, Preise, Eingänge und Schließungen ändern sich oft. Prüfen Sie vor dem Besuch immer die offizielle Website des jeweiligen Ortes. Betrachten Sie die Touren als Unterhaltung und allgemeine Information, nicht als fachliche, Sicherheits- oder Navigationsberatung."
+          },
+          {
+            "id": "privacy",
+            "title": "Datenschutz",
+            "body": "Wir verkaufen Ihre Daten nicht und schalten keine Werbung. Der Standort bleibt lokal in Ihrem Browser. Wir verwenden leichte anonyme Produktanalysen und speichern E-Mail-Adressen nur, wenn Sie diese freiwillig für Updates, Angebote oder Wiederherstellung eingeben."
+          },
+          {
+            "id": "changes",
+            "title": "Änderungen",
+            "body": "Wir können diese Bedingungen jederzeit aktualisieren. Wenn Sie die App weiter nutzen, akzeptieren Sie die jeweils aktuelle Version."
+          },
+          {
+            "id": "operator",
+            "title": "Betreiber",
+            "body": "Dieses Projekt wird von Fettink LLC betrieben. Der öffentliche App-Name bleibt What's Up Metro DC."
+          },
+          {
+            "id": "contact",
+            "title": "Kontakt",
+            "body": "Für den Kundensupport schreiben Sie an customerservice@fettink.com."
+          }
+        ]
+      },
+      "privacy": {
+        "title": "Datenschutzerklärung",
+        "updated": "Zuletzt aktualisiert: Mai 2026",
+        "draft": true,
+        "draftNotice": "ENTWURF, rechtliche Prüfung steht aus. Diese Zusammenfassung beschreibt, wie die iOS-App mit Daten umgeht. Bei Abweichungen von den Nutzungsbedingungen kontaktieren Sie uns bitte.",
+        "sections": [
+          {
+            "id": "termsSummary",
+            "title": "Datenschutz",
+            "body": "Wir verkaufen Ihre Daten nicht und schalten keine Werbung. Der Standort bleibt lokal in Ihrem Browser. Wir verwenden leichte anonyme Produktanalysen und speichern E-Mail-Adressen nur, wenn Sie diese freiwillig für Updates, Angebote oder Wiederherstellung eingeben."
+          },
+          {
+            "id": "collect",
+            "title": "Was wir erheben",
+            "body": "Die App hat keine Konten und fragt weder nach Ihrem Namen noch nach Ihrer E-Mail-Adresse. Wir verkaufen Ihre Daten nicht, und die App enthält weder Werbung noch Tracking über Apps oder Websites anderer Unternehmen hinweg."
+          },
+          {
+            "id": "location",
+            "title": "Standort",
+            "body": "Ihr Standort wird auf Ihrem Gerät verwendet, um Sie auf der Karte anzuzeigen, Sie bei der Ankunft an der nächsten Station zu benachrichtigen (auch bei ausgeschaltetem Bildschirm, wenn Sie den Zugriff „Immer“ erlauben) und Fußwegnavigation zu starten. Er wird nicht an unsere Server gesendet. Zur Berechnung einer Fußgängerroute fragt die App Apple Karten ab; Apple erhält dabei Start- und Zielpunkt der Route gemäß der Datenschutzrichtlinie von Apple. Den Standortzugriff können Sie jederzeit in den iOS-Einstellungen ändern."
+          },
+          {
+            "id": "audio",
+            "title": "Audio-Streaming",
+            "body": "Die Erzählung wird von dcaudiotours.com gestreamt. Wie jeder Webserver erhält dieser die technischen Informationen, die mit jeder Anfrage übermittelt werden, etwa Ihre IP-Adresse und die angeforderte Audiodatei. Das Audio wird auf Google Firebase und Google Cloud gehostet."
+          },
+          {
+            "id": "purchases",
+            "title": "Käufe",
+            "body": "Käufe erfolgen über den App Store und werden von Apple abgewickelt. Ihre Karten- oder Zahlungsdaten sehen wir nie. Um das gekaufte Audio freizuschalten, sendet die App den Kaufnachweis von Apple zur Überprüfung an unseren Server."
+          },
+          {
+            "id": "device",
+            "title": "Auf Ihrem Gerät gespeichert",
+            "body": "Die App speichert Ihre Sprachwahl, Ihren Hörfortschritt, die Wiedergabegeschwindigkeit und Ihre Zustimmung zu den Bedingungen ausschließlich auf Ihrem Gerät."
+          },
+          {
+            "id": "thirdparties",
+            "title": "Dritte",
+            "body": "Apple (App Store, Karten), Google Firebase und Google Cloud (Hosting und Speicher) sowie ElevenLabs (die KI-Stimmen, vorab erzeugt; die App sendet keine Daten über Sie an ElevenLabs) sind am Betrieb der App beteiligt. Siehe Drittanbieter-Dienste in den Nutzungsbedingungen."
+          },
+          {
+            "id": "deletion",
+            "title": "Fragen und Löschanfragen",
+            "body": "Für Fragen oder um die Löschung von Daten zu verlangen, die wir über Sie gespeichert haben, schreiben Sie an customerservice@fettink.com."
+          }
+        ]
+      }
+    },
+    "ja": {
+      "terms": {
+        "title": "利用規約および免責事項",
+        "updated": "最終更新：2026年5月",
+        "agreeLabel": "利用規約および免責事項を読み、本アプリの使用に伴うすべてのリスクを全面的に引き受けることを含め、これに同意します。",
+        "sections": [
+          {
+            "id": "what",
+            "title": "このアプリについて",
+            "body": "What's Up Metro DC は Fettink LLC が運営する非公式のセルフガイド型街歩きアプリです。WMATA、DC政府、またはアプリ内で紹介される施設・事業者とは提携していません。"
+          },
+          {
+            "id": "risk",
+            "title": "自己責任でご利用ください",
+            "body": "アプリやセルフガイドツアーの利用中は、ルート、時間、周囲の状況、身の安全について利用者自身が責任を負います。交通ルール、施設ルール、天候、公式案内に必ず従ってください。"
+          },
+          {
+            "id": "warranty",
+            "title": "保証について",
+            "body": "このアプリとすべてのツアーは情報提供および娯楽目的で現状のまま提供されます。列車時刻、徒歩案内、施設情報、イベント情報などは不正確・遅延・変更される場合があります。"
+          },
+          {
+            "id": "liability",
+            "title": "リスク引受けと免責",
+            "body": "本アプリまたはツアーを利用することで、けが、損失、盗難、遅延、事故、悪天候などのあらゆるリスクを利用者が負うものとします。Fettink LLC およびアプリ制作者は責任を負いません。"
+          },
+          {
+            "id": "thirdParty",
+            "title": "第三者サービスと場所",
+            "body": "このアプリは、WMATA（列車データ）、Stripe（決済）、Google Analytics（利用状況分析）、Google FirebaseおよびGoogle Cloud（ホスティングとストレージ）などの第三者サービスを利用しています。音声ナレーションは、ElevenLabsのAI音声で制作されています。アプリには第三者の地図、データ、店舗、会場、チケットサービスへのリンクが含まれます。それらの正確性、安全性、価格、可用性は保証されません。"
+          },
+          {
+            "id": "ai",
+            "title": "AI生成コンテンツ",
+            "body": "このアプリの音声ナレーションはAI生成の音声で読み上げられており、原稿と翻訳はAIツールの助けを借りて作成し、当社で確認しています。正確を期していますが、誤りが含まれる場合があり、開館時間、チケットのルール、料金、入口、閉鎖などの情報は頻繁に変わります。お出かけの前には、必ず各スポットの公式サイトをご確認ください。ツアーは娯楽および一般的な情報であり、専門的な助言、安全上の助言、ナビゲーションの助言ではありません。"
+          },
+          {
+            "id": "privacy",
+            "title": "プライバシー",
+            "body": "当社はデータを販売せず、広告も表示しません。位置情報はブラウザ内に留まります。匿名の軽量分析を使用し、メールアドレスは更新情報や購入復元のために任意で送信された場合のみ保存します。"
+          },
+          {
+            "id": "changes",
+            "title": "変更",
+            "body": "本規約はいつでも更新される場合があります。アプリを継続利用することで最新の規約に同意したものとみなされます。"
+          },
+          {
+            "id": "operator",
+            "title": "運営者",
+            "body": "このプロジェクトは Fettink LLC により運営されています。公開アプリ名は What's Up Metro DC のままです。"
+          },
+          {
+            "id": "contact",
+            "title": "お問い合わせ",
+            "body": "カスタマーサポートは customerservice@fettink.com までご連絡ください。"
+          }
+        ]
+      },
+      "privacy": {
+        "title": "プライバシーポリシー",
+        "updated": "最終更新：2026年5月",
+        "draft": true,
+        "draftNotice": "草案（法務確認待ち）。この要約は iOS アプリがデータをどのように扱うかを説明しています。利用規約と異なる点がある場合はご連絡ください。",
+        "sections": [
+          {
+            "id": "termsSummary",
+            "title": "プライバシー",
+            "body": "当社はデータを販売せず、広告も表示しません。位置情報はブラウザ内に留まります。匿名の軽量分析を使用し、メールアドレスは更新情報や購入復元のために任意で送信された場合のみ保存します。"
+          },
+          {
+            "id": "collect",
+            "title": "収集する情報",
+            "body": "このアプリにはアカウントがなく、お名前やメールアドレスをお尋ねすることはありません。お客様のデータを販売することはなく、広告も、他社のアプリやウェブサイトをまたいだトラッキングもありません。"
+          },
+          {
+            "id": "location",
+            "title": "位置情報",
+            "body": "位置情報は、地図上の現在地の表示、次のスポットへの到着通知（「常に」を許可した場合は画面オフ時も）、徒歩ルート案内の開始のために、お使いのデバイス上で利用されます。当社のサーバーには送信されません。徒歩ルートの計算にはApple マップを利用するため、ルートの出発地と目的地は Apple のプライバシーポリシーに従って Apple に送信されます。位置情報へのアクセスは iOS の設定でいつでも変更できます。"
+          },
+          {
+            "id": "audio",
+            "title": "音声のストリーミング",
+            "body": "ナレーションは dcaudiotours.com からストリーミングされます。一般的なウェブサーバーと同様に、IP アドレスやリクエストした音声ファイルなど、各リクエストに付随する技術情報がサーバーに届きます。音声は Google Firebase および Google Cloud でホストされています。"
+          },
+          {
+            "id": "purchases",
+            "title": "購入",
+            "body": "購入は App Store を通じて行われ、Apple が処理します。カード情報や支払い情報を当社が見ることはありません。購入した音声を利用可能にするため、アプリは Apple の購入証明を検証のために当社のサーバーに送信します。"
+          },
+          {
+            "id": "device",
+            "title": "デバイスに保存される情報",
+            "body": "言語の選択、再生の進捗、再生速度、利用規約への同意は、お使いのデバイスにのみ保存されます。"
+          },
+          {
+            "id": "thirdparties",
+            "title": "第三者",
+            "body": "アプリの提供には、Apple（App Store、マップ）、Google Firebase および Google Cloud（ホスティングとストレージ）、ElevenLabs（事前に生成された AI 音声。アプリがお客様に関するデータを ElevenLabs に送信することはありません）が関わっています。利用規約の「第三者サービス」もご覧ください。"
+          },
+          {
+            "id": "deletion",
+            "title": "お問い合わせと削除のご依頼",
+            "body": "ご質問や、当社が保有するお客様のデータの削除をご希望の場合は、customerservice@fettink.com までメールでご連絡ください。"
+          }
+        ]
+      }
+    },
+    "ko": {
+      "terms": {
+        "title": "이용약관 및 책임 면책",
+        "updated": "최종 업데이트: 2026년 5월",
+        "agreeLabel": "본 앱 사용과 관련된 모든 위험의 전적인 부담을 포함하여 이용약관 및 책임 면책을 읽었으며 이에 동의합니다.",
+        "sections": [
+          {
+            "id": "what",
+            "title": "앱 소개",
+            "body": "What's Up Metro DC는 Fettink LLC가 운영하는 비공식 셀프 가이드 도시 탐험 앱입니다. WMATA, DC 정부, 또는 앱에 언급된 시설과 제휴되어 있지 않습니다."
+          },
+          {
+            "id": "risk",
+            "title": "본인 책임 하에 이용",
+            "body": "앱이나 셀프 가이드 투어를 이용하는 동안 경로, 시간, 주변 환경, 개인 안전은 전적으로 이용자의 책임입니다. 교통법규와 안내 표지, 시설 규칙, 공식 지시를 반드시 따라야 합니다."
+          },
+          {
+            "id": "warranty",
+            "title": "보증 없음",
+            "body": "이 앱과 모든 투어는 정보 및 오락 목적으로 현 상태 그대로 제공됩니다. 열차 시간, 도보 경로, 접근성, 장소 정보, 이벤트 데이터는 부정확하거나 지연되거나 변경될 수 있습니다."
+          },
+          {
+            "id": "liability",
+            "title": "위험 인수 및 면책",
+            "body": "앱 또는 투어를 이용함으로써 부상, 손실, 도난, 지연, 사고, 날씨 등 모든 위험을 스스로 부담하는 데 동의합니다. Fettink LLC와 제작자는 이에 대해 책임을 지지 않습니다."
+          },
+          {
+            "id": "thirdParty",
+            "title": "제3자 서비스 및 장소",
+            "body": "이 앱은 WMATA(열차 데이터), Stripe(결제), Google Analytics(이용 분석), Google Firebase 및 Google Cloud(호스팅 및 저장) 등 제3자 서비스를 이용합니다. 오디오 내레이션은 ElevenLabs의 AI 음성으로 제작됩니다. 앱은 제3자 데이터, 지도, 장소, 티켓 서비스에 연결될 수 있습니다. 그 정확성, 안전성, 가격, 이용 가능 여부는 보장되지 않습니다."
+          },
+          {
+            "id": "ai",
+            "title": "AI 생성 콘텐츠",
+            "body": "이 앱의 오디오 내레이션은 AI가 생성한 음성으로 낭독되며, 원고와 번역은 AI 도구의 도움으로 작성되고 당사가 검토했습니다. 정확성을 위해 노력하지만 오류가 있을 수 있으며, 운영 시간, 티켓 규정, 요금, 출입구, 휴관 등의 정보는 자주 바뀝니다. 방문 전에 항상 해당 장소의 공식 웹사이트를 확인하세요. 투어는 오락 및 일반 정보이며 전문적, 안전 또는 길 안내 조언이 아닙니다."
+          },
+          {
+            "id": "privacy",
+            "title": "개인정보",
+            "body": "우리는 데이터를 판매하거나 광고를 운영하지 않습니다. 위치 정보는 브라우저에만 머무릅니다. 미리보기와 결제 성능 향상을 위한 익명 분석을 사용하며, 이메일 주소는 사용자가 자발적으로 제공한 경우에만 저장합니다."
+          },
+          {
+            "id": "changes",
+            "title": "변경 사항",
+            "body": "약관은 언제든 업데이트될 수 있습니다. 앱을 계속 사용하면 최신 약관에 동의한 것으로 간주됩니다."
+          },
+          {
+            "id": "operator",
+            "title": "운영사",
+            "body": "이 프로젝트는 Fettink LLC가 운영합니다. 공개 앱 이름은 What's Up Metro DC로 유지됩니다."
+          },
+          {
+            "id": "contact",
+            "title": "문의",
+            "body": "고객 지원은 customerservice@fettink.com 으로 연락해 주세요."
+          }
+        ]
+      },
+      "privacy": {
+        "title": "개인정보 처리방침",
+        "updated": "최종 업데이트: 2026년 5월",
+        "draft": true,
+        "draftNotice": "초안, 법률 검토 대기 중. 이 요약은 iOS 앱이 데이터를 처리하는 방식을 설명합니다. 이용약관과 다른 점이 있으면 문의해 주세요.",
+        "sections": [
+          {
+            "id": "termsSummary",
+            "title": "개인정보",
+            "body": "우리는 데이터를 판매하거나 광고를 운영하지 않습니다. 위치 정보는 브라우저에만 머무릅니다. 미리보기와 결제 성능 향상을 위한 익명 분석을 사용하며, 이메일 주소는 사용자가 자발적으로 제공한 경우에만 저장합니다."
+          },
+          {
+            "id": "collect",
+            "title": "수집하는 정보",
+            "body": "이 앱에는 계정이 없으며 이름이나 이메일 주소를 요구하지 않습니다. 사용자의 데이터를 판매하지 않으며, 광고나 다른 회사의 앱·웹사이트에 걸친 추적도 없습니다."
+          },
+          {
+            "id": "location",
+            "title": "위치 정보",
+            "body": "위치 정보는 지도에 현재 위치를 표시하고, 다음 정류 지점에 도착했을 때(\"항상\" 접근을 허용하면 화면이 꺼져 있을 때도) 알려 주고, 도보 길찾기를 시작하기 위해 사용자의 기기에서 사용됩니다. 당사 서버로 전송되지 않습니다. 도보 경로를 계산하기 위해 앱이 Apple 지도에 요청하므로, 해당 경로의 출발지와 도착지가 Apple의 개인정보 처리방침에 따라 Apple에 전달됩니다. 위치 접근 권한은 iOS 설정에서 언제든 변경할 수 있습니다."
+          },
+          {
+            "id": "audio",
+            "title": "오디오 스트리밍",
+            "body": "내레이션은 dcaudiotours.com에서 스트리밍됩니다. 다른 웹 서버와 마찬가지로 IP 주소, 요청한 오디오 파일 등 각 요청에 포함되는 기술 정보를 받습니다. 오디오는 Google Firebase 및 Google Cloud에서 호스팅됩니다."
+          },
+          {
+            "id": "purchases",
+            "title": "구매",
+            "body": "구매는 App Store를 통해 이루어지며 Apple이 처리합니다. 당사는 카드 또는 결제 정보를 볼 수 없습니다. 구매한 오디오를 잠금 해제하기 위해 앱은 Apple의 구매 증명을 검증용으로 당사 서버에 전송합니다."
+          },
+          {
+            "id": "device",
+            "title": "기기에 저장되는 정보",
+            "body": "언어 선택, 청취 진행 상황, 재생 속도, 이용약관 동의 내역은 사용자의 기기에만 저장됩니다."
+          },
+          {
+            "id": "thirdparties",
+            "title": "제3자",
+            "body": "앱 제공에는 Apple(App Store, 지도), Google Firebase 및 Google Cloud(호스팅 및 저장), ElevenLabs(사전에 제작된 AI 음성이며, 앱은 사용자에 관한 데이터를 ElevenLabs로 보내지 않음)가 관여합니다. 이용약관의 제3자 서비스를 참고하세요."
+          },
+          {
+            "id": "deletion",
+            "title": "문의 및 삭제 요청",
+            "body": "질문이 있거나 당사가 보유한 사용자 데이터의 삭제를 요청하려면 customerservice@fettink.com으로 이메일을 보내 주세요."
+          }
+        ]
+      }
+    },
+    "zh": {
+      "terms": {
+        "title": "服务条款与免责声明",
+        "updated": "最后更新：2026年5月",
+        "agreeLabel": "我已阅读并同意《服务条款与免责声明》，包括全面承担使用本应用相关的所有风险。",
+        "sections": [
+          {
+            "id": "what",
+            "title": "本应用是什么",
+            "body": "What's Up Metro DC 是由 Fettink LLC 运营的非官方自助城市探索应用。它与 WMATA、华盛顿特区政府以及应用中提及的任何场所或商家均无隶属或背书关系。"
+          },
+          {
+            "id": "risk",
+            "title": "请自行承担风险",
+            "body": "在使用本应用或参加任何自助导览时，您的路线、时间安排、周边环境和人身安全均由您自行负责。请始终遵守交通法规、场馆规则、天气提示和官方指示。"
+          },
+          {
+            "id": "warranty",
+            "title": "不作任何保证",
+            "body": "本应用及所有导览仅供信息和娱乐用途，按现状提供。列车时间、步行路线、无障碍信息、地点信息和活动数据可能不准确、延迟、不可用或随时更改。"
+          },
+          {
+            "id": "liability",
+            "title": "风险承担与责任免除",
+            "body": "使用本应用或参加任何导览即表示您自行承担受伤、损失、失窃、延误、错过交通、天气暴露、事故或其他损害的全部风险。Fettink LLC 及应用创建者对此不承担责任。"
+          },
+          {
+            "id": "thirdParty",
+            "title": "第三方服务与地点",
+            "body": "本应用使用第三方服务，包括WMATA（列车数据）、Stripe（支付）、Google Analytics（使用情况分析）以及Google Firebase和Google Cloud（托管与存储）。音频解说由ElevenLabs的AI语音制作。本应用可能链接到第三方地图、数据、商家、场馆和票务来源。我们不控制也不保证其准确性、安全性、可用性、价格或行为。"
+          },
+          {
+            "id": "ai",
+            "title": "AI生成内容",
+            "body": "本应用的音频解说由AI生成的语音朗读，文稿和翻译借助AI工具编写，并由我们审阅。我们力求准确，但内容可能有误，开放时间、门票规定、价格、入口和关闭等信息经常变化。出发前请务必查看各地点的官方网站。请将这些路线视为娱乐和一般信息，而不是专业、安全或导航方面的建议。"
+          },
+          {
+            "id": "privacy",
+            "title": "隐私",
+            "body": "我们不会出售您的数据，也不投放广告。位置信息保留在浏览器本地。我们使用轻量级匿名分析来改进预览和结账体验，并且仅在您自愿提交邮箱时才会保存。"
+          },
+          {
+            "id": "changes",
+            "title": "变更",
+            "body": "我们可随时更新这些条款。继续使用本应用即表示您接受当前版本。"
+          },
+          {
+            "id": "operator",
+            "title": "运营方",
+            "body": "本项目由 Fettink LLC 运营。应用对外名称仍为 What's Up Metro DC。"
+          },
+          {
+            "id": "contact",
+            "title": "联系",
+            "body": "客户支持邮箱：customerservice@fettink.com。"
+          }
+        ]
+      },
+      "privacy": {
+        "title": "隐私政策",
+        "updated": "最后更新：2026年5月",
+        "draft": true,
+        "draftNotice": "草案，待法律审核。本摘要说明 iOS 应用如何处理数据。如与服务条款有出入，请与我们联系。",
+        "sections": [
+          {
+            "id": "termsSummary",
+            "title": "隐私",
+            "body": "我们不会出售您的数据，也不投放广告。位置信息保留在浏览器本地。我们使用轻量级匿名分析来改进预览和结账体验，并且仅在您自愿提交邮箱时才会保存。"
+          },
+          {
+            "id": "collect",
+            "title": "我们收集的信息",
+            "body": "本应用没有账户，也不会要求您提供姓名或电子邮件地址。我们不出售您的数据，应用不含广告，也不会跨其他公司的应用或网站追踪您。"
+          },
+          {
+            "id": "location",
+            "title": "位置信息",
+            "body": "您的位置信息仅在设备上用于在地图上显示您的位置、在您到达下一站时提醒您（若允许“始终”访问，屏幕关闭时也会提醒），以及开始步行导航。位置信息不会发送到我们的服务器。为计算步行路线，应用会向 Apple 地图发出请求，因此 Apple 会根据其隐私政策收到该路线的起点和终点。您可随时在 iOS 设置中更改位置访问权限。"
+          },
+          {
+            "id": "audio",
+            "title": "音频流媒体",
+            "body": "讲解音频从 dcaudiotours.com 流式传输。与任何网络服务器一样，它会收到每次请求附带的技术信息，例如您的 IP 地址和所请求的音频文件。音频托管于 Google Firebase 和 Google Cloud。"
+          },
+          {
+            "id": "purchases",
+            "title": "购买",
+            "body": "购买通过 App Store 进行，由 Apple 处理。我们不会看到您的银行卡或支付信息。为解锁您购买的音频，应用会将 Apple 的购买凭证发送到我们的服务器进行验证。"
+          },
+          {
+            "id": "device",
+            "title": "存储在您设备上的信息",
+            "body": "您的语言选择、收听进度、播放速度以及对条款的同意仅保存在您的设备上。"
+          },
+          {
+            "id": "thirdparties",
+            "title": "第三方",
+            "body": "Apple（App Store、地图）、Google Firebase 和 Google Cloud（托管与存储）以及 ElevenLabs（AI 语音，已提前制作；应用不会向 ElevenLabs 发送任何与您有关的数据）参与提供本应用。请参阅服务条款中的“第三方服务”。"
+          },
+          {
+            "id": "deletion",
+            "title": "问题与删除请求",
+            "body": "如有疑问，或要求删除我们持有的您的任何数据，请发送电子邮件至 customerservice@fettink.com。"
+          }
+        ]
+      }
+    },
+    "pt": {
+      "terms": {
+        "title": "Termos de serviço e isenção de responsabilidade",
+        "updated": "Última atualização: maio de 2026",
+        "agreeLabel": "Li e concordo com os Termos de serviço e a isenção de responsabilidade, incluindo a assunção total de todos os riscos associados ao uso deste aplicativo.",
+        "sections": [
+          {
+            "id": "what",
+            "title": "O que é este app",
+            "body": "What's Up Metro DC é um app não oficial de exploração urbana autoguiada operado pela Fettink LLC. Não é afiliado nem endossado pela WMATA, pelo governo de DC ou por qualquer local citado no app."
+          },
+          {
+            "id": "risk",
+            "title": "Use por sua conta e risco",
+            "body": "Você é o único responsável por suas escolhas, rota, tempo, entorno e segurança pessoal ao usar o app ou fazer qualquer passeio autoguiado. Siga sempre as regras de trânsito, de transporte e as orientações oficiais."
+          },
+          {
+            "id": "warranty",
+            "title": "Sem garantias",
+            "body": "Este app e todos os passeios são fornecidos no estado em que se encontram apenas para fins informativos e de entretenimento. Horários, direções, condições e dados podem estar incorretos, atrasados ou mudar sem aviso prévio."
+          },
+          {
+            "id": "liability",
+            "title": "Assunção de risco e isenção de responsabilidade",
+            "body": "Ao usar o app ou participar de qualquer passeio, você assume todos os riscos de lesão, perda, dano, roubo, atraso, exposição ao clima, acidentes ou qualquer outro problema. A Fettink LLC e os criadores do app não são responsáveis pelo que acontecer antes, durante ou depois do passeio."
+          },
+          {
+            "id": "thirdParty",
+            "title": "Serviços e locais de terceiros",
+            "body": "O app usa serviços de terceiros, incluindo WMATA (dados de trens), Stripe (pagamentos), Google Analytics (análise de uso) e Google Firebase e Google Cloud (hospedagem e armazenamento). A narração em áudio é produzida com vozes de IA da ElevenLabs. O app pode apontar para mapas, dados, locais e serviços de terceiros. Não controlamos nem garantimos sua precisão, segurança, disponibilidade, preços ou conduta."
+          },
+          {
+            "id": "ai",
+            "title": "Conteúdo gerado por IA",
+            "body": "A narração em áudio deste app é lida por vozes geradas por IA, e os roteiros e as traduções foram preparados com a ajuda de ferramentas de IA e revisados por nós. Procuramos manter a precisão, mas pode haver erros, e informações como horários, regras de ingressos, preços, entradas e fechamentos mudam com frequência. Confira sempre o site oficial de cada lugar antes de ir. Considere os tours como entretenimento e informação geral, não como aconselhamento profissional, de segurança ou de navegação."
+          },
+          {
+            "id": "privacy",
+            "title": "Privacidade",
+            "body": "Não vendemos seus dados nem exibimos anúncios. A localização fica local no navegador. Usamos análises anônimas leves e só armazenamos e-mails quando você os fornece voluntariamente para novidades, ofertas ou restauração de compra."
+          },
+          {
+            "id": "changes",
+            "title": "Alterações",
+            "body": "Podemos atualizar estes termos a qualquer momento. O uso contínuo do app significa aceitação da versão atual."
+          },
+          {
+            "id": "operator",
+            "title": "Operadora",
+            "body": "Este projeto é operado pela Fettink LLC. O nome público do app continua sendo What's Up Metro DC."
+          },
+          {
+            "id": "contact",
+            "title": "Contato",
+            "body": "Para atendimento ao cliente, envie um e-mail para customerservice@fettink.com."
+          }
+        ]
+      },
+      "privacy": {
+        "title": "Política de Privacidade",
+        "updated": "Última atualização: maio de 2026",
+        "draft": true,
+        "draftNotice": "RASCUNHO, pendente de revisão jurídica. Este resumo descreve como o app iOS trata dados. Se houver diferença em relação aos Termos de Serviço, entre em contato.",
+        "sections": [
+          {
+            "id": "termsSummary",
+            "title": "Privacidade",
+            "body": "Não vendemos seus dados nem exibimos anúncios. A localização fica local no navegador. Usamos análises anônimas leves e só armazenamos e-mails quando você os fornece voluntariamente para novidades, ofertas ou restauração de compra."
+          },
+          {
+            "id": "collect",
+            "title": "O que coletamos",
+            "body": "O app não tem contas e não pede seu nome nem seu e-mail. Não vendemos seus dados, e o app não contém anúncios nem rastreia você em apps ou sites de outras empresas."
+          },
+          {
+            "id": "location",
+            "title": "Localização",
+            "body": "Sua localização é usada no seu dispositivo para mostrar onde você está no mapa, avisar quando você chega à próxima parada (inclusive com a tela apagada, se você permitir o acesso \"Sempre\") e iniciar rotas a pé. Ela não é enviada aos nossos servidores. Para calcular uma rota a pé, o app consulta o Apple Maps, e a Apple recebe os pontos de partida e de chegada dessa rota conforme a política de privacidade da Apple. Você pode alterar o acesso à localização a qualquer momento nos Ajustes do iOS."
+          },
+          {
+            "id": "audio",
+            "title": "Streaming de áudio",
+            "body": "A narração é transmitida de dcaudiotours.com. Como qualquer servidor web, ele recebe as informações técnicas que acompanham cada solicitação, como seu endereço IP e o arquivo de áudio solicitado. O áudio é hospedado no Google Firebase e no Google Cloud."
+          },
+          {
+            "id": "purchases",
+            "title": "Compras",
+            "body": "As compras são feitas pela App Store e processadas pela Apple. Nunca vemos os dados do seu cartão ou de pagamento. Para liberar o áudio que você comprou, o app envia o comprovante de compra da Apple ao nosso servidor para verificação."
+          },
+          {
+            "id": "device",
+            "title": "Armazenado no seu dispositivo",
+            "body": "O app guarda sua escolha de idioma, seu progresso de escuta, a velocidade de reprodução e seu aceite dos Termos somente no seu dispositivo."
+          },
+          {
+            "id": "thirdparties",
+            "title": "Terceiros",
+            "body": "Apple (App Store, Mapas), Google Firebase e Google Cloud (hospedagem e armazenamento) e ElevenLabs (as vozes de IA, produzidas com antecedência; o app não envia nenhum dado sobre você à ElevenLabs) participam da prestação do app. Veja Serviços de Terceiros nos Termos de Serviço."
+          },
+          {
+            "id": "deletion",
+            "title": "Dúvidas e pedidos de exclusão",
+            "body": "Para tirar uma dúvida ou pedir a exclusão de qualquer dado que tenhamos sobre você, escreva para customerservice@fettink.com."
+          }
+        ]
+      }
+    }
+  }
+}
