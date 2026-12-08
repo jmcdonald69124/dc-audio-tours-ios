@@ -4,6 +4,7 @@ import TourKit
 
 struct SettingsView: View {
     @Environment(AppModel.self) private var model
+    @State private var showWebRestore = false
 
     var body: some View {
         NavigationStack {
@@ -47,8 +48,8 @@ struct SettingsView: View {
                         }
                     }
                     .disabled(model.store.isBusy)
-                    Text("Purchases made on dcaudiotours.com cannot be restored in the app yet.")
-                        .font(.footnote).foregroundStyle(.secondary)
+                    Button("Restore from website purchase") { showWebRestore = true }
+                        .disabled(model.store.isBusy)
                 } header: {
                     Text("Purchases")
                 } footer: {
@@ -57,7 +58,15 @@ struct SettingsView: View {
                     } else if let notice = model.store.notice {
                         Text(notice.message)
                     } else {
-                        Text("One-time purchases, not subscriptions. Restore them on any device signed in to your Apple Account.")
+                        VStack(alignment: .leading, spacing: 6) {
+                            switch model.ownedSummary {
+                            case .everything: Text("All tours unlocked")
+                            case .some(1): Text("1 tour unlocked")
+                            case .some(let count): Text("\(count) tours unlocked")
+                            case .nothing: EmptyView()
+                            }
+                            Text("One-time purchases, not subscriptions. Restore them on any device signed in to your Apple Account.")
+                        }
                     }
                 }
 
@@ -73,6 +82,7 @@ struct SettingsView: View {
                 }
                 #endif
             }
+            .navigationDestination(isPresented: $showWebRestore) { RestoreWebPurchaseView() }
             .navigationTitle("More")
             .navigationBarTitleDisplayMode(.inline)
             .scrollContentBackground(.hidden)

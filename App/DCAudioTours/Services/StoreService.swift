@@ -33,7 +33,11 @@ final class StoreService {
     /// Loaded StoreKit products, keyed by product id. Missing ids are unavailable (not configured in App Store Connect).
     private(set) var products: [String: Product] = [:]
     private(set) var ownedProductIds: Set<String> = []
+    /// StoreKit-owned UNION web-owned (see `webTourIds`).
     private(set) var entitlements: Entitlements = .none
+    /// Tours unlocked by a website (Stripe) purchase, proven by an emailed code. Not secret, persisted in
+    /// UserDefaults, and never touched by StoreKit refreshes or revocations.
+    private(set) var webTourIds: Set<String> = []
     private(set) var audioToken: String?
     private(set) var isLoadingProducts = false
     private(set) var productsLoaded = false
@@ -48,7 +52,10 @@ final class StoreService {
     private(set) var productCatalog: ProductCatalog
     private var tourCatalog: Catalog?
     private let baseURL: URL
+    private let restoreService: RestoreByEmailService
 
+    /// What StoreKit alone grants (before merging the web-owned set).
+    @ObservationIgnored private var storeKitEntitlements: Entitlements = .none
     @ObservationIgnored private var updatesTask: Task<Void, Never>?
     @ObservationIgnored private var isExchanging = false
     @ObservationIgnored private var exchangeAgain = false
@@ -60,8 +67,10 @@ final class StoreService {
 
     init(baseURL: URL) {
         self.baseURL = baseURL
+        restoreService = RestoreByEmailService(baseURL: baseURL)
         productCatalog = BundledContent.productCatalog() ?? ProductCatalog(products: [])
         audioToken = KeychainStore.read(account: Self.tokenAccount)
+        webTourIds = Set(UserDefaults.standard.stringArray(forKey: Self.webTourIdsKey) ?? [])
     }
 
     // MARK: Lifecycle
@@ -69,6 +78,7 @@ final class StoreService {
     /// Call once the tour catalog is loaded.
     func start(catalog: Catalog) async {
         tourCatalog = catalog
+        recomputeEntitlements()
         // No products.json in the bundle (or an empty one): derive ids from the tour catalog.
         if productCatalog.products.isEmpty { productCatalog = ProductCatalog.derived(from: catalog) }
         guard !started else { return }
@@ -194,13 +204,44 @@ final class StoreService {
         ownedProductIds = ids
         ownedJWS = jws
         if let tourCatalog {
-            entitlements = productCatalog.entitlements(owning: ids, catalog: tourCatalog)
+            storeKitEntitlements = productCatalog.entitlements(owning: ids, catalog: tourCatalog)
+            recomputeEntitlements()
         }
-        // Refunded / revoked everything: forget the token too.
-        if ids.isEmpty, audioToken != nil {
+        // Refunded / revoked every Apple purchase: forget the token too, unless the listener still owns
+        // website purchases (the token is what proves those to the audio server).
+        if ids.isEmpty, webTourIds.isEmpty, audioToken != nil {
             audioToken = nil
             KeychainStore.delete(account: Self.tokenAccount)
         }
+    }
+
+    /// entitlements = StoreKit-owned UNION web-owned. Web ids that are not in the tour catalog are ignored.
+    private func recomputeEntitlements() {
+        guard let tourCatalog else { return }
+        let web = Entitlements.web(tourIds: webTourIds, knownTourIds: Set(tourCatalog.tours.map(\.id)))
+        entitlements = storeKitEntitlements.merged(with: web)
+    }
+
+    // MARK: Restore from a website purchase
+
+    private static let webTourIdsKey = "store.webTourIds.v1"
+
+    /// Emails a 6-digit code to the address (the server does not say whether purchases exist for it).
+    func requestRestoreCode(email: String, language: TourLanguage?) async throws {
+        try await restoreService.requestCode(email: email, language: language)
+    }
+
+    /// Checks the code. On success: stores the returned token (which already includes the token we sent,
+    /// i.e. any Apple unlocks), adds the returned tours to the persisted web-owned set and returns them.
+    @discardableResult
+    func confirmRestore(email: String, code: String) async throws -> [String] {
+        let result = try await restoreService.confirm(email: email, code: code, token: audioToken)
+        audioToken = result.token
+        KeychainStore.write(result.token, account: Self.tokenAccount)
+        webTourIds.formUnion(result.tourIds)
+        UserDefaults.standard.set(webTourIds.sorted(), forKey: Self.webTourIdsKey)
+        recomputeEntitlements()
+        return result.tourIds
     }
 
     // MARK: Token exchange

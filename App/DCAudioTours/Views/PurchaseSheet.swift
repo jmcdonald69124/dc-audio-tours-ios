@@ -37,6 +37,7 @@ extension StoreNotice {
 struct PurchaseSheet: View {
     @Environment(AppModel.self) private var model
     @Environment(\.dismiss) private var dismiss
+    @State private var showWebRestore = false
 
     private var store: StoreService { model.store }
     private var tour: Tour? { model.purchaseTourId.flatMap { model.tour(id: $0) } }
@@ -61,6 +62,7 @@ struct PurchaseSheet: View {
             .toolbar {
                 ToolbarItem(placement: .topBarTrailing) { Button("Close") { dismiss() } }
             }
+            .navigationDestination(isPresented: $showWebRestore) { RestoreWebPurchaseView() }
         }
         .tint(Ed.accent)
         .task { if !store.productsLoaded { await store.loadProducts() } }
@@ -156,9 +158,10 @@ struct PurchaseSheet: View {
     private var restoreButton: some View {
         VStack(spacing: 10) {
             restoreAction
-            Text("Purchases made on dcaudiotours.com cannot be restored in the app yet.")
-                .font(.system(size: 13)).foregroundStyle(Ed.textDim)
+            Button("Bought on the website? Restore with your email") { showWebRestore = true }
+                .font(.system(size: 14, weight: .medium))
                 .multilineTextAlignment(.center)
+                .disabled(store.isBusy)
         }
         .frame(maxWidth: .infinity)
     }

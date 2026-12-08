@@ -28,6 +28,11 @@ final class AppModel {
     // MARK: Purchases
     /// What the listener owns, from StoreKit 2 (`StoreService`). Works offline; the audio token is separate.
     var entitlements: Entitlements { store.entitlements }
+    /// What the listener owns (StoreKit + website purchases), for the Settings footer.
+    var ownedSummary: OwnedSummary {
+        let paid = Set((catalog?.tours ?? []).filter { !$0.isFree && $0.id != catalog?.freeTourId }.map(\.id))
+        return OwnedSummary(entitlements, paidTourIds: paid)
+    }
     /// The tour whose purchase sheet is showing (nil = none). Set via `presentPurchase(for:)`.
     var purchaseTourId: String?
     var showPurchaseSheet = false

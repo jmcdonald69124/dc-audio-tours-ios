@@ -72,6 +72,30 @@ StoreKit session.
 - The Settings ▸ Developer "Unlock all tours" switch still works (it has no token, so paid audio will still be refused by
   the real server).
 
+### Restoring purchases
+
+Two sources, merged: **what the listener owns = StoreKit-owned ∪ web-owned.**
+
+- **From the Apple Account (StoreKit):** "Restore Purchases" (purchase sheet and Settings ▸ Purchases) calls
+  `AppStore.sync()`, rebuilds the owned set from `Transaction.currentEntitlements` and re-sends it to
+  `POST /api/apple/verify`. Also automatic at launch and foreground.
+- **From the website (Stripe):** "Bought on the website? Restore with your email" (purchase sheet) and Settings ▸
+  Purchases ▸ "Restore from website purchase" open `Views/RestoreWebPurchaseView.swift`: enter the email used at
+  checkout → `POST /api/tour/restore/request {email, lang}` emails a 6-digit code (valid 10 minutes; the server never
+  says whether purchases exist) → enter the code → `POST /api/tour/restore/confirm {email, code, token}` returns
+  `{ok, tourIds, token}`. The success screen lists the unlocked tours by name. "Resend code" has a 30-second cooldown.
+  Errors shown: invalid email (400), wrong/expired code (401), too many attempts (429), offline, server error.
+  Client code: `Services/RestoreByEmailService.swift`; pure helpers (email validation, code sanitising, cooldown,
+  entitlement merge, owned summary) are in `TourKit/WebRestore.swift` with unit tests.
+- **Merging design:** the audio token (Keychain) is accumulated server-side, so every call sends the current token
+  and stores the returned one. The tours returned by `confirm` are kept in UserDefaults (`store.webTourIds.v1`; not
+  secret) and unioned with StoreKit's result in `StoreService.recomputeEntitlements()`. StoreKit refreshes only
+  replace the StoreKit half, so they can never remove web tours. When every Apple purchase is revoked the token is
+  deleted only if there are no web tours too. The `/api/apple/verify` response is deliberately *not* fed into the
+  web set (its accumulated ids could include since-refunded Apple tours). Limitation: a refunded Apple purchase may
+  still be in a token that was merged with web purchases, until the token is replaced.
+- Settings ▸ Purchases footer shows "All tours unlocked" or "N tours unlocked" from the union.
+
 ### Manual steps for the owner
 
 1. Enrol in the Apple Developer Program; register bundle id `com.fettink.dcaudiotours`; set `DEVELOPMENT_TEAM`.
@@ -95,3 +119,9 @@ StoreKit session.
 - **Sandbox on a device:** remove the StoreKit configuration from the scheme (Edit Scheme ▸ Run ▸ Options ▸ StoreKit
   Configuration ▸ None), sign in to the sandbox account under Settings ▸ App Store ▸ Sandbox Account, buy, then check the
   audio plays and that Restore Purchases works after deleting and reinstalling the app.
+- **Restore from website (needs the web server's `/api/tour/restore/*` endpoints):** buy a tour on dcaudiotours.com
+  with a test email, then in the app open Settings ▸ Purchases ▸ Restore from website purchase (or the purchase
+  sheet link), request a code, enter it, and confirm the tour is listed and its stops unlock and play. Also check:
+  a wrong code shows the invalid/expired message; repeated requests show "too many attempts"; airplane mode shows the
+  offline message; resend is disabled for 30 s; relaunch the app and the web tours are still unlocked (also offline);
+  then buy/revoke an Apple purchase and confirm the web tours stay unlocked.
