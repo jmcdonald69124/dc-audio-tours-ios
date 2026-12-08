@@ -954,6 +954,69 @@
    "ko": "도착했습니다",
    "zh-Hans": "您已到达",
    "pt-BR": "Você chegou"
+  },
+  "Terms & Privacy": {
+   "es": "Términos y privacidad",
+   "fr": "Conditions et confidentialité",
+   "de": "Nutzungsbedingungen & Datenschutz",
+   "ja": "利用規約とプライバシー",
+   "ko": "이용약관 및 개인정보",
+   "zh-Hans": "条款与隐私",
+   "pt-BR": "Termos e privacidade"
+  },
+  "Terms of Service": {
+   "es": "Términos de servicio",
+   "fr": "Conditions d'utilisation",
+   "de": "Nutzungsbedingungen",
+   "ja": "利用規約",
+   "ko": "이용약관",
+   "zh-Hans": "服务条款",
+   "pt-BR": "Termos de Serviço"
+  },
+  "Privacy Policy": {
+   "es": "Política de privacidad",
+   "fr": "Politique de confidentialité",
+   "de": "Datenschutzerklärung",
+   "ja": "プライバシーポリシー",
+   "ko": "개인정보 처리방침",
+   "zh-Hans": "隐私政策",
+   "pt-BR": "Política de Privacidade"
+  },
+  "Terms and Privacy on the website": {
+   "es": "Términos y privacidad en el sitio web",
+   "fr": "Conditions et confidentialité sur le site web",
+   "de": "Bedingungen und Datenschutz auf der Website",
+   "ja": "ウェブサイトの利用規約とプライバシー",
+   "ko": "웹사이트의 이용약관 및 개인정보",
+   "zh-Hans": "网站上的条款与隐私",
+   "pt-BR": "Termos e privacidade no site"
+  },
+  "Done": {
+   "es": "Listo",
+   "fr": "OK",
+   "de": "Fertig",
+   "ja": "完了",
+   "ko": "완료",
+   "zh-Hans": "完成",
+   "pt-BR": "Concluído"
+  },
+  "The text could not be loaded. Please see dcaudiotours.com.": {
+   "es": "No se pudo cargar el texto. Visita dcaudiotours.com.",
+   "fr": "Le texte n'a pas pu être chargé. Consultez dcaudiotours.com.",
+   "de": "Der Text konnte nicht geladen werden. Bitte besuchen Sie dcaudiotours.com.",
+   "ja": "テキストを読み込めませんでした。dcaudiotours.com をご覧ください。",
+   "ko": "텍스트를 불러올 수 없습니다. dcaudiotours.com을 확인해 주세요.",
+   "zh-Hans": "无法加载文本。请访问 dcaudiotours.com。",
+   "pt-BR": "Não foi possível carregar o texto. Visite dcaudiotours.com."
+  },
+  "Please agree to the Terms of Service to continue.": {
+   "es": "Acepta los Términos de servicio para continuar.",
+   "fr": "Acceptez les Conditions d'utilisation pour continuer.",
+   "de": "Bitte stimmen Sie den Nutzungsbedingungen zu, um fortzufahren.",
+   "ja": "続けるには利用規約に同意してください。",
+   "ko": "계속하려면 이용약관에 동의해 주세요.",
+   "zh-Hans": "请同意服务条款后继续。",
+   "pt-BR": "Aceite os Termos de Serviço para continuar."
   }
  },
  "infoPlist": {

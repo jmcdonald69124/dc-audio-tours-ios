@@ -36,6 +36,8 @@ struct SettingsView: View {
                     }
                 }
 
+                LegalSettingsSection()
+
                 Section("About") {
                     LabeledContent("Version", value: version)
                     Link("Help & FAQ", destination: URL(string: "https://dcaudiotours.com/faq")!)
