@@ -44,6 +44,7 @@ struct WalkingRouteCard: View {
 
             Button {
                 WalkingDirectionsService.openInMaps(to: to, destinationName: destinationName)
+                model.beginNavigation(to: to)
             } label: {
                 Label("Open in Apple Maps", systemImage: "map")
             }

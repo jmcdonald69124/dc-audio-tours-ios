@@ -27,7 +27,7 @@ The web app already does tours well. A native app earns its place with things a 
 | Restore purchases: from the Apple Account (StoreKit) and from the website with an emailed 6-digit code | StoreKit 2 + `/api/tour/restore/*` | Built; compiles in CI, not yet run — see [Restoring purchases](docs/ios-features.md#restoring-purchases) |
 | Sign in with Apple, shared entitlements with the web | Firebase Auth | Planned (phase 2) |
 | Offline tour packs | background `URLSession` | Planned (phase 2) |
-| Live Activity: "next stop in 90 m" on the lock screen | ActivityKit | Planned (phase 2) |
+| Live Activity: "next stop in 90 m" on the lock screen and Dynamic Island | ActivityKit, WidgetKit | Built; not yet run |
 | Events near your station | Firestore | Planned (phase 3) |
 
 See [docs/ios-features.md](docs/ios-features.md) for the full list and reasoning.
@@ -47,6 +47,17 @@ Run the core tests without Xcode (Linux or macOS):
 ```bash
 swift test --package-path Packages/TourKit
 ```
+
+## Live Activity
+
+`DCAudioToursLiveActivity` (a widget extension, `com.fettink.dcaudiotours.LiveActivity`) draws "Next stop · 90 m · 2 min walk"
+on the Lock Screen and in the Dynamic Island (compact, expanded, minimal). The app starts it when a tour is started or
+the listener taps "Open in Apple Maps" on a stop, updates it as they walk (at most every ~10 s and ~20 m), and ends it on
+arrival at the last stop, when the tour is finished or stopped, when switched off in Settings (default on), or after 8 hours.
+It needs the `location` background mode (enabled only while an activity is showing). Decision logic is in
+`TourKit/LiveActivityLogic.swift` (tested); `App/Shared/TourActivityAttributes.swift` is compiled into both targets;
+the extension's own string catalog is generated from `widgetKeys` in `Localization/strings.json`.
+**Built, not yet run** — see [docs/ios-features.md](docs/ios-features.md#live-activity) for what to verify on a device.
 
 ## Languages
 

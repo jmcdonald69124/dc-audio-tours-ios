@@ -1467,6 +1467,51 @@
       "ko": "계속하려면 이용약관에 동의해 주세요.",
       "zh-Hans": "请同意服务条款后继续。",
       "pt-BR": "Aceite os Termos de Serviço para continuar."
+    },
+    "%lld min walk": {
+      "es": "%lld min a pie",
+      "fr": "%lld min à pied",
+      "de": "%lld Min. zu Fuß",
+      "ja": "徒歩%lld分",
+      "ko": "도보 %lld분",
+      "zh-Hans": "步行%lld分钟",
+      "pt-BR": "%lld min a pé"
+    },
+    "Locating…": {
+      "es": "Localizando…",
+      "fr": "Localisation…",
+      "de": "Standort wird ermittelt…",
+      "ja": "現在地を取得中…",
+      "ko": "위치 확인 중…",
+      "zh-Hans": "正在定位…",
+      "pt-BR": "Localizando…"
+    },
+    "Live Activity on lock screen": {
+      "es": "Actividad en vivo en la pantalla de bloqueo",
+      "fr": "Activité en direct sur l’écran verrouillé",
+      "de": "Live-Aktivität auf dem Sperrbildschirm",
+      "ja": "ロック画面にライブアクティビティを表示",
+      "ko": "잠금 화면에 실시간 현황 표시",
+      "zh-Hans": "在锁屏上显示实时活动",
+      "pt-BR": "Atividade ao vivo na tela de bloqueio"
+    },
+    "Shows the distance to your next stop on the lock screen and in the Dynamic Island while you walk a tour.": {
+      "es": "Muestra la distancia a la siguiente parada en la pantalla de bloqueo y en la Dynamic Island mientras recorres un tour.",
+      "fr": "Affiche la distance jusqu’au prochain arrêt sur l’écran verrouillé et dans la Dynamic Island pendant votre visite.",
+      "de": "Zeigt die Entfernung zum nächsten Stopp auf dem Sperrbildschirm und in der Dynamic Island an, während Sie eine Tour laufen.",
+      "ja": "ツアー中、次のストップまでの距離をロック画面とDynamic Islandに表示します。",
+      "ko": "투어를 걷는 동안 다음 정류장까지의 거리를 잠금 화면과 Dynamic Island에 표시합니다.",
+      "zh-Hans": "游览途中，在锁屏和灵动岛上显示到下一站的距离。",
+      "pt-BR": "Mostra a distância até a próxima parada na tela de bloqueio e na Dynamic Island enquanto você faz um tour."
+    },
+    "Live Activities are turned off for this app in iOS Settings.": {
+      "es": "Las actividades en vivo están desactivadas para esta app en Ajustes de iOS.",
+      "fr": "Les activités en direct sont désactivées pour cette app dans les Réglages iOS.",
+      "de": "Live-Aktivitäten sind für diese App in den iOS-Einstellungen deaktiviert.",
+      "ja": "この App のライブアクティビティは iOS の設定でオフになっています。",
+      "ko": "iOS 설정에서 이 앱의 실시간 현황이 꺼져 있습니다.",
+      "zh-Hans": "此 App 的实时活动已在 iOS 设置中关闭。",
+      "pt-BR": "As atividades ao vivo estão desativadas para este app nos Ajustes do iOS."
     }
   },
   "infoPlist": {
@@ -1490,5 +1535,12 @@
       "zh-Hans": "允许后台定位后，即使屏幕关闭，到达下一站时手机也会提醒您。",
       "pt-BR": "Permita a localização em segundo plano para que seu telefone avise quando você chegar à próxima parada, mesmo com a tela apagada."
     }
-  }
+  },
+  "widgetKeys": [
+    "Next stop",
+    "You've arrived",
+    "Stop %lld of %lld",
+    "%lld min walk",
+    "Locating…"
+  ]
 }
