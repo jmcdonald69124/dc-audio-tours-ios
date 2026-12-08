@@ -25,6 +25,9 @@ for key, tr in src["infoPlist"].items():
     for lang in src["languages"]:
         if not tr.get(lang, "").strip(): errors.append(f"missing {lang} in InfoPlist: {key}")
 
+for key in src.get("widgetKeys", []):
+    if key not in src["strings"]: errors.append(f"widgetKeys entry has no translation: {key!r}")
+
 # -- Swift call sites ---------------------------------------------------------------------------
 API = r'(?:Text|Label|Button|Eyebrow|navigationTitle|ContentUnavailableView|Section|LabeledContent|Picker|Toggle|' \
       r'DisclosureGroup|accessibilityLabel|accessibilityHint|accessibilityValue|Link|rows|check|clip|pill)'
@@ -62,10 +65,11 @@ for path in sorted((ROOT / "App").rglob("*.swift")):
             errors.append(f"ternary of string literals (not localized) at {path.relative_to(ROOT)}:{n}: {line.strip()[:90]}")
 
 # -- generated catalogs are current ----------------------------------------------------------------
-before = {p.name: p.read_bytes() for p in (ROOT / "App/DCAudioTours/Resources").glob("*.xcstrings")}
+GENERATED = list((ROOT / "App/DCAudioTours/Resources").glob("*.xcstrings")) + [ROOT / "App/DCAudioToursLiveActivity/Localizable.xcstrings"]
+before = {str(p): p.read_bytes() for p in GENERATED if p.exists()}
 subprocess.run([sys.executable, str(ROOT / "scripts/build-strings.py")], check=True, stdout=subprocess.DEVNULL)
-for p in (ROOT / "App/DCAudioTours/Resources").glob("*.xcstrings"):
-    if before.get(p.name) != p.read_bytes(): errors.append(f"{p.name} was stale — run scripts/build-strings.py and commit")
+for p in GENERATED:
+    if before.get(str(p)) != p.read_bytes(): errors.append(f"{p.name} was stale — run scripts/build-strings.py and commit")
 
 if errors:
     print("\n".join(errors)); print(f"\n{len(errors)} problem(s)"); sys.exit(1)

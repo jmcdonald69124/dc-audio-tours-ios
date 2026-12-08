@@ -46,6 +46,7 @@ final class AppModel {
     // MARK: Services
     let audio = AudioPlayerService()
     let location = LocationService()
+    let liveActivity = LiveActivityService()
     let walking = WalkingDirectionsService()
     private let notificationDelegate = NotificationCenterDelegate()
     let audioBaseURL: URL
@@ -83,6 +84,7 @@ final class AppModel {
         await loadContent()
 
         location.onArrival = { [weak self] stopId in self?.handleArrival(stopId: stopId) }
+        location.onLocationUpdate = { [weak self] _ in self?.updateLiveActivity() }
         audio.onFinished = { [weak self] in self?.handlePlaybackFinished() }
         audio.onNextTrack = { [weak self] in self?.openAdjacentStop(offset: +1) }
         audio.onPreviousTrack = { [weak self] in self?.openAdjacentStop(offset: -1) }
@@ -92,6 +94,7 @@ final class AppModel {
         UNUserNotificationCenter.current().delegate = notificationDelegate
 
         if let catalog { SpotlightIndexer.index(catalog.tours, language: language) }
+        restoreLiveActivity()
         if pendingResume { pendingResume = false; resumeTour() }
         #if DEBUG
         applyLaunchArguments()
@@ -213,6 +216,7 @@ final class AppModel {
         persistProgress()
         Haptics.arrival()
         replanGeofences()
+        updateLiveActivity()
     }
 
     // MARK: Tours in progress
@@ -222,11 +226,17 @@ final class AppModel {
         UserDefaults.standard.set(tour.id, forKey: Keys.activeTour)
     }
 
+    func clearActiveTour() {
+        activeTourId = nil
+        UserDefaults.standard.removeObject(forKey: Keys.activeTour)
+    }
+
     func startTour(_ tour: Tour) {
         setActive(tour)
         location.requestWhenInUse()
         Task { await ArrivalNotifications.requestAuthorization() }
         replanGeofences()
+        updateLiveActivity(start: true)
     }
 
     /// Re-targets the 20 available geofences at the stops the listener has yet to reach.
@@ -252,6 +262,7 @@ final class AppModel {
         guard let tour = activeTourId.flatMap(tour(id:)),
               let stop = tour.stops.first(where: { $0.id == stopId }) else { return }
         Haptics.arrival()
+        liveActivityArrived(stopId: stop.id)
         ArrivalNotifications.post(stopName: stop.name[language], tourTitle: tour.title[language], tourId: tour.id, stopId: stop.id, language: language)
         if access(to: stop).isUnlocked, audio.nowPlaying == nil || !audio.isPlaying {
             // Don't talk over the listener: offer the stop, they tap to listen.

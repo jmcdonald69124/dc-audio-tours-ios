@@ -14,6 +14,8 @@ final class LocationService: NSObject, CLLocationManagerDelegate {
 
     /// Called with the stop id when the listener enters a monitored region.
     var onArrival: ((String) -> Void)?
+    /// Called for every fresh location fix (the Live Activity throttles itself).
+    var onLocationUpdate: ((CLLocation) -> Void)?
 
     private let manager = CLLocationManager()
 
@@ -53,7 +55,34 @@ final class LocationService: NSObject, CLLocationManagerDelegate {
         manager.startUpdatingLocation()
     }
 
-    func stopUpdates() { manager.stopUpdatingLocation() }
+    func stopUpdates() { if !liveTracking { manager.stopUpdatingLocation() } }
+
+    // MARK: Live Activity tracking
+
+    private var liveTracking = false
+    private var liveTrackingApplied = false
+
+    /// Keeps location running while the screen is locked, for as long as the Live Activity is on screen.
+    /// Needs the `location` background mode (project.yml). Re-applied when authorization changes.
+    func setLiveTracking(_ on: Bool) {
+        liveTracking = on
+        applyLiveTracking()
+    }
+
+    private func applyLiveTracking() {
+        if liveTracking && isAuthorized {
+            guard !liveTrackingApplied else { return }
+            liveTrackingApplied = true
+            manager.allowsBackgroundLocationUpdates = true
+            manager.startUpdatingLocation()
+            if authorization == .authorizedAlways { manager.startMonitoringSignificantLocationChanges() }
+        } else if liveTrackingApplied {
+            liveTrackingApplied = false
+            manager.allowsBackgroundLocationUpdates = false
+            manager.stopMonitoringSignificantLocationChanges()
+            manager.stopUpdatingLocation()
+        }
+    }
 
     // MARK: Geofences
 
@@ -79,12 +108,18 @@ final class LocationService: NSObject, CLLocationManagerDelegate {
 
     nonisolated func locationManagerDidChangeAuthorization(_ manager: CLLocationManager) {
         let status = manager.authorizationStatus
-        Task { @MainActor in self.authorization = status }
+        Task { @MainActor in
+            self.authorization = status
+            self.applyLiveTracking()
+        }
     }
 
     nonisolated func locationManager(_ manager: CLLocationManager, didUpdateLocations locations: [CLLocation]) {
         guard let latest = locations.last else { return }
-        Task { @MainActor in self.location = latest }
+        Task { @MainActor in
+            self.location = latest
+            self.onLocationUpdate?(latest)
+        }
     }
 
     nonisolated func locationManager(_ manager: CLLocationManager, didEnterRegion region: CLRegion) {

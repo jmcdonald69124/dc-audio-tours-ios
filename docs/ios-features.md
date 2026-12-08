@@ -23,9 +23,24 @@ glanceable, low-attention use — and for things a mobile web page cannot do.
 | Purchases | StoreKit 2 + server verification | See backend-requirements.md #2–3 |
 | Account | Sign in with Apple + Firebase Auth | One entitlement across web and iOS |
 | Offline packs | background `URLSession` | Underground stretches and weak signal; the commute use case |
-| Live Activity / Dynamic Island | ActivityKit | "Next stop: 90 m" on the lock screen |
+| Live Activity / Dynamic Island | ActivityKit | "Next stop: 90 m" on the lock screen. **Built; not yet run** (see below) |
 | UI localization | String Catalog | Port the web app's `locales/*.json`; tour content already has 8 languages |
 | Firestore content | Firebase iOS SDK | Replace `BundledContent`; offline persistence is built in |
+
+### Live Activity
+
+Built, not yet run. Pieces: `App/Shared/TourActivityAttributes.swift` (data contract, in both targets),
+`App/DCAudioToursLiveActivity/` (widget extension UI), `Services/LiveActivityService.swift` + `AppModel+LiveActivity.swift`
+(lifecycle), `TourKit/LiveActivityLogic.swift` (next-stop choice, distance/ETA text, throttle, 8 h limit; unit-tested).
+
+- Starts on `startTour` and on "Open in Apple Maps" (`beginNavigation`); `AppModel.stopTour()` ends it.
+- Updates only when the stop changes, arrival fires, or after >=10 s **and** >=20 m of change. Local updates only: no push
+  token, no `NSSupportsLiveActivitiesFrequentUpdates`.
+- Needs the `location` background mode so distance keeps updating with the screen locked; `LocationService.setLiveTracking`
+  turns background updates on only while an activity is showing. Expect App Review to ask why.
+- Labels use the app's language (not the phone's): the state carries `languageCode` and the widget forces that locale.
+- To verify on a device: Settings toggle on/off, iOS-level Live Activities off, lock screen text in each language,
+  compact/minimal island, arrival at final stop, relaunch mid-walk (activity is re-adopted), 8 h expiry.
 
 ## Phase 3 — expansion
 
