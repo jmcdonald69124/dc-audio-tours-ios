@@ -13,6 +13,13 @@ enum BundledContent {
         try LanguageContent.decode(from: data(named: language.rawValue, in: "Content/content"))
     }
 
+    /// The App Store product list written by the web repo's export script. Optional: when the file is
+    /// missing or unreadable the caller derives product ids from the catalog instead.
+    static func productCatalog() -> ProductCatalog? {
+        guard let data = try? data(named: "products", in: "Content") else { return nil }
+        return try? ProductCatalog.decode(from: data)
+    }
+
     private static func data(named name: String, in directory: String) throws -> Data {
         guard let url = Bundle.main.url(forResource: name, withExtension: "json", subdirectory: directory) else {
             throw CocoaError(.fileNoSuchFile, userInfo: [NSLocalizedDescriptionKey: "Missing bundled file \(directory)/\(name).json"])

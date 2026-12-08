@@ -613,15 +613,6 @@
    "zh-Hans": "上一站",
    "pt-BR": "Parada anterior"
   },
-  "Purchases arrive in the next update.": {
-   "es": "Las compras llegarán en la próxima actualización.",
-   "fr": "Les achats arrivent dans la prochaine mise à jour.",
-   "de": "Käufe folgen mit dem nächsten Update.",
-   "ja": "購入機能は次回のアップデートで追加されます。",
-   "ko": "구매 기능은 다음 업데이트에서 제공됩니다.",
-   "zh-Hans": "购买功能将在下次更新中推出。",
-   "pt-BR": "As compras chegam na próxima atualização."
-  },
   "Red Line": {
    "es": "Línea Roja",
    "fr": "Ligne rouge",
@@ -954,6 +945,294 @@
    "ko": "도착했습니다",
    "zh-Hans": "您已到达",
    "pt-BR": "Você chegou"
+  },
+  "Unlock tours": {
+   "es": "Desbloquear tours",
+   "fr": "Débloquer les visites",
+   "de": "Touren freischalten",
+   "ja": "ツアーを解放",
+   "ko": "투어 잠금 해제",
+   "zh-Hans": "解锁导览",
+   "pt-BR": "Desbloquear tours"
+  },
+  "One-time purchase": {
+   "es": "Compra única",
+   "fr": "Achat unique",
+   "de": "Einmalkauf",
+   "ja": "1回払いの購入",
+   "ko": "일회성 구매",
+   "zh-Hans": "一次性购买",
+   "pt-BR": "Compra única"
+  },
+  "The first stop of every tour is free. Buy once to hear every stop, with no subscription.": {
+   "es": "La primera parada de cada tour es gratis. Compra una vez para escuchar todas las paradas, sin suscripción.",
+   "fr": "Le premier arrêt de chaque visite est gratuit. Achetez une fois pour écouter tous les arrêts, sans abonnement.",
+   "de": "Die erste Station jeder Tour ist kostenlos. Einmal kaufen, alle Stationen hören – ohne Abo.",
+   "ja": "各ツアーの最初のスポットは無料です。一度購入すれば、サブスクなしですべてのスポットを聴けます。",
+   "ko": "모든 투어의 첫 번째 장소는 무료입니다. 한 번 구매하면 구독 없이 모든 장소를 들을 수 있습니다.",
+   "zh-Hans": "每条导览的第一站免费。一次购买即可收听所有站点，无需订阅。",
+   "pt-BR": "A primeira parada de cada tour é grátis. Compre uma vez para ouvir todas as paradas, sem assinatura."
+  },
+  "Prices are unavailable right now. Check your connection and try again.": {
+   "es": "Los precios no están disponibles ahora. Comprueba tu conexión e inténtalo de nuevo.",
+   "fr": "Les prix ne sont pas disponibles pour le moment. Vérifiez votre connexion et réessayez.",
+   "de": "Die Preise sind gerade nicht verfügbar. Prüfe deine Verbindung und versuche es erneut.",
+   "ja": "現在、価格を取得できません。接続を確認して、もう一度お試しください。",
+   "ko": "지금은 가격을 불러올 수 없습니다. 연결을 확인하고 다시 시도하세요.",
+   "zh-Hans": "目前无法获取价格。请检查网络连接后重试。",
+   "pt-BR": "Os preços não estão disponíveis agora. Verifique sua conexão e tente novamente."
+  },
+  "The purchase didn’t go through. Please try again.": {
+   "es": "La compra no se completó. Inténtalo de nuevo.",
+   "fr": "L’achat n’a pas abouti. Veuillez réessayer.",
+   "de": "Der Kauf wurde nicht abgeschlossen. Bitte versuche es erneut.",
+   "ja": "購入を完了できませんでした。もう一度お試しください。",
+   "ko": "구매가 완료되지 않았습니다. 다시 시도하세요.",
+   "zh-Hans": "购买未能完成。请重试。",
+   "pt-BR": "A compra não foi concluída. Tente novamente."
+  },
+  "The App Store couldn’t verify this purchase.": {
+   "es": "App Store no pudo verificar esta compra.",
+   "fr": "L’App Store n’a pas pu vérifier cet achat.",
+   "de": "Der App Store konnte diesen Kauf nicht überprüfen.",
+   "ja": "App Storeでこの購入を確認できませんでした。",
+   "ko": "App Store에서 이 구매를 확인할 수 없습니다.",
+   "zh-Hans": "App Store 无法验证此次购买。",
+   "pt-BR": "A App Store não conseguiu verificar esta compra."
+  },
+  "Couldn’t restore purchases. Check your connection and try again.": {
+   "es": "No se pudieron restaurar las compras. Comprueba tu conexión e inténtalo de nuevo.",
+   "fr": "Impossible de restaurer les achats. Vérifiez votre connexion et réessayez.",
+   "de": "Käufe konnten nicht wiederhergestellt werden. Prüfe deine Verbindung und versuche es erneut.",
+   "ja": "購入を復元できませんでした。接続を確認して、もう一度お試しください。",
+   "ko": "구매 항목을 복원할 수 없습니다. 연결을 확인하고 다시 시도하세요.",
+   "zh-Hans": "无法恢复购买。请检查网络连接后重试。",
+   "pt-BR": "Não foi possível restaurar as compras. Verifique sua conexão e tente novamente."
+  },
+  "Purchases are turned off on this device.": {
+   "es": "Las compras están desactivadas en este dispositivo.",
+   "fr": "Les achats sont désactivés sur cet appareil.",
+   "de": "Käufe sind auf diesem Gerät deaktiviert.",
+   "ja": "このデバイスでは購入が無効になっています。",
+   "ko": "이 기기에서는 구매가 비활성화되어 있습니다.",
+   "zh-Hans": "此设备已关闭购买功能。",
+   "pt-BR": "As compras estão desativadas neste dispositivo."
+  },
+  "Thanks! Your purchase is unlocked.": {
+   "es": "¡Gracias! Tu compra está desbloqueada.",
+   "fr": "Merci ! Votre achat est débloqué.",
+   "de": "Danke! Dein Kauf ist freigeschaltet.",
+   "ja": "ありがとうございます！購入した内容が解放されました。",
+   "ko": "감사합니다! 구매한 항목이 잠금 해제되었습니다.",
+   "zh-Hans": "谢谢！您购买的内容已解锁。",
+   "pt-BR": "Obrigado! Sua compra foi desbloqueada."
+  },
+  "Your purchase is waiting for approval. It unlocks automatically once approved.": {
+   "es": "Tu compra está pendiente de aprobación. Se desbloqueará automáticamente cuando se apruebe.",
+   "fr": "Votre achat est en attente d’approbation. Il sera débloqué automatiquement une fois approuvé.",
+   "de": "Dein Kauf wartet auf Genehmigung. Er wird automatisch freigeschaltet, sobald er genehmigt ist.",
+   "ja": "購入は承認待ちです。承認されると自動的に解放されます。",
+   "ko": "구매가 승인을 기다리고 있습니다. 승인되면 자동으로 잠금 해제됩니다.",
+   "zh-Hans": "您的购买正在等待批准，批准后将自动解锁。",
+   "pt-BR": "Sua compra está aguardando aprovação. Ela será desbloqueada automaticamente quando for aprovada."
+  },
+  "Purchases restored.": {
+   "es": "Compras restauradas.",
+   "fr": "Achats restaurés.",
+   "de": "Käufe wiederhergestellt.",
+   "ja": "購入を復元しました。",
+   "ko": "구매 항목이 복원되었습니다.",
+   "zh-Hans": "购买已恢复。",
+   "pt-BR": "Compras restauradas."
+  },
+  "No earlier purchases were found for this Apple Account.": {
+   "es": "No se encontraron compras anteriores para esta cuenta de Apple.",
+   "fr": "Aucun achat antérieur n’a été trouvé pour ce compte Apple.",
+   "de": "Für diesen Apple-Account wurden keine früheren Käufe gefunden.",
+   "ja": "この Apple アカウントでは過去の購入が見つかりませんでした。",
+   "ko": "이 Apple 계정에서 이전 구매 내역을 찾을 수 없습니다.",
+   "zh-Hans": "未找到此 Apple 账户的过往购买记录。",
+   "pt-BR": "Nenhuma compra anterior foi encontrada para esta conta Apple."
+  },
+  "Loading prices…": {
+   "es": "Cargando precios…",
+   "fr": "Chargement des prix…",
+   "de": "Preise werden geladen…",
+   "ja": "価格を読み込み中…",
+   "ko": "가격을 불러오는 중…",
+   "zh-Hans": "正在加载价格…",
+   "pt-BR": "Carregando preços…"
+  },
+  "This tour": {
+   "es": "Este tour",
+   "fr": "Cette visite",
+   "de": "Diese Tour",
+   "ja": "このツアー",
+   "ko": "이 투어",
+   "zh-Hans": "此导览",
+   "pt-BR": "Este tour"
+  },
+  "Starter bundle": {
+   "es": "Pack inicial",
+   "fr": "Pack de démarrage",
+   "de": "Starterpaket",
+   "ja": "スターターバンドル",
+   "ko": "스타터 번들",
+   "zh-Hans": "入门套装",
+   "pt-BR": "Pacote inicial"
+  },
+  "Includes %@": {
+   "es": "Incluye %@",
+   "fr": "Comprend %@",
+   "de": "Enthält %@",
+   "ja": "含まれるもの：%@",
+   "ko": "포함: %@",
+   "zh-Hans": "包含：%@",
+   "pt-BR": "Inclui %@"
+  },
+  "All-access pass": {
+   "es": "Pase de acceso total",
+   "fr": "Pass accès illimité",
+   "de": "Alle-Touren-Pass",
+   "ja": "全ツアーパス",
+   "ko": "전체 이용권",
+   "zh-Hans": "全部导览通行证",
+   "pt-BR": "Passe de acesso total"
+  },
+  "Every paid tour, including tours added later.": {
+   "es": "Todos los tours de pago, incluidos los que se añadan más adelante.",
+   "fr": "Toutes les visites payantes, y compris celles ajoutées plus tard.",
+   "de": "Alle kostenpflichtigen Touren, auch später hinzugefügte.",
+   "ja": "すべての有料ツアー（今後追加されるものを含む）。",
+   "ko": "모든 유료 투어, 이후 추가되는 투어 포함.",
+   "zh-Hans": "所有付费导览，包括日后新增的导览。",
+   "pt-BR": "Todos os tours pagos, inclusive os adicionados no futuro."
+  },
+  "Best value": {
+   "es": "Mejor valor",
+   "fr": "Meilleure offre",
+   "de": "Bestes Angebot",
+   "ja": "いちばんお得",
+   "ko": "최고의 가치",
+   "zh-Hans": "超值之选",
+   "pt-BR": "Melhor custo-benefício"
+  },
+  "Buy": {
+   "es": "Comprar",
+   "fr": "Acheter",
+   "de": "Kaufen",
+   "ja": "購入",
+   "ko": "구매",
+   "zh-Hans": "购买",
+   "pt-BR": "Comprar"
+  },
+  "Restore Purchases": {
+   "es": "Restaurar compras",
+   "fr": "Restaurer les achats",
+   "de": "Käufe wiederherstellen",
+   "ja": "購入を復元",
+   "ko": "구매 복원",
+   "zh-Hans": "恢复购买",
+   "pt-BR": "Restaurar compras"
+  },
+  "These are one-time purchases, not subscriptions. You pay once and there are no recurring charges.": {
+   "es": "Son compras únicas, no suscripciones. Pagas una vez y no hay cargos recurrentes.",
+   "fr": "Ce sont des achats uniques, pas des abonnements. Vous payez une seule fois, sans frais récurrents.",
+   "de": "Dies sind Einmalkäufe, keine Abos. Du zahlst einmal, es fallen keine wiederkehrenden Kosten an.",
+   "ja": "これらは1回払いの購入であり、サブスクリプションではありません。お支払いは一度だけで、継続課金はありません。",
+   "ko": "구독이 아닌 일회성 구매입니다. 한 번만 결제하며 반복 결제는 없습니다.",
+   "zh-Hans": "这些是一次性购买，不是订阅。只需支付一次，不会产生续费。",
+   "pt-BR": "São compras únicas, não assinaturas. Você paga uma vez e não há cobranças recorrentes."
+  },
+  "Purchases are charged to your Apple Account and can be restored on any device signed in to it.": {
+   "es": "Las compras se cargan a tu cuenta de Apple y se pueden restaurar en cualquier dispositivo con tu sesión iniciada.",
+   "fr": "Les achats sont facturés à votre compte Apple et peuvent être restaurés sur tout appareil connecté à celui-ci.",
+   "de": "Käufe werden deinem Apple-Account belastet und lassen sich auf jedem Gerät wiederherstellen, auf dem du angemeldet bist.",
+   "ja": "購入代金は Apple アカウントに請求され、同じアカウントでサインインしている任意のデバイスで復元できます。",
+   "ko": "구매 금액은 Apple 계정으로 청구되며, 같은 계정으로 로그인한 모든 기기에서 복원할 수 있습니다.",
+   "zh-Hans": "购买费用将计入您的 Apple 账户，并可在任何登录该账户的设备上恢复。",
+   "pt-BR": "As compras são cobradas na sua conta Apple e podem ser restauradas em qualquer dispositivo conectado a ela."
+  },
+  "Terms of Use": {
+   "es": "Términos de uso",
+   "fr": "Conditions d’utilisation",
+   "de": "Nutzungsbedingungen",
+   "ja": "利用規約",
+   "ko": "이용 약관",
+   "zh-Hans": "使用条款",
+   "pt-BR": "Termos de Uso"
+  },
+  "Privacy Policy": {
+   "es": "Política de privacidad",
+   "fr": "Politique de confidentialité",
+   "de": "Datenschutzerklärung",
+   "ja": "プライバシーポリシー",
+   "ko": "개인정보 처리방침",
+   "zh-Hans": "隐私政策",
+   "pt-BR": "Política de Privacidade"
+  },
+  "Terms & Privacy": {
+   "es": "Términos y privacidad",
+   "fr": "Conditions et confidentialité",
+   "de": "Nutzungsbedingungen & Datenschutz",
+   "ja": "利用規約とプライバシー",
+   "ko": "약관 및 개인정보",
+   "zh-Hans": "条款与隐私",
+   "pt-BR": "Termos e privacidade"
+  },
+  "Close": {
+   "es": "Cerrar",
+   "fr": "Fermer",
+   "de": "Schließen",
+   "ja": "閉じる",
+   "ko": "닫기",
+   "zh-Hans": "关闭",
+   "pt-BR": "Fechar"
+  },
+  "Unlock this tour": {
+   "es": "Desbloquear este tour",
+   "fr": "Débloquer cette visite",
+   "de": "Diese Tour freischalten",
+   "ja": "このツアーを解放",
+   "ko": "이 투어 잠금 해제",
+   "zh-Hans": "解锁此导览",
+   "pt-BR": "Desbloquear este tour"
+  },
+  "Unlock all stops": {
+   "es": "Desbloquear todas las paradas",
+   "fr": "Débloquer tous les arrêts",
+   "de": "Alle Stationen freischalten",
+   "ja": "すべてのスポットを解放",
+   "ko": "모든 장소 잠금 해제",
+   "zh-Hans": "解锁所有站点",
+   "pt-BR": "Desbloquear todas as paradas"
+  },
+  "Purchases": {
+   "es": "Compras",
+   "fr": "Achats",
+   "de": "Käufe",
+   "ja": "購入",
+   "ko": "구매",
+   "zh-Hans": "购买",
+   "pt-BR": "Compras"
+  },
+  "One-time purchases, not subscriptions. Restore them on any device signed in to your Apple Account.": {
+   "es": "Compras únicas, no suscripciones. Restáuralas en cualquier dispositivo con tu cuenta de Apple.",
+   "fr": "Achats uniques, pas d’abonnement. Restaurez-les sur tout appareil connecté à votre compte Apple.",
+   "de": "Einmalkäufe, keine Abos. Stelle sie auf jedem Gerät wieder her, auf dem du mit deinem Apple-Account angemeldet bist.",
+   "ja": "1回払いの購入で、サブスクリプションではありません。Apple アカウントでサインインしたデバイスで復元できます。",
+   "ko": "구독이 아닌 일회성 구매입니다. Apple 계정으로 로그인한 모든 기기에서 복원할 수 있습니다.",
+   "zh-Hans": "一次性购买，非订阅。可在任何登录您 Apple 账户的设备上恢复。",
+   "pt-BR": "Compras únicas, não assinaturas. Restaure-as em qualquer dispositivo conectado à sua conta Apple."
+  },
+  "Purchases made on dcaudiotours.com cannot be restored in the app yet.": {
+   "es": "Las compras hechas en dcaudiotours.com aún no se pueden restaurar en la app.",
+   "fr": "Les achats effectués sur dcaudiotours.com ne peuvent pas encore être restaurés dans l’app.",
+   "de": "Käufe auf dcaudiotours.com können in der App noch nicht wiederhergestellt werden.",
+   "ja": "dcaudiotours.com での購入は、まだアプリで復元できません。",
+   "ko": "dcaudiotours.com에서 한 구매는 아직 앱에서 복원할 수 없습니다.",
+   "zh-Hans": "在 dcaudiotours.com 上完成的购买暂时无法在应用内恢复。",
+   "pt-BR": "As compras feitas em dcaudiotours.com ainda não podem ser restauradas no app."
   }
  },
  "infoPlist": {

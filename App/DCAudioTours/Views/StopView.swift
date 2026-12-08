@@ -76,7 +76,7 @@ private struct StopContentView: View {
         }
         .background(Ed.bg.ignoresSafeArea())
         // Open the audio now so the first tap on Play starts quickly.
-        .task(id: model.language) {
+        .task(id: "\(model.language.rawValue)-\(access.isUnlocked)-\(model.store.audioToken ?? "")") {
             if model.access(to: stop).isUnlocked { model.audio.prewarm(model.audioURLs(for: stop)) }
         }
         // Dark top bar that continues into the hero, like the web stop page.
@@ -323,8 +323,13 @@ private struct LockedCard: View {
                 .font(EdFont.serif(22, relativeTo: .title3)).foregroundStyle(Ed.textStrong).multilineTextAlignment(.center)
             Text("The first stop of every tour is free. Unlock \(tour.title[model.language]) to hear every stop.")
                 .font(.system(size: 15)).foregroundStyle(Ed.textMuted).multilineTextAlignment(.center)
-            // Phase 2: StoreKit 2 purchase button goes here (see docs/backend-requirements.md).
-            Text("Purchases arrive in the next update.").font(.footnote).foregroundStyle(Ed.textDim)
+            Button {
+                model.presentPurchase(for: tour)
+            } label: {
+                Label("Unlock this tour", systemImage: "lock.open.fill")
+            }
+            .buttonStyle(.editorial)
+            .padding(.top, 4)
         }
         .frame(maxWidth: .infinity)
         .card(padding: 26)

@@ -3,6 +3,7 @@ import SwiftUI
 
 struct RootView: View {
     @Environment(AppModel.self) private var model
+    @Environment(\.scenePhase) private var scenePhase
 
     var body: some View {
         @Bindable var model = model
@@ -25,6 +26,14 @@ struct RootView: View {
             FullPlayerView()
                 .presentationDetents([.large])
                 .presentationDragIndicator(.visible)
+        }
+        .sheet(isPresented: $model.showPurchaseSheet) {
+            PurchaseSheet()
+                .presentationDragIndicator(.visible)
+        }
+        // Retry the token exchange (and pick up purchases made elsewhere) whenever the app comes forward.
+        .onChange(of: scenePhase) { _, phase in
+            if phase == .active { Task { await model.store.refresh() } }
         }
         // Tapping a tour in Spotlight search lands on that tour.
         .onContinueUserActivity(CSSearchableItemActionType) { activity in

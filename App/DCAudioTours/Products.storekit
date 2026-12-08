@@ -1,0 +1,331 @@
+{
+  "identifier": "58B8E280-3AFE-56CC-AA04-87C20F64E4DC",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "19.99",
+      "familyShareable": false,
+      "internalID": "5CF60F30-DCBE-58B8-A9C9-24511429BE6A",
+      "localizations": [
+        {
+          "description": "Every paid tour, now and later.",
+          "displayName": "All-Access Pass",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.fettink.dcaudiotours.all",
+      "referenceName": "All-Access Pass",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "6.99",
+      "familyShareable": false,
+      "internalID": "8ECE35B7-F55E-52CE-9DFE-550D0AB6956D",
+      "localizations": [
+        {
+          "description": "Starter bundle: DC Oddities + DC Food & Markets.",
+          "displayName": "Starter Bundle",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.fettink.dcaudiotours.starter",
+      "referenceName": "Starter Bundle",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "3.99",
+      "familyShareable": false,
+      "internalID": "DC3E49F9-AA2E-561A-A647-79A2C380334B",
+      "localizations": [
+        {
+          "description": "Full audio tour: DC Oddities.",
+          "displayName": "DC Oddities",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.fettink.dcaudiotours.tour.oddities",
+      "referenceName": "DC Oddities",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "3.99",
+      "familyShareable": false,
+      "internalID": "2A1BC681-343C-51CC-A27A-22884EA58FA3",
+      "localizations": [
+        {
+          "description": "Full audio tour: DC Music Lovers.",
+          "displayName": "DC Music Lovers",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.fettink.dcaudiotours.tour.music_lovers",
+      "referenceName": "DC Music Lovers",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "3.99",
+      "familyShareable": false,
+      "internalID": "3E0B37C2-F2AF-5B01-B064-D258A1644474",
+      "localizations": [
+        {
+          "description": "Full audio tour: DC Civil Rights History.",
+          "displayName": "DC Civil Rights History",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.fettink.dcaudiotours.tour.civil_rights",
+      "referenceName": "DC Civil Rights History",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "3.99",
+      "familyShareable": false,
+      "internalID": "F4D5FA20-32D4-5B6E-BBDB-9A52CC218478",
+      "localizations": [
+        {
+          "description": "Full audio tour: DC Spy & Espionage.",
+          "displayName": "DC Spy & Espionage",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.fettink.dcaudiotours.tour.spy_espionage",
+      "referenceName": "DC Spy & Espionage",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "3.99",
+      "familyShareable": false,
+      "internalID": "FB2FB0C1-E197-557F-9715-5E9DD528F6C3",
+      "localizations": [
+        {
+          "description": "Full audio tour: DC Cherry Blossoms & Gardens.",
+          "displayName": "DC Cherry Blossoms & Gardens",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.fettink.dcaudiotours.tour.cherry_blossoms",
+      "referenceName": "DC Cherry Blossoms & Gardens",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "3.99",
+      "familyShareable": false,
+      "internalID": "04C748FA-9AD7-5A82-B9A1-D1EE65A318EF",
+      "localizations": [
+        {
+          "description": "Full audio tour: DC Architecture & Design.",
+          "displayName": "DC Architecture & Design",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.fettink.dcaudiotours.tour.architecture",
+      "referenceName": "DC Architecture & Design",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "3.99",
+      "familyShareable": false,
+      "internalID": "86344146-9977-5B3C-921B-0EA53B3F598E",
+      "localizations": [
+        {
+          "description": "Full audio tour: DC Food & Markets.",
+          "displayName": "DC Food & Markets",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.fettink.dcaudiotours.tour.food_markets",
+      "referenceName": "DC Food & Markets",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "3.99",
+      "familyShareable": false,
+      "internalID": "2D269C00-3A5A-525D-8C22-C775A7E50F45",
+      "localizations": [
+        {
+          "description": "Full audio tour: Haunted DC.",
+          "displayName": "Haunted DC",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.fettink.dcaudiotours.tour.haunted_dc",
+      "referenceName": "Haunted DC",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "3.99",
+      "familyShareable": false,
+      "internalID": "9C1D3F92-C27F-5B3C-AEA4-BF6B6AA33C66",
+      "localizations": [
+        {
+          "description": "Full audio tour: DC Street Art & Murals.",
+          "displayName": "DC Street Art & Murals",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.fettink.dcaudiotours.tour.street_art",
+      "referenceName": "DC Street Art & Murals",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "3.99",
+      "familyShareable": false,
+      "internalID": "FB5B5494-BDFB-55D7-866F-8CA1E3248ECA",
+      "localizations": [
+        {
+          "description": "Full audio tour: DC Film & TV Locations.",
+          "displayName": "DC Film & TV Locations",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.fettink.dcaudiotours.tour.film_tv",
+      "referenceName": "DC Film & TV Locations",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "3.99",
+      "familyShareable": false,
+      "internalID": "103D15F7-E552-5447-9DE5-2C8C16CEEA2C",
+      "localizations": [
+        {
+          "description": "Full audio tour: Presidential History.",
+          "displayName": "Presidential History",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.fettink.dcaudiotours.tour.presidential",
+      "referenceName": "Presidential History",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "3.99",
+      "familyShareable": false,
+      "internalID": "0EF0E681-7B6F-5C96-A4C7-28739F8A41F0",
+      "localizations": [
+        {
+          "description": "Full audio tour: Secret Washington.",
+          "displayName": "Secret Washington",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.fettink.dcaudiotours.tour.secret_washington",
+      "referenceName": "Secret Washington",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "3.99",
+      "familyShareable": false,
+      "internalID": "C1786890-E820-5E85-BF87-83DAB8DAE490",
+      "localizations": [
+        {
+          "description": "Full audio tour: The National Mall.",
+          "displayName": "The National Mall",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.fettink.dcaudiotours.tour.area_national_mall",
+      "referenceName": "The National Mall",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "3.99",
+      "familyShareable": false,
+      "internalID": "B9FFA558-C597-59F1-9306-6B5607D629A2",
+      "localizations": [
+        {
+          "description": "Full audio tour: Monuments & the Tidal Basin.",
+          "displayName": "Monuments & the Tidal Basin",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.fettink.dcaudiotours.tour.area_tidal_basin",
+      "referenceName": "Monuments & the Tidal Basin",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "3.99",
+      "familyShareable": false,
+      "internalID": "EAA7B1A2-2BD9-5A18-9FE5-07B81A54D551",
+      "localizations": [
+        {
+          "description": "Full audio tour: Capitol Hill.",
+          "displayName": "Capitol Hill",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.fettink.dcaudiotours.tour.area_capitol_hill",
+      "referenceName": "Capitol Hill",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "3.99",
+      "familyShareable": false,
+      "internalID": "20B7446F-1F10-5B6D-993A-906F01381A47",
+      "localizations": [
+        {
+          "description": "Full audio tour: Penn Quarter & Downtown.",
+          "displayName": "Penn Quarter & Downtown",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.fettink.dcaudiotours.tour.area_penn_quarter",
+      "referenceName": "Penn Quarter & Downtown",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "3.99",
+      "familyShareable": false,
+      "internalID": "4F4C21D1-829C-51F1-8F48-F089C91187EC",
+      "localizations": [
+        {
+          "description": "Full audio tour: U Street & Shaw.",
+          "displayName": "U Street & Shaw",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.fettink.dcaudiotours.tour.area_u_street",
+      "referenceName": "U Street & Shaw",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "3.99",
+      "familyShareable": false,
+      "internalID": "AC67299D-9F51-5551-B059-D49741BB79F6",
+      "localizations": [
+        {
+          "description": "Full audio tour: Dupont Circle & Embassy Row.",
+          "displayName": "Dupont Circle & Embassy Row",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.fettink.dcaudiotours.tour.area_dupont",
+      "referenceName": "Dupont Circle & Embassy Row",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "3.99",
+      "familyShareable": false,
+      "internalID": "11EE1DDC-B7EA-5AD8-AFC9-2E2EFA2BEE90",
+      "localizations": [
+        {
+          "description": "Full audio tour: Georgetown.",
+          "displayName": "Georgetown",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.fettink.dcaudiotours.tour.area_georgetown",
+      "referenceName": "Georgetown",
+      "type": "NonConsumable"
+    }
+  ],
+  "settings": {
+    "_failTransactionsEnabled": false,
+    "_locale": "en_US",
+    "_storefront": "USA"
+  },
+  "subscriptionGroups": [],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}

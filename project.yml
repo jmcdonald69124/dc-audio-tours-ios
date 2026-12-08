@@ -33,6 +33,8 @@ targets:
       - path: App/DCAudioTours
         excludes:
           - "Resources/Content/**"
+          # StoreKit testing configuration: used by the run scheme only, never shipped.
+          - "Products.storekit"
       # Bundled catalog + per-language content, kept as a folder reference so the
       # directory structure survives in the bundle (Content/catalog.json, Content/content/en.json…).
       - path: App/DCAudioTours/Resources/Content
@@ -87,5 +89,8 @@ schemes:
         DCAudioTours: all
     run:
       config: Debug
+      # Local purchase testing in the simulator without an Apple account (regenerate with
+      # scripts/make-storekit-config.py).
+      storeKitConfiguration: App/DCAudioTours/Products.storekit
     archive:
       config: Release

@@ -26,8 +26,11 @@ final class AppModel {
     private(set) var language: TourLanguage
 
     // MARK: Purchases
-    /// Phase 1 keeps this local. Phase 2 fills it from StoreKit 2 and Firestore (docs/backend-requirements.md).
-    var entitlements: Entitlements = .none
+    /// What the listener owns, from StoreKit 2 (`StoreService`). Works offline; the audio token is separate.
+    var entitlements: Entitlements { store.entitlements }
+    /// The tour whose purchase sheet is showing (nil = none). Set via `presentPurchase(for:)`.
+    var purchaseTourId: String?
+    var showPurchaseSheet = false
     #if DEBUG
     /// Developer switch (Settings ▸ Developer) to test paid content without buying it.
     var debugUnlockAll = false
@@ -49,6 +52,7 @@ final class AppModel {
     let walking = WalkingDirectionsService()
     private let notificationDelegate = NotificationCenterDelegate()
     let audioBaseURL: URL
+    let store: StoreService
 
     private enum Keys {
         static let language = "language"
@@ -61,6 +65,7 @@ final class AppModel {
         language = defaults.string(forKey: Keys.language).flatMap(TourLanguage.init(rawValue:)) ?? TourLanguage.resolve()
         let configured = Bundle.main.object(forInfoDictionaryKey: "AudioBaseURL") as? String
         audioBaseURL = URL(string: configured ?? "https://dcaudiotours.com") ?? URL(string: "https://dcaudiotours.com")!
+        store = StoreService(baseURL: audioBaseURL)
         activeTourId = defaults.string(forKey: Keys.activeTour)
         if let data = defaults.data(forKey: Keys.progress),
            let saved = try? JSONDecoder().decode([String: TourProgress].self, from: data) {
@@ -81,6 +86,8 @@ final class AppModel {
             return
         }
         await loadContent()
+        // Network work (prices, token exchange) must not hold up the rest of launch.
+        if let catalog { Task { await store.start(catalog: catalog) } }
 
         location.onArrival = { [weak self] stopId in self?.handleArrival(stopId: stopId) }
         audio.onFinished = { [weak self] in self?.handlePlaybackFinished() }
@@ -164,8 +171,20 @@ final class AppModel {
 
     // MARK: Playback
 
+    /// Token proving purchases to the audio server; nil until the verify exchange has succeeded
+    /// (free stops need none). Debug "unlock all" has no token, so the server still refuses paid audio.
+    private var audioToken: String? { store.audioToken }
+
     func audioURLs(for stop: Stop) -> [URL] {
-        AudioFiles.stopFiles(for: stop, language: language).map { AudioFiles.url(base: audioBaseURL, file: $0) }
+        AudioFiles.stopFiles(for: stop, language: language).map { AudioFiles.url(base: audioBaseURL, file: $0, token: audioToken) }
+    }
+
+    /// Opens the purchase sheet, focused on a tour.
+    func presentPurchase(for tour: Tour) {
+        purchaseTourId = tour.id
+        store.dismissMessages()
+        showPurchaseSheet = true
+        Task { if !store.productsLoaded { await store.loadProducts() } }
     }
 
     func play(_ stop: Stop, in tour: Tour) {
@@ -186,7 +205,7 @@ final class AppModel {
     func playSubStop(file: String, title: String, parent stop: Stop, in tour: Tour) {
         guard access(to: stop).isUnlocked else { return }
         Haptics.tap()
-        let url = AudioFiles.url(base: audioBaseURL, file: file)
+        let url = AudioFiles.url(base: audioBaseURL, file: file, token: audioToken)
         audio.play(NowPlaying(id: "\(tour.id)/\(stop.id)/\(file)", title: title, subtitle: stop.name[language], urls: [url]))
     }
 

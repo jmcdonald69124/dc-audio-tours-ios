@@ -36,9 +36,35 @@ struct SettingsView: View {
                     }
                 }
 
+                Section {
+                    Button {
+                        Task { await model.store.restore() }
+                    } label: {
+                        HStack {
+                            Text("Restore Purchases")
+                            Spacer()
+                            if model.store.isRestoring { ProgressView() }
+                        }
+                    }
+                    .disabled(model.store.isBusy)
+                    Text("Purchases made on dcaudiotours.com cannot be restored in the app yet.")
+                        .font(.footnote).foregroundStyle(.secondary)
+                } header: {
+                    Text("Purchases")
+                } footer: {
+                    if let issue = model.store.issue {
+                        Text(issue.message)
+                    } else if let notice = model.store.notice {
+                        Text(notice.message)
+                    } else {
+                        Text("One-time purchases, not subscriptions. Restore them on any device signed in to your Apple Account.")
+                    }
+                }
+
                 Section("About") {
                     LabeledContent("Version", value: version)
                     Link("Help & FAQ", destination: URL(string: "https://dcaudiotours.com/faq")!)
+                    Link("Terms & Privacy", destination: LegalLinks.terms)
                 }
 
                 #if DEBUG

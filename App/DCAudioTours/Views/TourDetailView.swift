@@ -54,6 +54,15 @@ struct TourDetailView: View {
                 Label(ctaTitle, systemImage: "play.fill")
             }
             .buttonStyle(.editorial)
+
+            if model.access(to: tour) == .preview {
+                Button {
+                    model.presentPurchase(for: tour)
+                } label: {
+                    Label("Unlock all stops", systemImage: "lock.open")
+                }
+                .buttonStyle(.ghost)
+            }
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(.horizontal, 22)

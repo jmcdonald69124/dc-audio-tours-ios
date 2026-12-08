@@ -56,9 +56,6 @@ struct CatalogTests {
     /// Stops whose coordinate is known to disagree with the tour text. Each needs a content decision, not a code fix.
     /// The test below fails when an entry is fixed, so the list cannot go stale.
     private static let knownDistanceProblems: Set<String> = [
-        // Tour describes the Adams Morgan café (12 min from Woodley Park); the geocode found "Songbyrd Music House,
-        // 540 Penn St NE", ~5.5 km away. Either the tour text is out of date or the coordinate is wrong.
-        "music-lovers/songbyrd",
     ]
 
     @Test func everyStopIsWithinWalkingRangeOfItsStation() {

@@ -6,7 +6,7 @@ Washington, DC, built around the Metro, in 8 languages (English, Español, Fran�
 Built in SwiftUI for iOS 17+. The web app and the backend live in
 [`metro-events`](https://github.com/jmcdonald69124/metro-events); this repo is the native client.
 
-> **Status: foundation.** The core library is tested (32 tests). The SwiftUI app **compiles** — CI builds it
+> **Status: foundation.** The core library is tested (43 tests). The SwiftUI app **compiles** — CI builds it
 > for the iOS Simulator on every push (Xcode 26.6, no warnings) — but it has **not been run yet**: audio
 > playback, geofence arrival and the MapKit routes are untested on a simulator or device. Run it and report what
 > misbehaves; that is the next round of fixes.
@@ -23,7 +23,8 @@ The web app already does tours well. A native app earns its place with things a 
 | Numbered-stop maps with real routes | SwiftUI `Map`, `MapPolyline` | Compiles; not yet run |
 | "Resume my tour" by voice; tours in Spotlight search | App Intents, Core Spotlight | Compiles; not yet run |
 | Dynamic Type, VoiceOver labels, haptics | SwiftUI | Compiles; not yet run |
-| In-app purchase, Sign in with Apple, shared entitlements with the web | StoreKit 2, Firebase Auth | Planned (phase 2) |
+| In-app purchase of paid tours (one-time, non-consumable) | StoreKit 2 + server verification | Built; compiles in CI, not yet run — see [Purchases](docs/ios-features.md#purchases-storekit-2) |
+| Sign in with Apple, shared entitlements with the web | Firebase Auth | Planned (phase 2) |
 | Offline tour packs | background `URLSession` | Planned (phase 2) |
 | Live Activity: "next stop in 90 m" on the lock screen | ActivityKit | Planned (phase 2) |
 | Events near your station | Firestore | Planned (phase 3) |
@@ -59,7 +60,7 @@ Known gap: walking-route notes and exit directions in the catalog are English-on
 
 ```
 Packages/TourKit/        Pure-Swift core: models, access rules, geofence planner, audio file naming.
-                         No UIKit/Firebase — builds and tests on Linux. 32 tests, including data-quality
+                         No UIKit/Firebase — builds and tests on Linux. 43 tests, including data-quality
                          checks that decode the real bundled content.
 App/DCAudioTours/        SwiftUI app: services (audio, location, directions), views, resources.
   Resources/Content/     Bundled catalog + per-language text (generated — see below).
@@ -82,7 +83,7 @@ The export writes `catalog.json` (tours, stops, coordinates, route legs, audio f
 The same shape is what Firestore will serve in phase 2 ([schema](docs/firestore-schema.md)).
 
 Audio is **streamed** from `https://dcaudiotours.com/audio/…`; free stops need no token. The 952 MP3s
-(~600 MB) are not bundled.
+(~600 MB) are not bundled. Paid stops need a purchase token (`?t=`) obtained from the server after a StoreKit purchase.
 
 ## Known data issues
 
@@ -98,9 +99,8 @@ Found by the data tests; they are content decisions, not code bugs:
 
 ## Before App Store submission
 
-- [ ] Confirm bundle id (`com.fettink.dcaudiotours` is a guess) and set `DEVELOPMENT_TEAM`.
+- [ ] Confirm bundle id (`com.fettink.dcaudiotours`) and set `DEVELOPMENT_TEAM`.
 - [ ] Privacy policy URL (required) and App Privacy answers; `PrivacyInfo.xcprivacy` is included.
 - [ ] App icon: current one is a placeholder derived from the web logo — needs a designer pass.
-- [ ] In-app purchase for paid tours (Apple requires IAP for digital content unlocked in-app) — phase 2.
-- [ ] Localize UI strings (String Catalog) — tour *content* is already in 8 languages, UI chrome is English.
+- [ ] In-app purchase for paid tours: **code built** (StoreKit 2, not yet run). Still to do by hand: create the products in App Store Connect — checklist in [docs/ios-features.md](docs/ios-features.md#purchases-storekit-2).
 - [ ] Review guidelines check for background location ("Always") justification text.
