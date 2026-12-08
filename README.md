@@ -26,7 +26,7 @@ The web app already does tours well. A native app earns its place with things a 
 | In-app purchase of paid tours (one-time, non-consumable) | StoreKit 2 + server verification | Built; compiles in CI, not yet run — see [Purchases](docs/ios-features.md#purchases-storekit-2) |
 | Restore purchases: from the Apple Account (StoreKit) and from the website with an emailed 6-digit code | StoreKit 2 + `/api/tour/restore/*` | Built; compiles in CI, not yet run — see [Restoring purchases](docs/ios-features.md#restoring-purchases) |
 | Sign in with Apple, shared entitlements with the web | Firebase Auth | Planned (phase 2) |
-| Offline tour packs | background `URLSession` | Planned (phase 2) |
+| Offline tour packs (download a tour per language, play with no signal) | background `URLSession`, `Application Support/Audio/<lang>/` | Built; not yet run. The web app does not cache audio, so this is native-only |
 | Live Activity: "next stop in 90 m" on the lock screen and Dynamic Island | ActivityKit, WidgetKit | Built; not yet run |
 | Events near your station | Firestore | Planned (phase 3) |
 
@@ -72,7 +72,7 @@ Known gap: walking-route notes and exit directions in the catalog are English-on
 
 ```
 Packages/TourKit/        Pure-Swift core: models, access rules, geofence planner, audio file naming.
-                         No UIKit/Firebase — builds and tests on Linux. 51 tests, including data-quality
+                         No UIKit/Firebase — builds and tests on Linux. Includes the offline-pack planner and data-quality
                          checks that decode the real bundled content.
 App/DCAudioTours/        SwiftUI app: services (audio, location, directions), views, resources.
   Resources/Content/     Bundled catalog + per-language text (generated — see below).
@@ -96,6 +96,8 @@ The same shape is what Firestore will serve in phase 2 ([schema](docs/firestore-
 
 Audio is **streamed** from `https://dcaudiotours.com/audio/…`; free stops need no token. The 952 MP3s
 (~600 MB) are not bundled. Paid stops need a purchase token (`?t=`) obtained from the server after a StoreKit purchase.
+Listeners can also **download a tour for offline use** (per language; Wi-Fi only unless they allow cellular data) — see
+[docs/architecture.md](docs/architecture.md#offline-tour-packs). The web app does not cache audio; offline is a native-app feature.
 
 ## Terms of Service and Privacy Policy
 

@@ -1512,6 +1512,240 @@
       "ko": "iOS 설정에서 이 앱의 실시간 현황이 꺼져 있습니다.",
       "zh-Hans": "此 App 的实时活动已在 iOS 设置中关闭。",
       "pt-BR": "As atividades ao vivo estão desativadas para este app nos Ajustes do iOS."
+    },
+    "%@ on this device": {
+      "es": "%@ en este dispositivo",
+      "fr": "%@ sur cet appareil",
+      "de": "%@ auf diesem Gerät",
+      "ja": "このデバイスに%@",
+      "ko": "이 기기에 %@",
+      "zh-Hans": "此设备上占用 %@",
+      "pt-BR": "%@ neste dispositivo"
+    },
+    "About %@": {
+      "es": "Unos %@",
+      "fr": "Environ %@",
+      "de": "Etwa %@",
+      "ja": "約%@",
+      "ko": "약 %@",
+      "zh-Hans": "约 %@",
+      "pt-BR": "Cerca de %@"
+    },
+    "About %@ · Wi-Fi only": {
+      "es": "Unos %@ · solo con Wi-Fi",
+      "fr": "Environ %@ · Wi-Fi uniquement",
+      "de": "Etwa %@ · nur über WLAN",
+      "ja": "約%@ · Wi-Fiのみ",
+      "ko": "약 %@ · Wi-Fi 전용",
+      "zh-Hans": "约 %@ · 仅限 Wi-Fi",
+      "pt-BR": "Cerca de %@ · somente por Wi-Fi"
+    },
+    "Available offline": {
+      "es": "Disponible sin conexión",
+      "fr": "Disponible hors connexion",
+      "de": "Offline verfügbar",
+      "ja": "オフラインで利用可能",
+      "ko": "오프라인 사용 가능",
+      "zh-Hans": "可离线收听",
+      "pt-BR": "Disponível offline"
+    },
+    "Cancel": {
+      "es": "Cancelar",
+      "fr": "Annuler",
+      "de": "Abbrechen",
+      "ja": "キャンセル",
+      "ko": "취소",
+      "zh-Hans": "取消",
+      "pt-BR": "Cancelar"
+    },
+    "Check your connection, then try again.": {
+      "es": "Revisa tu conexión e inténtalo de nuevo.",
+      "fr": "Vérifiez votre connexion, puis réessayez.",
+      "de": "Prüfe deine Verbindung und versuche es erneut.",
+      "ja": "接続を確認して、もう一度お試しください。",
+      "ko": "연결을 확인한 후 다시 시도해 주세요.",
+      "zh-Hans": "请检查网络连接，然后重试。",
+      "pt-BR": "Verifique sua conexão e tente novamente."
+    },
+    "Delete": {
+      "es": "Eliminar",
+      "fr": "Supprimer",
+      "de": "Löschen",
+      "ja": "削除",
+      "ko": "삭제",
+      "zh-Hans": "删除",
+      "pt-BR": "Excluir"
+    },
+    "Delete all": {
+      "es": "Eliminar todo",
+      "fr": "Tout supprimer",
+      "de": "Alle löschen",
+      "ja": "すべて削除",
+      "ko": "모두 삭제",
+      "zh-Hans": "全部删除",
+      "pt-BR": "Excluir tudo"
+    },
+    "Delete all downloads?": {
+      "es": "¿Eliminar todas las descargas?",
+      "fr": "Supprimer tous les téléchargements ?",
+      "de": "Alle Downloads löschen?",
+      "ja": "すべてのダウンロードを削除しますか？",
+      "ko": "모든 다운로드를 삭제할까요?",
+      "zh-Hans": "要删除所有下载吗？",
+      "pt-BR": "Excluir todos os downloads?"
+    },
+    "Download": {
+      "es": "Descargar",
+      "fr": "Télécharger",
+      "de": "Laden",
+      "ja": "ダウンロード",
+      "ko": "다운로드",
+      "zh-Hans": "下载",
+      "pt-BR": "Baixar"
+    },
+    "Download for offline": {
+      "es": "Descargar para uso sin conexión",
+      "fr": "Télécharger pour l’écouter hors connexion",
+      "de": "Für Offline-Nutzung laden",
+      "ja": "オフライン用にダウンロード",
+      "ko": "오프라인용으로 다운로드",
+      "zh-Hans": "下载以离线收听",
+      "pt-BR": "Baixar para ouvir offline"
+    },
+    "Download interrupted": {
+      "es": "Descarga interrumpida",
+      "fr": "Téléchargement interrompu",
+      "de": "Download unterbrochen",
+      "ja": "ダウンロードが中断されました",
+      "ko": "다운로드가 중단되었습니다",
+      "zh-Hans": "下载已中断",
+      "pt-BR": "Download interrompido"
+    },
+    "Download not finished": {
+      "es": "Descarga sin terminar",
+      "fr": "Téléchargement inachevé",
+      "de": "Download nicht abgeschlossen",
+      "ja": "ダウンロードが完了していません",
+      "ko": "다운로드가 완료되지 않았습니다",
+      "zh-Hans": "下载未完成",
+      "pt-BR": "Download não concluído"
+    },
+    "Downloading…": {
+      "es": "Descargando…",
+      "fr": "Téléchargement…",
+      "de": "Wird geladen …",
+      "ja": "ダウンロード中…",
+      "ko": "다운로드 중…",
+      "zh-Hans": "正在下载…",
+      "pt-BR": "Baixando…"
+    },
+    "Downloads": {
+      "es": "Descargas",
+      "fr": "Téléchargements",
+      "de": "Downloads",
+      "ja": "ダウンロード",
+      "ko": "다운로드",
+      "zh-Hans": "下载",
+      "pt-BR": "Downloads"
+    },
+    "Free up some storage, then try again.": {
+      "es": "Libera espacio de almacenamiento e inténtalo de nuevo.",
+      "fr": "Libérez de l’espace de stockage, puis réessayez.",
+      "de": "Gib Speicherplatz frei und versuche es erneut.",
+      "ja": "ストレージの空きを増やしてから、もう一度お試しください。",
+      "ko": "저장 공간을 확보한 후 다시 시도해 주세요.",
+      "zh-Hans": "请先释放一些存储空间，然后重试。",
+      "pt-BR": "Libere espaço de armazenamento e tente novamente."
+    },
+    "Needs purchase or refresh": {
+      "es": "Requiere compra o actualización",
+      "fr": "Achat ou actualisation requis",
+      "de": "Kauf oder Aktualisierung nötig",
+      "ja": "購入または更新が必要です",
+      "ko": "구매 또는 새로고침 필요",
+      "zh-Hans": "需要购买或刷新",
+      "pt-BR": "Requer compra ou atualização"
+    },
+    "No downloaded tours yet.": {
+      "es": "Aún no hay recorridos descargados.",
+      "fr": "Aucune visite téléchargée pour l’instant.",
+      "de": "Noch keine Touren geladen.",
+      "ja": "ダウンロード済みのツアーはまだありません。",
+      "ko": "다운로드한 투어가 아직 없습니다.",
+      "zh-Hans": "尚无已下载的行程。",
+      "pt-BR": "Nenhum passeio baixado ainda."
+    },
+    "Not enough free space": {
+      "es": "No hay suficiente espacio libre",
+      "fr": "Espace libre insuffisant",
+      "de": "Nicht genug freier Speicher",
+      "ja": "空き容量が足りません",
+      "ko": "저장 공간이 부족합니다",
+      "zh-Hans": "可用空间不足",
+      "pt-BR": "Espaço livre insuficiente"
+    },
+    "Remove download": {
+      "es": "Eliminar descarga",
+      "fr": "Supprimer le téléchargement",
+      "de": "Download entfernen",
+      "ja": "ダウンロードを削除",
+      "ko": "다운로드 삭제",
+      "zh-Hans": "删除下载",
+      "pt-BR": "Remover download"
+    },
+    "Saved tours play without a connection. Downloads use Wi-Fi unless you allow cellular data.": {
+      "es": "Los recorridos guardados se reproducen sin conexión. Las descargas usan Wi-Fi, salvo que permitas los datos móviles.",
+      "fr": "Les visites enregistrées se lisent sans connexion. Les téléchargements utilisent le Wi-Fi, sauf si vous autorisez les données mobiles.",
+      "de": "Gespeicherte Touren laufen ohne Verbindung. Downloads nutzen WLAN, außer du erlaubst mobile Daten.",
+      "ja": "保存したツアーは接続なしで再生できます。モバイルデータ通信を許可しない限り、ダウンロードはWi-Fiで行われます。",
+      "ko": "저장한 투어는 연결 없이 재생됩니다. 셀룰러 데이터를 허용하지 않으면 다운로드는 Wi-Fi로만 진행됩니다.",
+      "zh-Hans": "已保存的行程无需联网即可播放。除非你允许使用蜂窝数据，否则仅通过 Wi-Fi 下载。",
+      "pt-BR": "Os passeios salvos tocam sem conexão. Os downloads usam Wi-Fi, a menos que você permita dados móveis."
+    },
+    "Total": {
+      "es": "Total",
+      "fr": "Total",
+      "de": "Gesamt",
+      "ja": "合計",
+      "ko": "합계",
+      "zh-Hans": "总计",
+      "pt-BR": "Total"
+    },
+    "Tours will still stream when you’re online.": {
+      "es": "Los recorridos seguirán disponibles en streaming cuando tengas conexión.",
+      "fr": "Les visites resteront disponibles en streaming lorsque vous êtes connecté.",
+      "de": "Die Touren lassen sich online weiterhin streamen.",
+      "ja": "オンラインのときは、引き続きストリーミングで聴けます。",
+      "ko": "온라인 상태에서는 계속 스트리밍으로 들을 수 있습니다.",
+      "zh-Hans": "联网时仍可在线收听行程。",
+      "pt-BR": "Os passeios continuarão disponíveis por streaming quando você estiver online."
+    },
+    "Unlock this tour to listen offline.": {
+      "es": "Desbloquea este recorrido para escucharlo sin conexión.",
+      "fr": "Débloquez cette visite pour l’écouter hors connexion.",
+      "de": "Schalte diese Tour frei, um sie offline zu hören.",
+      "ja": "このツアーをアンロックすると、オフラインで聴けます。",
+      "ko": "이 투어를 잠금 해제하면 오프라인으로 들을 수 있습니다.",
+      "zh-Hans": "解锁此行程即可离线收听。",
+      "pt-BR": "Desbloqueie este passeio para ouvir offline."
+    },
+    "Use cellular data": {
+      "es": "Usar datos móviles",
+      "fr": "Utiliser les données mobiles",
+      "de": "Mobile Daten verwenden",
+      "ja": "モバイルデータ通信を使用",
+      "ko": "셀룰러 데이터 사용",
+      "zh-Hans": "使用蜂窝数据",
+      "pt-BR": "Usar dados móveis"
+    },
+    "Your access couldn’t be confirmed. Check your purchase, then try again.": {
+      "es": "No se pudo confirmar tu acceso. Revisa tu compra e inténtalo de nuevo.",
+      "fr": "Votre accès n’a pas pu être confirmé. Vérifiez votre achat, puis réessayez.",
+      "de": "Dein Zugang konnte nicht bestätigt werden. Prüfe deinen Kauf und versuche es erneut.",
+      "ja": "アクセス権を確認できませんでした。購入内容を確認して、もう一度お試しください。",
+      "ko": "접근 권한을 확인할 수 없습니다. 구매 내역을 확인한 후 다시 시도해 주세요.",
+      "zh-Hans": "无法确认你的访问权限。请检查你的购买记录，然后重试。",
+      "pt-BR": "Não foi possível confirmar seu acesso. Verifique sua compra e tente novamente."
     }
   },
   "infoPlist": {
