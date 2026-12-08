@@ -77,7 +77,6 @@ struct SettingsView: View {
                 Section("About") {
                     LabeledContent("Version", value: version)
                     Link("Help & FAQ", destination: URL(string: "https://dcaudiotours.com/faq")!)
-                    Link("Terms & Privacy", destination: LegalLinks.terms)
                 }
 
                 #if DEBUG

@@ -2,13 +2,6 @@ import StoreKit
 import SwiftUI
 import TourKit
 
-/// Where the legal pages live. The web app shows its terms and privacy policy inside the app (no separate
-/// URLs yet), so both open the site root until it publishes dedicated pages.
-enum LegalLinks {
-    static let terms = URL(string: "https://dcaudiotours.com")!
-    static let privacy = URL(string: "https://dcaudiotours.com")!
-}
-
 extension StoreIssue {
     var message: LocalizedStringKey {
         switch self {
@@ -128,6 +121,9 @@ struct PurchaseSheet: View {
             .card(padding: 26)
         } else {
             VStack(spacing: 14) {
+                LegalGate()
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .card(padding: 16)
                 if let tour, let product = store.tourProduct(for: tour.id) {
                     PurchaseOptionCard(
                         title: "This tour", detail: Text(verbatim: tour.title[model.language]),
@@ -184,11 +180,6 @@ struct PurchaseSheet: View {
         VStack(alignment: .leading, spacing: 10) {
             Text("These are one-time purchases, not subscriptions. You pay once and there are no recurring charges.")
             Text("Purchases are charged to your Apple Account and can be restored on any device signed in to it.")
-            HStack(spacing: 18) {
-                Link("Terms of Use", destination: LegalLinks.terms)
-                Link("Privacy Policy", destination: LegalLinks.privacy)
-            }
-            .font(.system(size: 13, weight: .semibold))
         }
         .font(.system(size: 13))
         .foregroundStyle(Ed.textDim)
@@ -245,6 +236,7 @@ private struct PurchaseOptionCard: View {
                 .buttonStyle(.editorial(fill: highlighted ? Ed.accent : Ed.textStrong,
                                         ink: highlighted ? Ed.onAccent : Ed.bg, fullWidth: true))
                 .disabled(store.isBusy)
+                .requiresLegalAcceptance()
             }
         }
         .frame(maxWidth: .infinity, alignment: .leading)

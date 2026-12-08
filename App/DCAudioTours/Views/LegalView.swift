@@ -19,7 +19,7 @@ enum BundledLegal {
 // MARK: - Reading screen
 
 /// A scrollable Terms of Service or Privacy Policy, in the language chosen in the app.
-/// Push it from a NavigationStack, or wrap it in `LegalSheet` to present it modally.
+/// Push it from a NavigationStack.
 struct LegalDocumentView: View {
     let kind: LegalKind
     @Environment(AppModel.self) private var model
@@ -38,16 +38,6 @@ struct LegalDocumentView: View {
                         Text(verbatim: document.updated)
                             .font(.footnote)
                             .foregroundStyle(Ed.textMuted)
-                    }
-
-                    if document.isDraft, let notice = document.draftNotice {
-                        Text(verbatim: notice)
-                            .font(.footnote.weight(.semibold))
-                            .foregroundStyle(Ed.textStrong)
-                            .padding(14)
-                            .frame(maxWidth: .infinity, alignment: .leading)
-                            .background(Ed.surfaceAlt, in: RoundedRectangle(cornerRadius: 12))
-                            .overlay(RoundedRectangle(cornerRadius: 12).stroke(Ed.accent.opacity(0.6), lineWidth: 1))
                     }
 
                     ForEach(document.sections) { section in
@@ -91,24 +81,6 @@ struct LegalDocumentView: View {
     }
 }
 
-/// `LegalDocumentView` in its own navigation stack with a Done button, for presenting from a sheet.
-struct LegalSheet: View {
-    let kind: LegalKind
-    @Environment(\.dismiss) private var dismiss
-
-    var body: some View {
-        NavigationStack {
-            LegalDocumentView(kind: kind)
-                .toolbar {
-                    ToolbarItem(placement: .confirmationAction) {
-                        Button("Done") { dismiss() }
-                    }
-                }
-        }
-        .tint(Ed.accent)
-    }
-}
-
 // MARK: - Settings section
 
 /// The "Terms & Privacy" section of Settings. Must sit inside a NavigationStack.
@@ -125,7 +97,7 @@ struct LegalSettingsSection: View {
 // MARK: - Acceptance gate (for the purchase sheet)
 
 /// Whether the listener has accepted the current Terms. One shared instance so every screen agrees; backed by
-/// `LegalAcceptance` (UserDefaults key `tos_v1_accepted`, same record as the web).
+/// `LegalAcceptance` (UserDefaults key `tos_v2_accepted`, same record as the web).
 @MainActor @Observable
 final class LegalConsent {
     static let shared = LegalConsent()
@@ -144,12 +116,12 @@ final class LegalConsent {
     }
 }
 
-/// The "I agree" checkbox with links to the full Terms and Privacy Policy. Put it above the Buy button and
-/// disable the button with `.requiresLegalAcceptance()`. Once accepted the choice is remembered.
+/// The "I agree" checkbox with links to the full Terms and Privacy Policy. Put it above the Buy buttons inside
+/// a NavigationStack (the links push `LegalDocumentView`) and disable the buttons with
+/// `.requiresLegalAcceptance()`. Once accepted the choice is remembered.
 struct LegalGate: View {
     private let consent = LegalConsent.shared
     @Environment(AppModel.self) private var model
-    @State private var presented: LegalKind?
 
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
@@ -160,8 +132,8 @@ struct LegalGate: View {
                     .fixedSize(horizontal: false, vertical: true)
             }
             HStack(spacing: 16) {
-                Button { presented = .terms } label: { Text("Terms of Service") }
-                Button { presented = .privacy } label: { Text("Privacy Policy") }
+                NavigationLink { LegalDocumentView(kind: .terms) } label: { Text("Terms of Service") }
+                NavigationLink { LegalDocumentView(kind: .privacy) } label: { Text("Privacy Policy") }
             }
             .font(.footnote.weight(.semibold))
             .buttonStyle(.plain)
@@ -173,7 +145,6 @@ struct LegalGate: View {
                     .foregroundStyle(Ed.textMuted)
             }
         }
-        .sheet(item: $presented) { LegalSheet(kind: $0) }
     }
 
     private var agreeLabel: String {

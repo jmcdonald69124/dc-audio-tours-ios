@@ -108,10 +108,11 @@ python3 scripts/export-legal.py ../metro-events          # re-run when the web's
 python3 scripts/export-legal.py ../metro-events --check  # fails if legal.json is stale
 ```
 
-The Terms are copied **verbatim** from the web's locale files (`app.tos_*`). The web has no standalone privacy
-page (only the "Privacy" paragraph of its Terms), so the Privacy Policy is that paragraph (verbatim) plus an iOS
-**draft** in `Localization/legal/privacy-ios.json`, shown with a "DRAFT" notice until the owner's legal review.
-Purchases can require acceptance with `LegalGate` / `.requiresLegalAcceptance()` (see
+The web repo is the single source: the Terms (all sections in the web's order, including "Apple App Store (iOS
+Users)") and the Privacy Policy (the web's `tos_privacy` intro plus its 8 sub-sections) are copied **verbatim** from
+its locale files (`app.tos_*`, `app.last_updated`) in all 8 languages, and the version is the web's `TOS_VERSION`
+(currently `v2`). The purchase sheet shows an "I agree" checkbox (`LegalGate`) above the Buy buttons, which carry
+`.requiresLegalAcceptance()`; Restore does not need it (see
 [architecture](docs/architecture.md#legal-text-and-acceptance)).
 
 ## Known data issues

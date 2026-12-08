@@ -1,24 +1,32 @@
 #!/usr/bin/env python3
-"""Exports the Terms of Service (and the Privacy Policy) to App/DCAudioTours/Resources/Content/legal.json.
+"""Exports the Terms of Service and the Privacy Policy to App/DCAudioTours/Resources/Content/legal.json.
 
   python3 scripts/export-legal.py ../metro-events            # path of the web repo checkout
   python3 scripts/export-legal.py ../metro-events --check    # fail if legal.json is stale (CI-friendly)
 
-Terms: copied VERBATIM from the web repo's src/i18n/locales/<lang>.json, keys `app.tos_*` and
-`app.last_updated`, in the section order of src/components/TosModal.jsx. Re-run whenever the web text changes.
-Privacy: the web has no standalone privacy page, only the "Privacy" paragraph of its Terms. That paragraph is
-exported verbatim as the first Privacy section; the rest comes from Localization/legal/privacy-ios.json, an iOS
-DRAFT that has not been legally reviewed (flagged `draft: true` so the app shows a notice).
+The web repo is the single source. Everything is copied VERBATIM from its src/i18n/locales/<lang>.json, keys
+`app.tos_*` and `app.last_updated`; the section order is that of getTosSections() in src/components/TosModal.jsx
+and the version is its TOS_VERSION. Re-run whenever the web text changes.
+  Terms:   every section of the web Terms in the web's order (including the short Privacy paragraph and the
+           Apple App Store (iOS Users) section).
+  Privacy: the web's tos_privacy intro followed by its sub-sections (collect, location, use, share, retention,
+           rights, transfer, changes). The screen title is a fixed localized "Privacy Policy" (the web has no
+           such key; its section is just called "Privacy").
 """
 import json, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "App" / "DCAudioTours" / "Resources" / "Content" / "legal.json"
 LANGS = ["en", "es", "fr", "de", "ja", "ko", "zh", "pt"]
-# (section id, web key stem) in TosModal.jsx order.
-TERMS_SECTIONS = [("what", "what"), ("risk", "risk"), ("warranty", "warranty"), ("liability", "liability"),
-                  ("thirdParty", "third_party"), ("ai", "ai"), ("privacy", "privacy"), ("changes", "changes"),
-                  ("operator", "operator"), ("contact", "contact")]
+# (section id, web key stem) in getTosSections() order.
+TERMS_SECTIONS = [("what", "what"), ("eligibility", "eligibility"), ("purchases", "purchases"), ("license", "license"),
+                  ("risk", "risk"), ("ai", "ai"), ("warranty", "warranty"), ("liability", "liability"),
+                  ("thirdParty", "third_party"), ("apple", "apple"), ("operator", "operator"),
+                  ("privacy", "privacy"), ("changes", "changes"), ("contact", "contact")]
+PRIVACY_SUBSECTIONS = ["collect", "location", "use", "share", "retention", "rights", "transfer", "changes"]
+PRIVACY_TITLE = {"en": "Privacy Policy", "es": "Política de privacidad", "fr": "Politique de confidentialité",
+                 "de": "Datenschutzerklärung", "ja": "プライバシーポリシー", "ko": "개인정보 처리방침",
+                 "zh": "隐私政策", "pt": "Política de Privacidade"}
 
 
 def tos_version(web: pathlib.Path) -> str:
@@ -29,24 +37,24 @@ def tos_version(web: pathlib.Path) -> str:
 
 
 def build(web: pathlib.Path) -> dict:
-    draft = json.loads((ROOT / "Localization/legal/privacy-ios.json").read_text(encoding="utf-8"))
     languages = {}
     for lang in LANGS:
         app = json.loads((web / f"src/i18n/locales/{lang}.json").read_text(encoding="utf-8"))["app"]
         need = ["last_updated", "tos_header_title", "tos_agree_label"] + \
-               [f"tos_{k}_{part}" for _, k in TERMS_SECTIONS for part in ("title", "body")]
+               [f"tos_{k}_{part}" for _, k in TERMS_SECTIONS for part in ("title", "body")] + \
+               [f"tos_privacy_{k}_{part}" for k in PRIVACY_SUBSECTIONS for part in ("title", "body")]
         missing = [k for k in need if not app.get(k, "").strip()]
         if missing:
             sys.exit(f"{lang}: web locale is missing {missing}")
         terms_sections = [{"id": sid, "title": app[f"tos_{k}_title"], "body": app[f"tos_{k}_body"]}
                           for sid, k in TERMS_SECTIONS]
-        privacy_sections = [{"id": "termsSummary", "title": app["tos_privacy_title"], "body": app["tos_privacy_body"]}]
-        privacy_sections += [{"id": s["id"], "title": s["title"][lang], "body": s["body"][lang]} for s in draft["sections"]]
+        privacy_sections = [{"id": "intro", "title": app["tos_privacy_title"], "body": app["tos_privacy_body"]}]
+        privacy_sections += [{"id": k, "title": app[f"tos_privacy_{k}_title"], "body": app[f"tos_privacy_{k}_body"]}
+                             for k in PRIVACY_SUBSECTIONS]
         languages[lang] = {
             "terms": {"title": app["tos_header_title"], "updated": app["last_updated"],
                       "agreeLabel": app["tos_agree_label"], "sections": terms_sections},
-            "privacy": {"title": draft["title"][lang], "updated": app["last_updated"], "draft": True,
-                        "draftNotice": draft["draftNotice"][lang], "sections": privacy_sections},
+            "privacy": {"title": PRIVACY_TITLE[lang], "updated": app["last_updated"], "sections": privacy_sections},
         }
     return {"version": tos_version(web), "languages": languages}
 

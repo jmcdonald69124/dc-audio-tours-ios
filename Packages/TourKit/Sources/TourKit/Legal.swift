@@ -17,11 +17,6 @@ public struct LegalDocument: Codable, Equatable, Sendable {
     public let sections: [LegalSection]
     /// Only the Terms carry this: the sentence next to the "I agree" checkbox.
     public let agreeLabel: String?
-    /// True while the text has not been legally reviewed; the app then shows `draftNotice`.
-    public let draft: Bool?
-    public let draftNotice: String?
-
-    public var isDraft: Bool { draft ?? false }
 }
 
 public struct LegalLanguage: Codable, Equatable, Sendable {
@@ -56,7 +51,7 @@ public struct LegalContent: Codable, Equatable, Sendable {
 
 // MARK: - Acceptance record
 
-/// What is stored when the listener accepts the Terms. Same shape as the web's `tos_v1_accepted`
+/// What is stored when the listener accepts the Terms. Same shape as the web's `tos_v2_accepted`
 /// localStorage record (`accepted`, `acceptedAt`, `version`), so the server can treat both alike.
 public struct LegalAcceptanceRecord: Codable, Equatable, Sendable {
     public let accepted: Bool
@@ -67,11 +62,12 @@ public struct LegalAcceptanceRecord: Codable, Equatable, Sendable {
 
 /// Remembers that the listener accepted a version of the Terms (UserDefaults).
 ///
-/// Mirrors `TosModal.jsx` on the web: `TOS_VERSION = "v1"` and the key `tos_v1_accepted`. Bumping
-/// `currentVersion` changes the key, which asks everyone to accept again. A bare `"true"` (the web's legacy
+/// Mirrors `TosModal.jsx` on the web: `TOS_VERSION = "v2"` and the key `tos_v2_accepted`. Bumping
+/// `currentVersion` changes the key, which asks everyone to accept again (v2: the rewritten Terms and Privacy
+/// Policy, so any earlier acceptance is void). A bare `"true"` (the web's legacy
 /// marker) counts as accepted.
 public struct LegalAcceptance {
-    public static let currentVersion = "v1"
+    public static let currentVersion = "v2"
 
     public static func storageKey(version: String = currentVersion) -> String { "tos_\(version)_accepted" }
 

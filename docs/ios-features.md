@@ -80,10 +80,10 @@ StoreKit session.
   `AudioBaseURL` Info.plist key); the returned token is kept in the **Keychain** and appended to audio URLs as `?t=`.
   Offline/server errors are not fatal: the exchange is retried at launch, on every foreground and after each purchase.
 - UI: `Views/PurchaseSheet.swift` (price from `product.displayPrice`, this tour / Starter / All-access with "Best value",
-  Restore Purchases, loading + error states, one-time-purchase disclosure, Terms and Privacy links), opened from the
+  Restore Purchases, loading + error states, one-time-purchase disclosure, Terms/Privacy agreement), opened from the
   locked stop card, the tour page ("Unlock all stops") and tied into `AppModel.presentPurchase(for:)`. Settings has
-  Restore Purchases and Terms & Privacy. Terms/Privacy both open `https://dcaudiotours.com` (the web app shows its terms
-  in-app and has no separate URL yet) — point them at real pages when they exist (`LegalLinks`).
+  Restore Purchases and Terms & Privacy (in-app screens, `LegalSettingsSection`). The purchase sheet has a Terms/Privacy
+  agreement checkbox above the Buy buttons (`LegalGate`, `.requiresLegalAcceptance()`).
 - The Settings ▸ Developer "Unlock all tours" switch still works (it has no token, so paid audio will still be refused by
   the real server).
 
@@ -122,7 +122,7 @@ Two sources, merged: **what the listener owns = StoreKit-owned ∪ web-owned.**
 5. Server: set the Apple/StoreKit env vars described by the web repo (bundle id, App Store root certs / issuer keys),
    so `/api/apple/verify` stops returning 503.
 6. Add the exported `products.json` to `App/DCAudioTours/Resources/Content/` (web repo: `export-ios-content`).
-7. Replace the Terms/Privacy URLs in `LegalLinks` and add the privacy policy URL in App Store Connect.
+7. Add the privacy policy URL in App Store Connect (the in-app text is `Content/legal.json`).
 
 ### Testing recipe
 

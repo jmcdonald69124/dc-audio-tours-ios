@@ -1,36 +1,36 @@
 {
-  "version": "v1",
+  "version": "v2",
   "languages": {
     "en": {
       "terms": {
         "title": "Terms of Service & Liability Waiver",
-        "updated": "Last updated: May 2026",
+        "updated": "Last updated: December 2026",
         "agreeLabel": "I have read and agree to the Terms of Service and Liability Waiver, including the full assumption of all risks associated with using this app.",
         "sections": [
           {
             "id": "what",
             "title": "What This App Is",
-            "body": "What's Up Metro DC is an unofficial self-guided audio tour and Metro exploration app operated by Fettink LLC. It is not affiliated with, endorsed by, sponsored by, or connected to WMATA, the Washington Metropolitan Area Transit Authority, the District of Columbia government, or any venue, business, attraction, or landmark mentioned in the app."
+            "body": "DC Audio Tours (also known as What's Up Metro DC) is an unofficial self-guided audio tour and Metro exploration app and website operated by Fettink LLC (\"we\" or \"us\"). It is not affiliated with, endorsed by, sponsored by, or connected to WMATA, the Washington Metropolitan Area Transit Authority, the Smithsonian Institution, the National Park Service, the District of Columbia government, or any venue, business, attraction, or landmark mentioned in the app. All place names, logos and trademarks belong to their owners and are used only to identify the places the tours describe."
+          },
+          {
+            "id": "eligibility",
+            "title": "Who Can Use the App",
+            "body": "The app is intended for people aged 13 and over. If you are under the age of majority where you live, use it only with the permission and supervision of a parent or guardian. You are responsible for following the laws that apply to you where you use the app."
+          },
+          {
+            "id": "purchases",
+            "title": "Purchases and Refunds",
+            "body": "Some tours are paid. A purchase is a one-time payment for access to the tours you bought, for your personal, non-commercial use. It is not a subscription and does not renew. Purchases made on the website are processed by Stripe, and purchases made in the iOS app are processed by Apple through the App Store. Prices are shown before you buy and may change for future purchases. Purchases made through the App Store are subject to Apple's payment and refund terms, so please ask Apple for a refund. For website purchases, email customerservice@fettink.com within 14 days of buying and we will consider a refund; after that, or once you have listened to most of a tour, we may decline, except where the law gives you the right to a refund. We may change or remove a tour (for example if a place closes). If we remove a tour you bought, we will offer a refund or a comparable tour. We may suspend access in cases of fraud or abuse."
+          },
+          {
+            "id": "license",
+            "title": "Content and License",
+            "body": "The tours, including scripts, translations, audio, maps, images, design and software, belong to Fettink LLC or its licensors and are protected by copyright and other laws. We give you a limited, personal, non-exclusive, non-transferable, revocable license to listen to and read the tours you have access to, for your own non-commercial use. You may not copy, record, redistribute, resell or share your access with others, scrape the app or website, use the content to train AI models, or remove any notices. The app's offline download feature is permitted for your own use. If you send us feedback or suggestions, we may use them without obligation to you."
           },
           {
             "id": "risk",
             "title": "Assumption of Risk",
-            "body": "Self-guided tours take place in real public spaces and involve real-world navigation, walking, and transit use. You voluntarily assume all risks associated with using this app, including but not limited to physical injury, property damage, theft, illness, exposure to weather or crowds, accidents, missed transportation, and reliance on inaccurate or outdated information. You are solely responsible for your own safety, decisions, surroundings, and conduct at all times. Always obey traffic laws, transit rules, posted signs, venue policies, and instructions from public officials."
-          },
-          {
-            "id": "warranty",
-            "title": "No Warranties",
-            "body": "This app and all tours are provided AS-IS and AS-AVAILABLE without warranties of any kind, express or implied. Fettink LLC expressly disclaims all warranties including merchantability, fitness for a particular purpose, accuracy, and non-infringement. Train times, route conditions, accessibility, neighborhood information, and place listings may be inaccurate, delayed, or unavailable. We make no guarantee that the app will be uninterrupted, error-free, or free of harmful components."
-          },
-          {
-            "id": "liability",
-            "title": "Limitation of Liability",
-            "body": "TO THE MAXIMUM EXTENT PERMITTED BY LAW, FETTINK LLC AND ITS OWNERS, OFFICERS, EMPLOYEES, AND AGENTS SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES — INCLUDING PERSONAL INJURY, PROPERTY DAMAGE, LOST PROFITS, OR LOSS OF DATA — ARISING FROM YOUR USE OF OR INABILITY TO USE THE APP OR ANY TOUR, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. OUR TOTAL LIABILITY SHALL NOT EXCEED THE GREATER OF THE AMOUNT YOU PAID TO FETTINK LLC IN THE PAST 12 MONTHS OR TWENTY DOLLARS ($20)."
-          },
-          {
-            "id": "thirdParty",
-            "title": "Third-Party Services",
-            "body": "The app relies on third-party services including WMATA (train data), Stripe (payments), Google Analytics (usage analytics), and Google Firebase and Google Cloud (hosting and storage). The audio narration is produced with AI voices from ElevenLabs. We do not control and are not responsible for the accuracy, availability, or conduct of these services. Your use of payment processing is also subject to Stripe's terms of service."
+            "body": "Self-guided tours take place in real public spaces and involve real-world navigation, walking, and transit use. You voluntarily assume all risks associated with using this app, including but not limited to physical injury, property damage, theft, illness, exposure to weather or crowds, accidents, missed transportation, and reliance on inaccurate or outdated information. You are solely responsible for your own safety, decisions, surroundings, and conduct at all times. Always obey traffic laws, transit rules, posted signs, venue policies, and instructions from public officials. Nothing in this section limits any right you have under the law that cannot be waived."
           },
           {
             "id": "ai",
@@ -38,19 +38,39 @@
             "body": "The audio narration in this app is read by AI-generated voices, and the written scripts and translations were prepared with the help of AI tools and reviewed by us. We work to keep them accurate, but they can contain errors, and facts such as hours, ticket rules, prices, entrances and closures change often. Always check the official site of a place before you go. Treat the tours as entertainment and general information, not as professional, safety or navigation advice."
           },
           {
-            "id": "privacy",
-            "title": "Privacy",
-            "body": "We do not sell your data or run ads. Location is used only in your browser and never transmitted to our servers. We collect anonymous usage analytics via Google Analytics and lightweight internal analytics. We store email addresses only when you voluntarily provide them for purchase restoration or updates. You may request deletion of your data by emailing customerservice@fettink.com."
+            "id": "warranty",
+            "title": "No Warranties",
+            "body": "This app and all tours are provided AS-IS and AS-AVAILABLE without warranties of any kind, express or implied. Fettink LLC expressly disclaims all warranties including merchantability, fitness for a particular purpose, accuracy, and non-infringement. Train times, route conditions, accessibility, neighborhood information, and place listings may be inaccurate, delayed, or unavailable. We make no guarantee that the app will be uninterrupted, error-free, or free of harmful components. Some places do not allow these disclaimers, and you may have consumer rights that cannot be waived; those rights are not affected."
           },
           {
-            "id": "changes",
-            "title": "Changes to These Terms",
-            "body": "Fettink LLC reserves the right to update these terms at any time. Changes take effect upon posting. Continued use of the app after changes constitutes acceptance of the revised terms. The date at the top of this document reflects the most recent update."
+            "id": "liability",
+            "title": "Limitation of Liability",
+            "body": "TO THE MAXIMUM EXTENT PERMITTED BY LAW, FETTINK LLC AND ITS OWNERS, OFFICERS, EMPLOYEES, AND AGENTS SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING PERSONAL INJURY, PROPERTY DAMAGE, LOST PROFITS, OR LOSS OF DATA, ARISING FROM YOUR USE OF OR INABILITY TO USE THE APP OR ANY TOUR, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. OUR TOTAL LIABILITY SHALL NOT EXCEED THE GREATER OF THE AMOUNT YOU PAID TO FETTINK LLC IN THE PAST 12 MONTHS OR TWENTY DOLLARS ($20). Nothing in these terms excludes or limits liability that cannot be excluded or limited by law, including liability for fraud or willful misconduct and, where the law does not allow it to be excluded, for death or personal injury caused by negligence. Some places do not allow some of these limits, so they may not fully apply to you; where that is so, they apply only as far as the law permits."
+          },
+          {
+            "id": "thirdParty",
+            "title": "Third-Party Services",
+            "body": "The app relies on third-party services including WMATA (train data), Stripe (website payments), Apple (App Store payments and, in the iOS app, Apple Maps walking directions), Google Analytics (usage analytics on the website), Google Firebase and Google Cloud (hosting, storage and database), and an email delivery provider that sends one-time restore codes. The audio narration is produced with AI voices from ElevenLabs. We do not control and are not responsible for the accuracy, availability, or conduct of these services. Their own terms and privacy policies apply to your use of them, including Stripe's and Apple's terms for payments."
+          },
+          {
+            "id": "apple",
+            "title": "Apple App Store (iOS Users)",
+            "body": "If you downloaded the app from the Apple App Store, the following also applies. (1) These terms are between you and Fettink LLC only, not Apple; Apple is not responsible for the app or its content. (2) Your license is limited to use on Apple-branded devices that you own or control, as allowed by the App Store usage rules. (3) We, not Apple, are responsible for maintenance and support; contact customerservice@fettink.com. Apple has no obligation to provide any. (4) If the app fails to meet an applicable warranty, you may notify Apple and Apple will refund the purchase price of the app, if any. To the maximum extent permitted by law, Apple has no other warranty obligation, and any other claims, losses, liabilities, damages, costs or expenses are our responsibility. (5) We, not Apple, are responsible for any claims about the app or your use of it, including product liability, legal or regulatory compliance, consumer protection, and claims that the app infringes someone's intellectual property rights. (6) You confirm that you are not located in a country subject to a U.S. government embargo or designated as a terrorist-supporting country, and that you are not on any U.S. government list of prohibited or restricted parties. (7) You must follow any applicable third-party terms, such as your mobile carrier's. (8) Apple and its subsidiaries are third-party beneficiaries of these terms and, once you accept them, may enforce them against you."
           },
           {
             "id": "operator",
             "title": "Governing Law & Disputes",
-            "body": "These terms are governed by the laws of the District of Columbia, United States. Any dispute arising from these terms or your use of the app shall be resolved by binding individual arbitration — not class action — under AAA rules in Washington, DC. You waive any right to a jury trial or participation in any class or collective proceeding."
+            "body": "These terms are governed by the laws of the District of Columbia, United States, without regard to conflict-of-law rules. Before filing a claim, please email customerservice@fettink.com and give us 30 days to try to resolve it. If we cannot, any dispute arising from these terms or your use of the app will be resolved by binding individual arbitration, not in court and not as a class action. The arbitration will be administered by the American Arbitration Association under its Consumer Arbitration Rules in Washington, DC (or by video or phone if you prefer), and we will pay the filing and arbitrator fees that those rules require us to pay. Either of us may instead bring an individual claim in small-claims court, and either of us may go to court to stop infringement or misuse of intellectual property. You waive any right to a jury trial and to take part in any class or collective proceeding. You may opt out of arbitration within 30 days after you first accept these terms by emailing customerservice@fettink.com with the subject \"Arbitration opt-out\"; if you do, disputes will be resolved in the courts of the District of Columbia. If you are a consumer in the European Union, the United Kingdom or another place where mandatory consumer law gives you the right to bring claims in your local courts or to rely on your local law, those rights are not affected by this section."
+          },
+          {
+            "id": "privacy",
+            "title": "Privacy",
+            "body": "We do not sell your personal data, and we do not run advertising in the app or on the website. This policy explains what we collect, why, who handles it, and your choices. It covers the website at dcaudiotours.com and the iOS app, both operated by Fettink LLC."
+          },
+          {
+            "id": "changes",
+            "title": "Changes to These Terms",
+            "body": "Fettink LLC may update these terms from time to time. We will post the new version with a new date at the top. If a change is material, we will ask you to agree again before you continue to use the app or make a purchase. Changes do not apply to disputes that began before the change."
           },
           {
             "id": "contact",
@@ -61,49 +81,52 @@
       },
       "privacy": {
         "title": "Privacy Policy",
-        "updated": "Last updated: May 2026",
-        "draft": true,
-        "draftNotice": "DRAFT, pending legal review. This summary describes how the iOS app handles data. Where it differs from the Terms of Service, please contact us.",
+        "updated": "Last updated: December 2026",
         "sections": [
           {
-            "id": "termsSummary",
+            "id": "intro",
             "title": "Privacy",
-            "body": "We do not sell your data or run ads. Location is used only in your browser and never transmitted to our servers. We collect anonymous usage analytics via Google Analytics and lightweight internal analytics. We store email addresses only when you voluntarily provide them for purchase restoration or updates. You may request deletion of your data by emailing customerservice@fettink.com."
+            "body": "We do not sell your personal data, and we do not run advertising in the app or on the website. This policy explains what we collect, why, who handles it, and your choices. It covers the website at dcaudiotours.com and the iOS app, both operated by Fettink LLC."
           },
           {
             "id": "collect",
-            "title": "What we collect",
-            "body": "The app has no accounts and does not ask for your name or email address. We do not sell your data, and the app contains no advertising and no tracking of you across other companies' apps or websites."
+            "title": "What We Collect",
+            "body": "Usage and technical data: on the website we collect anonymous usage analytics (pages viewed, tours opened, language, device and browser type, approximate region, and referral source) through Google Analytics and lightweight analytics of our own. Our servers also receive your IP address and the audio files you request. The iOS app contains no analytics or advertising tools and does not track you.\n\nPurchases: when you pay on the website, Stripe collects your payment details and email address. We receive your email address, what you bought, the payment status and date, and a record that you accepted these terms. We never see your card number. App Store purchases are processed by Apple; we receive a signed proof of purchase, which we verify, and not your name or payment details.\n\nEmail: we store your email address if you give it to us to buy, to restore a purchase, or to receive updates (updates only if you opt in; you can unsubscribe at any time). To restore a purchase we email you a six-digit code that expires after 10 minutes; we keep only a scrambled (hashed) form of the code.\n\nOn your device: your language, listening progress, settings, your acceptance of these terms, offline downloads, and an access token that proves what you have bought (it contains no personal information) are kept in your browser or on your device."
           },
           {
             "id": "location",
             "title": "Location",
-            "body": "Your location is used on your device to show where you are on the map, to alert you when you arrive at the next stop (including with the screen off, if you allow Always access), and to start walking directions. It is not sent to our servers. To calculate a walking route, the app asks Apple Maps, so Apple receives the start and end points of that route under Apple's privacy policy. You can change location access at any time in iOS Settings."
+            "body": "Location is used only on your device, in your browser or in the app, to show where you are, to alert you when you arrive at the next stop (in the app, including with the screen off if you allow Always access), and to start walking directions. We do not receive or store your location. In the iOS app, walking routes are calculated by Apple Maps, so Apple receives the start and end points of the route under Apple's privacy policy. You can turn location off at any time in your browser or in iOS Settings."
           },
           {
-            "id": "audio",
-            "title": "Audio streaming",
-            "body": "Narration is streamed from dcaudiotours.com. Like any web server, it receives technical information that comes with each request, such as your IP address and the audio file you asked for. Audio is hosted on Google Firebase and Google Cloud."
+            "id": "use",
+            "title": "How We Use Information",
+            "body": "We use information to run the app and stream audio, to deliver and restore purchases, to keep the service secure and prevent fraud, to understand which tours people use so we can improve them, to answer your requests, to send updates you chose to receive, and to comply with the law. Where the GDPR or similar laws apply, we rely on performing our contract with you, our legitimate interests in running and improving a secure service, your consent (for example for email updates, and for analytics where required), and legal obligations."
           },
           {
-            "id": "purchases",
-            "title": "Purchases",
-            "body": "Purchases are made through the App Store and processed by Apple. We never see your card or payment details. To unlock the audio you bought, the app sends Apple's proof of purchase to our server for verification."
+            "id": "share",
+            "title": "Who Handles Your Information",
+            "body": "We share information only with service providers that help us run the app, under their own terms: Stripe (website payments), Apple (App Store and Maps), Google (Analytics on the website; Firebase and Google Cloud for hosting, storage and our database), and an email provider that delivers restore codes and messages. ElevenLabs produces the AI voices in advance; the app does not send any information about you to ElevenLabs. We may disclose information if the law requires it, to protect rights and safety, or in a sale or reorganization of our business. We do not sell your personal data or share it for cross-context behavioral advertising."
           },
           {
-            "id": "device",
-            "title": "Stored on your device",
-            "body": "The app keeps your language choice, listening progress, playback speed and your acceptance of the Terms on your device only."
+            "id": "retention",
+            "title": "How Long We Keep It",
+            "body": "We keep purchase records for as long as needed to provide your access, restore your purchases, handle refunds, and meet accounting and legal obligations. Restore codes are deleted when used or after they expire. Analytics data is kept according to the retention settings of the analytics tool. On request, we delete or anonymize personal data we no longer need."
           },
           {
-            "id": "thirdparties",
-            "title": "Third parties",
-            "body": "Apple (App Store, Maps), Google Firebase and Google Cloud (hosting and storage) and ElevenLabs (the AI voices, produced in advance; no data about you is sent to ElevenLabs by the app) are involved in providing the app. See Third-Party Services in the Terms of Service."
+            "id": "rights",
+            "title": "Your Choices and Rights",
+            "body": "You can ask us to access, correct or delete your personal data, or to stop sending you email updates, by emailing customerservice@fettink.com; each update also has an unsubscribe link. Depending on where you live (for example California, the European Economic Area or the United Kingdom), you may also have the right to receive a copy of your data, to object to or restrict certain uses, to withdraw consent, and to complain to your data protection authority. We will not treat you differently for exercising these rights. You can block analytics cookies in your browser, and you can clear stored data by clearing site data or deleting the app."
           },
           {
-            "id": "deletion",
-            "title": "Questions and deletion requests",
-            "body": "To ask a question or to request deletion of any data we hold about you, email customerservice@fettink.com."
+            "id": "transfer",
+            "title": "Where Data Is Processed, Security and Children",
+            "body": "Our systems and providers are mainly in the United States, so your information may be transferred to and processed in the United States and other countries. We use reasonable technical and organizational measures to protect it, but no service is completely secure. The app and website are not directed to children under 13, and we do not knowingly collect their personal data. If you believe a child has given us data, contact us and we will delete it."
+          },
+          {
+            "id": "changes",
+            "title": "Privacy Policy Changes and Contact",
+            "body": "We may update this policy. The date at the top of these terms shows the latest update, and we will ask you to agree again if a change is material. For questions or requests, email customerservice@fettink.com."
           }
         ]
       }
@@ -111,106 +134,129 @@
     "es": {
       "terms": {
         "title": "Términos de servicio y exención de responsabilidad",
-        "updated": "Última actualización: mayo de 2026",
+        "updated": "Última actualización: diciembre de 2026",
         "agreeLabel": "He leído y acepto los Términos de servicio y la exención de responsabilidad, incluida la asunción total de todos los riesgos asociados al uso de esta aplicación.",
         "sections": [
           {
             "id": "what",
             "title": "Qué es esta app",
-            "body": "What's Up Metro DC es una app no oficial de exploración urbana autoguiada operada por Fettink LLC. No está afiliada, respaldada ni conectada con WMATA, el gobierno de DC ni con ningún lugar, negocio o atracción mencionados en la app."
+            "body": "DC Audio Tours (también conocida como What's Up Metro DC) es una app y sitio web no oficiales de audioguías autoguiadas y de exploración del Metro, operados por Fettink LLC («nosotros»). No está afiliada, respaldada, patrocinada ni conectada con WMATA (Washington Metropolitan Area Transit Authority), la Smithsonian Institution, el National Park Service, el gobierno del Distrito de Columbia, ni con ningún local, negocio, atracción o monumento mencionado en la app. Todos los nombres de lugares, logotipos y marcas pertenecen a sus propietarios y se usan únicamente para identificar los lugares que describen los recorridos."
+          },
+          {
+            "id": "eligibility",
+            "title": "Quién puede usar la app",
+            "body": "La app está destinada a personas de 13 años o más. Si eres menor de la mayoría de edad en el lugar donde vives, úsala solo con el permiso y la supervisión de uno de tus padres o de tu tutor. Eres responsable de cumplir las leyes que se te apliquen en el lugar donde uses la app."
+          },
+          {
+            "id": "purchases",
+            "title": "Compras y reembolsos",
+            "body": "Algunos recorridos son de pago. Una compra es un pago único por el acceso a los recorridos que compraste, para tu uso personal y no comercial. No es una suscripción y no se renueva. Las compras hechas en el sitio web las procesa Stripe, y las compras hechas en la app para iOS las procesa Apple a través de la App Store. Los precios se muestran antes de comprar y pueden cambiar para compras futuras. Las compras hechas a través de la App Store están sujetas a las condiciones de pago y reembolso de Apple, por lo que debes solicitar el reembolso a Apple. Para las compras en el sitio web, escribe a customerservice@fettink.com dentro de los 14 días posteriores a la compra y consideraremos el reembolso; transcurrido ese plazo, o una vez que hayas escuchado la mayor parte de un recorrido, podremos rechazarlo, salvo que la ley te otorgue derecho a un reembolso. Podemos modificar o retirar un recorrido (por ejemplo, si un lugar cierra). Si retiramos un recorrido que compraste, te ofreceremos un reembolso o un recorrido comparable. Podemos suspender el acceso en casos de fraude o abuso."
+          },
+          {
+            "id": "license",
+            "title": "Contenido y licencia",
+            "body": "Los recorridos, incluidos los guiones, traducciones, audio, mapas, imágenes, diseño y software, pertenecen a Fettink LLC o a sus licenciantes y están protegidos por derechos de autor y otras leyes. Te otorgamos una licencia limitada, personal, no exclusiva, intransferible y revocable para escuchar y leer los recorridos a los que tengas acceso, para tu propio uso no comercial. No puedes copiar, grabar, redistribuir, revender ni compartir tu acceso con otras personas, extraer datos de la app o del sitio web mediante scraping, usar el contenido para entrenar modelos de IA ni eliminar ningún aviso. La función de descarga sin conexión de la app está permitida para tu propio uso. Si nos envías comentarios o sugerencias, podremos usarlos sin ninguna obligación hacia ti."
           },
           {
             "id": "risk",
-            "title": "Úsela bajo su propio riesgo",
-            "body": "Usted es el único responsable de sus decisiones, ruta, horarios, entorno y seguridad personal al usar la app o realizar cualquier tour autoguiado. Siga siempre las leyes de tránsito, las normas del transporte, la señalización, las políticas de los lugares, el clima y las instrucciones oficiales."
-          },
-          {
-            "id": "warranty",
-            "title": "Sin garantías",
-            "body": "Esta app y todos los tours se ofrecen tal cual, solo con fines informativos y de entretenimiento. Los horarios, direcciones a pie, condiciones de la ruta, accesibilidad, información del vecindario, lugares y eventos pueden ser inexactos, tardíos, no estar disponibles o cambiar sin previo aviso."
-          },
-          {
-            "id": "liability",
-            "title": "Asunción de riesgo y exención de responsabilidad",
-            "body": "Al usar la app o participar en cualquier tour, usted asume todo riesgo de lesión, pérdida, daño, robo, demora, pérdida de transporte, clima, accidentes u otros perjuicios. Fettink LLC y los creadores de la app no son responsables de nada que pueda ocurrir antes, durante o después de su tour o del uso de la app."
-          },
-          {
-            "id": "thirdParty",
-            "title": "Servicios y lugares de terceros",
-            "body": "La app usa servicios de terceros como WMATA (datos de trenes), Stripe (pagos), Google Analytics (analítica de uso) y Google Firebase y Google Cloud (alojamiento y almacenamiento). La narración en audio se produce con voces de IA de ElevenLabs. La app enlaza a datos, mapas, negocios, lugares y fuentes de entradas de terceros. No controlamos ni garantizamos su exactitud, seguridad, disponibilidad, precios o conducta, y cualquier visita es completamente bajo su propia decisión y riesgo."
+            "title": "Asunción de riesgos",
+            "body": "Los recorridos autoguiados se realizan en espacios públicos reales e implican orientarse en el mundo real, caminar y usar el transporte público. Asumes voluntariamente todos los riesgos asociados al uso de esta app, incluidos, entre otros, lesiones físicas, daños a la propiedad, robo, enfermedad, exposición al clima o a multitudes, accidentes, pérdida de transportes y confianza en información inexacta o desactualizada. Eres el único responsable de tu propia seguridad, tus decisiones, tu entorno y tu conducta en todo momento. Cumple siempre las normas de tráfico, las reglas del transporte público, las señales indicadas, las políticas de los locales y las instrucciones de las autoridades. Nada de lo dispuesto en esta sección limita ningún derecho que tengas conforme a la ley y al que no se pueda renunciar."
           },
           {
             "id": "ai",
             "title": "Contenido generado con IA",
-            "body": "La narración en audio de esta app la leen voces generadas por IA, y los guiones escritos y las traducciones se prepararon con ayuda de herramientas de IA y fueron revisados por nosotros. Procuramos que sean exactos, pero pueden contener errores, y datos como horarios, normas de entradas, precios, accesos y cierres cambian a menudo. Consulta siempre el sitio oficial de cada lugar antes de ir. Considera los tours como entretenimiento e información general, no como asesoramiento profesional, de seguridad o de navegación."
+            "body": "La narración de audio de esta app está leída por voces generadas con IA, y los guiones escritos y las traducciones se prepararon con la ayuda de herramientas de IA y fueron revisados por nosotros. Nos esforzamos por que sean precisos, pero pueden contener errores, y datos como horarios, normas de entradas, precios, accesos y cierres cambian con frecuencia. Consulta siempre el sitio oficial de un lugar antes de ir. Considera los recorridos como entretenimiento e información general, no como asesoramiento profesional, de seguridad ni de navegación."
+          },
+          {
+            "id": "warranty",
+            "title": "Sin garantías",
+            "body": "Esta app y todos los recorridos se ofrecen «TAL CUAL» y «SEGÚN DISPONIBILIDAD», sin garantías de ningún tipo, expresas o implícitas. Fettink LLC rechaza expresamente todas las garantías, incluidas las de comerciabilidad, idoneidad para un fin determinado, exactitud y no infracción. Los horarios de los trenes, las condiciones de las rutas, la accesibilidad, la información sobre los barrios y los listados de lugares pueden ser inexactos, estar retrasados o no estar disponibles. No garantizamos que la app funcione sin interrupciones, esté libre de errores o de componentes dañinos. Algunos lugares no permiten estas exclusiones, y puedes tener derechos de consumidor a los que no se puede renunciar; esos derechos no se ven afectados."
+          },
+          {
+            "id": "liability",
+            "title": "Limitación de responsabilidad",
+            "body": "EN LA MÁXIMA MEDIDA PERMITIDA POR LA LEY, FETTINK LLC Y SUS PROPIETARIOS, DIRECTIVOS, EMPLEADOS Y AGENTES NO SERÁN RESPONSABLES DE NINGÚN DAÑO INDIRECTO, INCIDENTAL, ESPECIAL, EMERGENTE O PUNITIVO, INCLUIDOS LESIONES PERSONALES, DAÑOS A LA PROPIEDAD, LUCRO CESANTE O PÉRDIDA DE DATOS, QUE SURJA DEL USO O DE LA IMPOSIBILIDAD DE USO DE LA APP O DE CUALQUIER RECORRIDO, AUN CUANDO SE HAYA ADVERTIDO DE LA POSIBILIDAD DE DICHOS DAÑOS. NUESTRA RESPONSABILIDAD TOTAL NO EXCEDERÁ DEL MAYOR ENTRE EL IMPORTE QUE HAYAS PAGADO A FETTINK LLC EN LOS ÚLTIMOS 12 MESES Y VEINTE DÓLARES ($20). Nada en estos términos excluye ni limita la responsabilidad que no pueda excluirse ni limitarse por ley, incluida la responsabilidad por fraude o dolo y, cuando la ley no permita excluirla, por muerte o lesiones personales causadas por negligencia. Algunos lugares no permiten algunos de estos límites, por lo que es posible que no se apliquen plenamente a ti; en ese caso, se aplican solo en la medida que la ley permita."
+          },
+          {
+            "id": "thirdParty",
+            "title": "Servicios de terceros",
+            "body": "La app depende de servicios de terceros, entre ellos WMATA (datos de trenes), Stripe (pagos en el sitio web), Apple (pagos en la App Store y, en la app para iOS, indicaciones para caminar de Apple Maps), Google Analytics (analítica de uso en el sitio web), Google Firebase y Google Cloud (alojamiento, almacenamiento y base de datos) y un proveedor de envío de correo electrónico que envía códigos de restauración de un solo uso. La narración de audio se produce con voces de IA de ElevenLabs. No controlamos estos servicios y no somos responsables de su exactitud, disponibilidad ni conducta. Sus propios términos y políticas de privacidad se aplican a tu uso de ellos, incluidos los términos de Stripe y de Apple para los pagos."
+          },
+          {
+            "id": "apple",
+            "title": "Apple App Store (usuarios de iOS)",
+            "body": "Si descargaste la app desde la Apple App Store, también se aplica lo siguiente. (1) Estos términos son únicamente entre tú y Fettink LLC, no con Apple; Apple no es responsable de la app ni de su contenido. (2) Tu licencia se limita al uso en dispositivos de marca Apple que poseas o controles, según lo permitan las reglas de uso de la App Store. (3) Nosotros, y no Apple, somos responsables del mantenimiento y el soporte; escribe a customerservice@fettink.com. Apple no tiene obligación de prestarlos. (4) Si la app no cumple una garantía aplicable, puedes notificarlo a Apple y Apple te reembolsará el precio de compra de la app, si lo hubiera. En la máxima medida permitida por la ley, Apple no tiene ninguna otra obligación de garantía, y cualquier otra reclamación, pérdida, responsabilidad, daño, costo o gasto es responsabilidad nuestra. (5) Nosotros, y no Apple, somos responsables de cualquier reclamación relacionada con la app o con tu uso de ella, incluidas las de responsabilidad por productos, cumplimiento legal o regulatorio, protección del consumidor y las que aleguen que la app infringe los derechos de propiedad intelectual de alguien. (6) Confirmas que no te encuentras en un país sujeto a un embargo del gobierno de EE. UU. ni designado como país que apoya el terrorismo, y que no figuras en ninguna lista del gobierno de EE. UU. de partes prohibidas o restringidas. (7) Debes cumplir los términos de terceros que sean aplicables, como los de tu operador móvil. (8) Apple y sus filiales son terceros beneficiarios de estos términos y, una vez que los aceptes, podrán hacerlos valer contra ti."
+          },
+          {
+            "id": "operator",
+            "title": "Ley aplicable y controversias",
+            "body": "Estos términos se rigen por las leyes del Distrito de Columbia, Estados Unidos, sin tener en cuenta sus normas sobre conflicto de leyes. Antes de presentar una reclamación, escribe a customerservice@fettink.com y danos 30 días para intentar resolverla. Si no podemos, cualquier controversia que surja de estos términos o de tu uso de la app se resolverá mediante arbitraje individual vinculante, no ante un tribunal ni como acción colectiva. El arbitraje será administrado por la American Arbitration Association conforme a sus Consumer Arbitration Rules en Washington, DC (o por videoconferencia o teléfono, si lo prefieres), y nosotros pagaremos las tasas de presentación y de árbitro que dichas reglas nos exijan pagar. Cualquiera de nosotros puede, en su lugar, presentar una reclamación individual ante un tribunal de reclamos menores, y cualquiera de nosotros puede acudir a los tribunales para detener la infracción o el uso indebido de la propiedad intelectual. Renuncias a cualquier derecho a un juicio con jurado y a participar en cualquier procedimiento colectivo o de clase. Puedes excluirte del arbitraje dentro de los 30 días posteriores a la primera vez que aceptes estos términos, escribiendo a customerservice@fettink.com con el asunto «Arbitration opt-out» (exclusión del arbitraje); si lo haces, las controversias se resolverán en los tribunales del Distrito de Columbia. Si eres consumidor en la Unión Europea, el Reino Unido u otro lugar donde la legislación de consumo imperativa te otorgue el derecho a presentar reclamaciones ante tus tribunales locales o a invocar tu ley local, esos derechos no se ven afectados por esta sección."
           },
           {
             "id": "privacy",
             "title": "Privacidad",
-            "body": "No vendemos sus datos ni mostramos anuncios. La ubicación permanece local en su navegador. Usamos analítica anónima ligera para el rendimiento de las vistas previas y el pago, y solo almacenamos correos electrónicos cuando usted los envía voluntariamente para actualizaciones, ofertas o restauración de compras."
+            "body": "No vendemos tus datos personales y no mostramos publicidad en la app ni en el sitio web. Esta política explica qué recopilamos, por qué, quién lo gestiona y qué opciones tienes. Abarca el sitio web dcaudiotours.com y la app para iOS, ambos operados por Fettink LLC."
           },
           {
             "id": "changes",
-            "title": "Cambios",
-            "body": "Podemos actualizar estos términos en cualquier momento. El uso continuado de la app significa que acepta la versión vigente de estos términos."
-          },
-          {
-            "id": "operator",
-            "title": "Operador",
-            "body": "Este proyecto es operado por Fettink LLC. El nombre de la app sigue siendo What's Up Metro DC."
+            "title": "Cambios en estos términos",
+            "body": "Fettink LLC puede actualizar estos términos de vez en cuando. Publicaremos la nueva versión con una nueva fecha en la parte superior. Si un cambio es sustancial, te pediremos que vuelvas a aceptar antes de que sigas usando la app o hagas una compra. Los cambios no se aplican a las controversias iniciadas antes del cambio."
           },
           {
             "id": "contact",
             "title": "Contacto",
-            "body": "Para atención al cliente, escriba a customerservice@fettink.com."
+            "body": "Para soporte o notificaciones legales, contacta con Fettink LLC en customerservice@fettink.com. Somos un equipo pequeño y responderemos con prontitud."
           }
         ]
       },
       "privacy": {
         "title": "Política de privacidad",
-        "updated": "Última actualización: mayo de 2026",
-        "draft": true,
-        "draftNotice": "BORRADOR, pendiente de revisión legal. Este resumen describe cómo la app de iOS trata los datos. Si difiere de los Términos de servicio, contáctanos.",
+        "updated": "Última actualización: diciembre de 2026",
         "sections": [
           {
-            "id": "termsSummary",
+            "id": "intro",
             "title": "Privacidad",
-            "body": "No vendemos sus datos ni mostramos anuncios. La ubicación permanece local en su navegador. Usamos analítica anónima ligera para el rendimiento de las vistas previas y el pago, y solo almacenamos correos electrónicos cuando usted los envía voluntariamente para actualizaciones, ofertas o restauración de compras."
+            "body": "No vendemos tus datos personales y no mostramos publicidad en la app ni en el sitio web. Esta política explica qué recopilamos, por qué, quién lo gestiona y qué opciones tienes. Abarca el sitio web dcaudiotours.com y la app para iOS, ambos operados por Fettink LLC."
           },
           {
             "id": "collect",
             "title": "Qué recopilamos",
-            "body": "La app no tiene cuentas y no te pide tu nombre ni tu correo electrónico. No vendemos tus datos, y la app no contiene publicidad ni te rastrea en apps o sitios web de otras empresas."
+            "body": "Datos de uso y técnicos: en el sitio web recopilamos analítica de uso anónima (páginas vistas, recorridos abiertos, idioma, tipo de dispositivo y de navegador, región aproximada y fuente de referencia) mediante Google Analytics y una analítica ligera propia. Nuestros servidores también reciben tu dirección IP y los archivos de audio que solicitas. La app para iOS no contiene herramientas de analítica ni de publicidad y no te rastrea.\n\nCompras: cuando pagas en el sitio web, Stripe recopila tus datos de pago y tu dirección de correo electrónico. Nosotros recibimos tu correo electrónico, lo que compraste, el estado y la fecha del pago, y un registro de que aceptaste estos términos. Nunca vemos el número de tu tarjeta. Las compras en la App Store las procesa Apple; recibimos un comprobante de compra firmado, que verificamos, y no tu nombre ni tus datos de pago.\n\nCorreo electrónico: guardamos tu dirección de correo electrónico si nos la das para comprar, para restaurar una compra o para recibir novedades (las novedades solo si lo aceptas; puedes darte de baja en cualquier momento). Para restaurar una compra te enviamos por correo un código de seis dígitos que caduca a los 10 minutos; solo conservamos una forma codificada (hash) del código.\n\nEn tu dispositivo: tu idioma, tu progreso de escucha, tus ajustes, tu aceptación de estos términos, las descargas sin conexión y un token de acceso que demuestra lo que has comprado (no contiene información personal) se guardan en tu navegador o en tu dispositivo."
           },
           {
             "id": "location",
             "title": "Ubicación",
-            "body": "Tu ubicación se usa en tu dispositivo para mostrarte en el mapa, avisarte cuando llegas a la siguiente parada (incluso con la pantalla apagada, si permites el acceso «Siempre») e iniciar indicaciones a pie. No se envía a nuestros servidores. Para calcular una ruta a pie, la app consulta Apple Maps, por lo que Apple recibe los puntos de inicio y fin de esa ruta según la política de privacidad de Apple. Puedes cambiar el acceso a la ubicación en cualquier momento en Ajustes de iOS."
+            "body": "La ubicación se usa solo en tu dispositivo, en tu navegador o en la app, para mostrar dónde estás, para avisarte cuando llegues a la siguiente parada (en la app, también con la pantalla apagada si permites el acceso «Siempre») y para iniciar las indicaciones para caminar. No recibimos ni almacenamos tu ubicación. En la app para iOS, las rutas a pie las calcula Apple Maps, por lo que Apple recibe los puntos de inicio y fin de la ruta conforme a la política de privacidad de Apple. Puedes desactivar la ubicación en cualquier momento en tu navegador o en los Ajustes de iOS."
           },
           {
-            "id": "audio",
-            "title": "Transmisión de audio",
-            "body": "La narración se transmite desde dcaudiotours.com. Como cualquier servidor web, recibe la información técnica que acompaña a cada solicitud, como tu dirección IP y el archivo de audio solicitado. El audio está alojado en Google Firebase y Google Cloud."
+            "id": "use",
+            "title": "Cómo usamos la información",
+            "body": "Usamos la información para operar la app y transmitir audio, para entregar y restaurar compras, para mantener la seguridad del servicio y prevenir el fraude, para entender qué recorridos usan las personas y así mejorarlos, para responder a tus solicitudes, para enviar las novedades que elegiste recibir y para cumplir la ley. Cuando se aplican el GDPR o leyes similares, nos basamos en la ejecución de nuestro contrato contigo, en nuestros intereses legítimos de operar y mejorar un servicio seguro, en tu consentimiento (por ejemplo, para las novedades por correo electrónico y, cuando se exija, para la analítica) y en las obligaciones legales."
           },
           {
-            "id": "purchases",
-            "title": "Compras",
-            "body": "Las compras se realizan a través de la App Store y las procesa Apple. Nunca vemos los datos de tu tarjeta ni de pago. Para desbloquear el audio que compraste, la app envía a nuestro servidor el comprobante de compra de Apple para verificarlo."
+            "id": "share",
+            "title": "Quién gestiona tu información",
+            "body": "Compartimos información únicamente con proveedores de servicios que nos ayudan a operar la app, conforme a sus propios términos: Stripe (pagos en el sitio web), Apple (App Store y Maps), Google (Analytics en el sitio web; Firebase y Google Cloud para alojamiento, almacenamiento y nuestra base de datos) y un proveedor de correo electrónico que entrega los códigos de restauración y los mensajes. ElevenLabs produce las voces de IA con antelación; la app no envía a ElevenLabs ninguna información sobre ti. Podemos divulgar información si la ley lo exige, para proteger derechos y seguridad, o en una venta o reorganización de nuestro negocio. No vendemos tus datos personales ni los compartimos para publicidad conductual entre contextos."
           },
           {
-            "id": "device",
-            "title": "Guardado en tu dispositivo",
-            "body": "La app guarda únicamente en tu dispositivo tu idioma, tu progreso de escucha, la velocidad de reproducción y tu aceptación de los Términos."
+            "id": "retention",
+            "title": "Cuánto tiempo la conservamos",
+            "body": "Conservamos los registros de compra durante el tiempo necesario para darte acceso, restaurar tus compras, gestionar reembolsos y cumplir obligaciones contables y legales. Los códigos de restauración se eliminan cuando se usan o cuando caducan. Los datos de analítica se conservan según los ajustes de retención de la herramienta de analítica. Si lo solicitas, eliminamos o anonimizamos los datos personales que ya no necesitemos."
           },
           {
-            "id": "thirdparties",
-            "title": "Terceros",
-            "body": "Apple (App Store, Mapas), Google Firebase y Google Cloud (alojamiento y almacenamiento) y ElevenLabs (las voces de IA, producidas con antelación; la app no envía a ElevenLabs ningún dato sobre ti) intervienen en la prestación de la app. Consulta Servicios de terceros en los Términos de servicio."
+            "id": "rights",
+            "title": "Tus opciones y derechos",
+            "body": "Puedes pedirnos que accedamos a tus datos personales, los corrijamos o los eliminemos, o que dejemos de enviarte novedades por correo electrónico, escribiendo a customerservice@fettink.com; además, cada novedad incluye un enlace para darte de baja. Según el lugar donde vivas (por ejemplo, California, el Espacio Económico Europeo o el Reino Unido), también puedes tener derecho a recibir una copia de tus datos, a oponerte a ciertos usos o restringirlos, a retirar tu consentimiento y a presentar una queja ante tu autoridad de protección de datos. No te trataremos de forma diferente por ejercer estos derechos. Puedes bloquear las cookies de analítica en tu navegador y puedes borrar los datos almacenados borrando los datos del sitio o eliminando la app."
           },
           {
-            "id": "deletion",
-            "title": "Preguntas y solicitudes de eliminación",
-            "body": "Para hacer una pregunta o solicitar la eliminación de los datos que tengamos sobre ti, escribe a customerservice@fettink.com."
+            "id": "transfer",
+            "title": "Dónde se procesan los datos, seguridad y menores",
+            "body": "Nuestros sistemas y proveedores están principalmente en Estados Unidos, por lo que tu información puede transferirse y procesarse en Estados Unidos y en otros países. Usamos medidas técnicas y organizativas razonables para protegerla, pero ningún servicio es completamente seguro. La app y el sitio web no están dirigidos a menores de 13 años y no recopilamos a sabiendas sus datos personales. Si crees que un menor nos ha dado datos, contáctanos y los eliminaremos."
+          },
+          {
+            "id": "changes",
+            "title": "Cambios en la política de privacidad y contacto",
+            "body": "Podemos actualizar esta política. La fecha en la parte superior de estos términos indica la última actualización, y te pediremos que vuelvas a aceptar si un cambio es sustancial. Para preguntas o solicitudes, escribe a customerservice@fettink.com."
           }
         ]
       }
@@ -218,106 +264,129 @@
     "fr": {
       "terms": {
         "title": "Conditions d'utilisation et décharge de responsabilité",
-        "updated": "Dernière mise à jour : mai 2026",
+        "updated": "Dernière mise à jour : décembre 2026",
         "agreeLabel": "J'ai lu et j'accepte les conditions d'utilisation et la décharge de responsabilité, y compris l'acceptation pleine et entière de tous les risques liés à l'utilisation de cette application.",
         "sections": [
           {
             "id": "what",
             "title": "Ce qu'est cette application",
-            "body": "What's Up Metro DC est une application non officielle d'exploration urbaine autoguidée exploitée par Fettink LLC. Elle n'est ni affiliée, ni approuvée, ni liée à WMATA, au gouvernement de DC, ni à un lieu, commerce ou site mentionné dans l'application."
+            "body": "DC Audio Tours (également connue sous le nom What's Up Metro DC) est une application et un site web non officiels de visites audio autoguidées et d'exploration du métro, exploités par Fettink LLC (« nous »). Elle n'est ni affiliée à, ni approuvée par, ni parrainée par, ni liée à la WMATA (Washington Metropolitan Area Transit Authority), la Smithsonian Institution, le National Park Service, le gouvernement du District de Columbia, ni à aucun lieu, commerce, site d'intérêt ou monument mentionné dans l'application. Tous les noms de lieux, logos et marques appartiennent à leurs propriétaires et sont utilisés uniquement pour identifier les lieux décrits par les visites."
+          },
+          {
+            "id": "eligibility",
+            "title": "Qui peut utiliser l'application",
+            "body": "L'application est destinée aux personnes âgées de 13 ans et plus. Si vous n'avez pas atteint l'âge de la majorité là où vous vivez, vous ne devez l'utiliser qu'avec l'autorisation et sous la surveillance d'un parent ou d'un tuteur. Vous êtes responsable du respect des lois qui vous sont applicables là où vous utilisez l'application."
+          },
+          {
+            "id": "purchases",
+            "title": "Achats et remboursements",
+            "body": "Certaines visites sont payantes. Un achat est un paiement unique donnant accès aux visites que vous avez achetées, pour votre usage personnel et non commercial. Il ne s'agit pas d'un abonnement et il ne se renouvelle pas. Les achats effectués sur le site web sont traités par Stripe, et les achats effectués dans l'application iOS sont traités par Apple via l'App Store. Les prix sont affichés avant l'achat et peuvent changer pour les achats futurs. Les achats effectués via l'App Store sont soumis aux conditions de paiement et de remboursement d'Apple ; veuillez donc demander un remboursement à Apple. Pour les achats effectués sur le site web, écrivez à customerservice@fettink.com dans les 14 jours suivant l'achat et nous examinerons une demande de remboursement ; passé ce délai, ou une fois que vous avez écouté la plus grande partie d'une visite, nous pouvons refuser, sauf lorsque la loi vous donne droit à un remboursement. Nous pouvons modifier ou retirer une visite (par exemple si un lieu ferme). Si nous retirons une visite que vous avez achetée, nous vous proposerons un remboursement ou une visite comparable. Nous pouvons suspendre l'accès en cas de fraude ou d'abus."
+          },
+          {
+            "id": "license",
+            "title": "Contenu et licence",
+            "body": "Les visites, y compris les scripts, traductions, enregistrements audio, cartes, images, la conception et les logiciels, appartiennent à Fettink LLC ou à ses concédants de licence et sont protégés par le droit d'auteur et d'autres lois. Nous vous accordons une licence limitée, personnelle, non exclusive, non transférable et révocable pour écouter et lire les visites auxquelles vous avez accès, pour votre propre usage non commercial. Vous ne pouvez pas copier, enregistrer, redistribuer, revendre ni partager votre accès avec d'autres personnes, extraire des données de l'application ou du site web par moissonnage (scraping), utiliser le contenu pour entraîner des modèles d'IA, ni supprimer aucune mention. La fonction de téléchargement hors ligne de l'application est autorisée pour votre propre usage. Si vous nous envoyez des commentaires ou des suggestions, nous pouvons les utiliser sans aucune obligation envers vous."
           },
           {
             "id": "risk",
-            "title": "Utilisation à vos risques",
-            "body": "Vous êtes seul responsable de vos choix, de votre itinéraire, de votre timing, de votre environnement et de votre sécurité personnelle lorsque vous utilisez l'application ou participez à une visite autoguidée. Respectez toujours les lois, les règles du transport, la signalisation, la météo et les consignes officielles."
-          },
-          {
-            "id": "warranty",
-            "title": "Aucune garantie",
-            "body": "Cette application et toutes les visites sont fournies en l'état à des fins d'information et de divertissement uniquement. Les horaires, itinéraires, conditions, informations d'accessibilité, lieux et événements peuvent être inexacts, retardés, indisponibles ou changer sans préavis."
-          },
-          {
-            "id": "liability",
-            "title": "Acceptation des risques et exonération de responsabilité",
-            "body": "En utilisant l'application ou en participant à une visite, vous assumez tous les risques de blessure, perte, dommage, vol, retard, transport manqué, exposition aux intempéries, accident ou autre préjudice. Fettink LLC et les créateurs de l'application ne sont pas responsables de ce qui pourrait arriver avant, pendant ou après votre visite."
-          },
-          {
-            "id": "thirdParty",
-            "title": "Services et lieux tiers",
-            "body": "L'application s'appuie sur des services tiers, dont WMATA (données des trains), Stripe (paiements), Google Analytics (statistiques d'usage) et Google Firebase et Google Cloud (hébergement et stockage). La narration audio est produite avec des voix d'IA d'ElevenLabs. L'application renvoie vers des données, cartes, commerces, lieux et billetteries tiers. Nous ne contrôlons ni ne garantissons leur exactitude, leur sécurité, leur disponibilité, leurs prix ou leur conduite."
+            "title": "Acceptation des risques",
+            "body": "Les visites autoguidées se déroulent dans de véritables espaces publics et impliquent de se repérer, de marcher et d'utiliser les transports en commun dans le monde réel. Vous assumez volontairement tous les risques liés à l'utilisation de cette application, y compris, sans s'y limiter, les blessures corporelles, les dommages matériels, le vol, la maladie, l'exposition aux intempéries ou à la foule, les accidents, les correspondances manquées et le fait de se fier à des informations inexactes ou périmées. Vous êtes seul responsable de votre propre sécurité, de vos décisions, de votre environnement et de votre comportement en tout temps. Respectez toujours le code de la route, les règles des transports en commun, les panneaux affichés, les règlements des lieux et les instructions des agents publics. Rien dans cette section ne limite un droit dont vous disposez en vertu de la loi et auquel il ne peut être renoncé."
           },
           {
             "id": "ai",
-            "title": "Contenu généré par IA",
-            "body": "La narration audio de cette application est lue par des voix générées par IA, et les textes et traductions ont été préparés avec l'aide d'outils d'IA, puis relus par nos soins. Nous veillons à leur exactitude, mais ils peuvent contenir des erreurs, et des informations comme les horaires, les règles de billetterie, les prix, les entrées et les fermetures changent souvent. Consultez toujours le site officiel d'un lieu avant d'y aller. Considérez les visites comme un divertissement et une information générale, et non comme un conseil professionnel, de sécurité ou de navigation."
+            "title": "Contenu généré par l'IA",
+            "body": "La narration audio de cette application est lue par des voix générées par l'IA, et les scripts écrits et les traductions ont été préparés à l'aide d'outils d'IA, puis relus par nous. Nous nous efforçons de les maintenir exacts, mais ils peuvent contenir des erreurs, et des informations telles que les horaires, les règles de billetterie, les prix, les entrées et les fermetures changent souvent. Vérifiez toujours le site officiel d'un lieu avant de vous y rendre. Considérez les visites comme du divertissement et de l'information générale, et non comme des conseils professionnels, de sécurité ou de navigation."
+          },
+          {
+            "id": "warranty",
+            "title": "Absence de garanties",
+            "body": "Cette application et toutes les visites sont fournies « EN L'ÉTAT » et « SELON LA DISPONIBILITÉ », sans garantie d'aucune sorte, expresse ou implicite. Fettink LLC exclut expressément toute garantie, y compris de qualité marchande, d'adéquation à un usage particulier, d'exactitude et d'absence de contrefaçon. Les horaires de trains, l'état des itinéraires, l'accessibilité, les informations sur les quartiers et les fiches de lieux peuvent être inexacts, retardés ou indisponibles. Nous ne garantissons pas que l'application fonctionnera sans interruption, sans erreur ou sans composants nuisibles. Certains pays n'autorisent pas ces exclusions de garantie, et vous pouvez disposer de droits de consommateur auxquels il ne peut être renoncé ; ces droits ne sont pas affectés."
+          },
+          {
+            "id": "liability",
+            "title": "Limitation de responsabilité",
+            "body": "DANS TOUTE LA MESURE PERMISE PAR LA LOI, FETTINK LLC ET SES PROPRIÉTAIRES, DIRIGEANTS, EMPLOYÉS ET AGENTS NE SAURAIENT ÊTRE TENUS RESPONSABLES DES DOMMAGES INDIRECTS, ACCESSOIRES, SPÉCIAUX, CONSÉCUTIFS OU PUNITIFS, Y COMPRIS LES BLESSURES CORPORELLES, LES DOMMAGES MATÉRIELS, LA PERTE DE BÉNÉFICES OU LA PERTE DE DONNÉES, RÉSULTANT DE VOTRE UTILISATION DE L'APPLICATION OU DE TOUTE VISITE, OU DE VOTRE IMPOSSIBILITÉ DE LES UTILISER, MÊME SI NOUS AVONS ÉTÉ INFORMÉS DE LA POSSIBILITÉ DE TELS DOMMAGES. NOTRE RESPONSABILITÉ TOTALE NE SAURAIT EXCÉDER LE PLUS ÉLEVÉ DES MONTANTS SUIVANTS : LA SOMME QUE VOUS AVEZ PAYÉE À FETTINK LLC AU COURS DES 12 DERNIERS MOIS OU VINGT DOLLARS (20 $). Rien dans les présentes conditions n'exclut ni ne limite une responsabilité qui ne peut être exclue ou limitée par la loi, y compris la responsabilité en cas de fraude ou de faute intentionnelle et, lorsque la loi n'en permet pas l'exclusion, en cas de décès ou de dommage corporel causé par négligence. Certains pays n'autorisent pas certaines de ces limitations, de sorte qu'elles peuvent ne pas s'appliquer pleinement à vous ; dans ce cas, elles ne s'appliquent que dans la mesure permise par la loi."
+          },
+          {
+            "id": "thirdParty",
+            "title": "Services tiers",
+            "body": "L'application s'appuie sur des services tiers, notamment la WMATA (données des trains), Stripe (paiements sur le site web), Apple (paiements via l'App Store et, dans l'application iOS, itinéraires piétons d'Apple Maps), Google Analytics (statistiques d'utilisation sur le site web), Google Firebase et Google Cloud (hébergement, stockage et base de données), ainsi qu'un fournisseur d'envoi d'e-mails qui envoie des codes de restauration à usage unique. La narration audio est produite avec des voix d'IA d'ElevenLabs. Nous ne contrôlons pas ces services et ne sommes pas responsables de leur exactitude, de leur disponibilité ou de leur conduite. Leurs propres conditions et politiques de confidentialité s'appliquent à votre utilisation de ces services, y compris les conditions de Stripe et d'Apple pour les paiements."
+          },
+          {
+            "id": "apple",
+            "title": "Apple App Store (utilisateurs iOS)",
+            "body": "Si vous avez téléchargé l'application depuis l'Apple App Store, ce qui suit s'applique également. (1) Les présentes conditions sont conclues entre vous et Fettink LLC uniquement, et non Apple ; Apple n'est pas responsable de l'application ni de son contenu. (2) Votre licence est limitée à l'utilisation sur des appareils de marque Apple que vous possédez ou contrôlez, comme le permettent les règles d'utilisation de l'App Store. (3) C'est nous, et non Apple, qui sommes responsables de la maintenance et de l'assistance ; contactez customerservice@fettink.com. Apple n'a aucune obligation d'en fournir. (4) Si l'application ne respecte pas une garantie applicable, vous pouvez en informer Apple, et Apple vous remboursera le prix d'achat de l'application, le cas échéant. Dans toute la mesure permise par la loi, Apple n'a aucune autre obligation de garantie, et toute autre réclamation, perte, responsabilité, dommage, coût ou dépense relève de notre responsabilité. (5) C'est nous, et non Apple, qui sommes responsables de toute réclamation relative à l'application ou à votre utilisation de celle-ci, y compris la responsabilité du fait des produits, la conformité légale ou réglementaire, la protection des consommateurs et les réclamations selon lesquelles l'application porte atteinte aux droits de propriété intellectuelle d'un tiers. (6) Vous confirmez que vous ne vous trouvez pas dans un pays soumis à un embargo du gouvernement des États-Unis ou désigné comme soutenant le terrorisme, et que vous ne figurez sur aucune liste du gouvernement des États-Unis de parties interdites ou restreintes. (7) Vous devez respecter toutes les conditions applicables de tiers, telles que celles de votre opérateur mobile. (8) Apple et ses filiales sont des tiers bénéficiaires des présentes conditions et, dès que vous les acceptez, peuvent les faire appliquer à votre encontre."
+          },
+          {
+            "id": "operator",
+            "title": "Droit applicable et litiges",
+            "body": "Les présentes conditions sont régies par les lois du District de Columbia, États-Unis, sans égard aux règles de conflit de lois. Avant de déposer une réclamation, veuillez écrire à customerservice@fettink.com et nous accorder 30 jours pour tenter de la résoudre. Si nous n'y parvenons pas, tout litige découlant des présentes conditions ou de votre utilisation de l'application sera résolu par arbitrage individuel contraignant, et non devant un tribunal ni dans le cadre d'une action collective. L'arbitrage sera administré par l'American Arbitration Association selon ses Consumer Arbitration Rules (règles d'arbitrage des consommateurs), à Washington, DC (ou par vidéo ou par téléphone si vous le préférez), et nous paierons les frais de dépôt et d'arbitre que ces règles nous imposent de payer. Chacun de nous peut, à la place, engager une action individuelle devant un tribunal des petites créances, et chacun de nous peut saisir un tribunal pour faire cesser une atteinte à la propriété intellectuelle ou son utilisation abusive. Vous renoncez à tout droit à un procès devant jury et à toute participation à une procédure collective ou de groupe. Vous pouvez vous opposer à l'arbitrage (opt-out) dans les 30 jours suivant votre première acceptation des présentes conditions, en écrivant à customerservice@fettink.com avec pour objet « Arbitration opt-out » (Refus de l'arbitrage) ; si vous le faites, les litiges seront résolus devant les tribunaux du District de Columbia. Si vous êtes un consommateur dans l'Union européenne, au Royaume-Uni ou dans un autre pays où le droit de la consommation impératif vous donne le droit d'agir devant vos tribunaux locaux ou d'invoquer votre droit local, ces droits ne sont pas affectés par la présente section."
           },
           {
             "id": "privacy",
             "title": "Confidentialité",
-            "body": "Nous ne vendons pas vos données et n'affichons pas de publicité. La localisation reste locale dans votre navigateur. Nous utilisons une analyse anonyme légère pour les aperçus et le paiement, et nous ne stockons les adresses e-mail que lorsque vous les soumettez volontairement."
+            "body": "Nous ne vendons pas vos données personnelles et nous n'affichons aucune publicité dans l'application ni sur le site web. La présente politique explique ce que nous collectons, pourquoi, qui le traite et quels sont vos choix. Elle couvre le site web dcaudiotours.com et l'application iOS, tous deux exploités par Fettink LLC."
           },
           {
             "id": "changes",
-            "title": "Modifications",
-            "body": "Nous pouvons mettre à jour ces conditions à tout moment. La poursuite de l'utilisation de l'application vaut acceptation de la version actuelle."
-          },
-          {
-            "id": "operator",
-            "title": "Exploitant",
-            "body": "Ce projet est exploité par Fettink LLC. Le nom public de l'application reste What's Up Metro DC."
+            "title": "Modifications des présentes conditions",
+            "body": "Fettink LLC peut mettre à jour les présentes conditions de temps à autre. Nous publierons la nouvelle version avec une nouvelle date en haut. Si une modification est importante, nous vous demanderons de donner à nouveau votre accord avant que vous continuiez à utiliser l'application ou à effectuer un achat. Les modifications ne s'appliquent pas aux litiges qui ont commencé avant la modification."
           },
           {
             "id": "contact",
             "title": "Contact",
-            "body": "Pour l'assistance client, contactez customerservice@fettink.com."
+            "body": "Pour toute demande d'assistance ou notification juridique, contactez Fettink LLC à customerservice@fettink.com. Nous sommes une petite équipe et vous répondrons rapidement."
           }
         ]
       },
       "privacy": {
         "title": "Politique de confidentialité",
-        "updated": "Dernière mise à jour : mai 2026",
-        "draft": true,
-        "draftNotice": "BROUILLON, en attente de validation juridique. Ce résumé décrit comment l'app iOS traite les données. En cas de différence avec les Conditions d'utilisation, contactez-nous.",
+        "updated": "Dernière mise à jour : décembre 2026",
         "sections": [
           {
-            "id": "termsSummary",
+            "id": "intro",
             "title": "Confidentialité",
-            "body": "Nous ne vendons pas vos données et n'affichons pas de publicité. La localisation reste locale dans votre navigateur. Nous utilisons une analyse anonyme légère pour les aperçus et le paiement, et nous ne stockons les adresses e-mail que lorsque vous les soumettez volontairement."
+            "body": "Nous ne vendons pas vos données personnelles et nous n'affichons aucune publicité dans l'application ni sur le site web. La présente politique explique ce que nous collectons, pourquoi, qui le traite et quels sont vos choix. Elle couvre le site web dcaudiotours.com et l'application iOS, tous deux exploités par Fettink LLC."
           },
           {
             "id": "collect",
             "title": "Ce que nous collectons",
-            "body": "L'app n'a pas de comptes et ne vous demande ni votre nom ni votre adresse e-mail. Nous ne vendons pas vos données, et l'app ne contient aucune publicité ni aucun suivi de votre activité dans les apps ou sites d'autres entreprises."
+            "body": "Données d'utilisation et données techniques : sur le site web, nous collectons des statistiques d'utilisation anonymes (pages consultées, visites ouvertes, langue, type d'appareil et de navigateur, région approximative et source de provenance) via Google Analytics et des outils de mesure légers qui nous sont propres. Nos serveurs reçoivent également votre adresse IP et les fichiers audio que vous demandez. L'application iOS ne contient aucun outil d'analyse ou de publicité et ne vous suit pas.\n\nAchats : lorsque vous payez sur le site web, Stripe collecte vos informations de paiement et votre adresse e-mail. Nous recevons votre adresse e-mail, ce que vous avez acheté, l'état et la date du paiement, ainsi qu'une trace de votre acceptation des présentes conditions. Nous ne voyons jamais votre numéro de carte. Les achats effectués sur l'App Store sont traités par Apple ; nous recevons une preuve d'achat signée, que nous vérifions, et non votre nom ni vos informations de paiement.\n\nE-mail : nous conservons votre adresse e-mail si vous nous la donnez pour acheter, pour restaurer un achat ou pour recevoir des actualités (les actualités uniquement si vous y consentez ; vous pouvez vous désabonner à tout moment). Pour restaurer un achat, nous vous envoyons par e-mail un code à six chiffres qui expire après 10 minutes ; nous ne conservons qu'une forme brouillée (hachée) du code.\n\nSur votre appareil : votre langue, votre progression d'écoute, vos réglages, votre acceptation des présentes conditions, les téléchargements hors ligne et un jeton d'accès qui prouve ce que vous avez acheté (il ne contient aucune information personnelle) sont conservés dans votre navigateur ou sur votre appareil."
           },
           {
             "id": "location",
             "title": "Localisation",
-            "body": "Votre position est utilisée sur votre appareil pour vous situer sur la carte, vous avertir à l'arrivée au prochain arrêt (même écran éteint, si vous autorisez l'accès « Toujours ») et lancer l'itinéraire à pied. Elle n'est pas envoyée à nos serveurs. Pour calculer un itinéraire à pied, l'app interroge Apple Plans : Apple reçoit donc les points de départ et d'arrivée de cet itinéraire, selon sa propre politique de confidentialité. Vous pouvez modifier l'accès à la localisation à tout moment dans les Réglages iOS."
+            "body": "La localisation est utilisée uniquement sur votre appareil, dans votre navigateur ou dans l'application, pour afficher où vous vous trouvez, vous alerter lorsque vous arrivez au prochain arrêt (dans l'application, y compris lorsque l'écran est éteint si vous autorisez l'accès « Toujours ») et lancer l'itinéraire piéton. Nous ne recevons ni ne stockons votre localisation. Dans l'application iOS, les itinéraires piétons sont calculés par Apple Maps ; Apple reçoit donc les points de départ et d'arrivée de l'itinéraire, conformément à la politique de confidentialité d'Apple. Vous pouvez désactiver la localisation à tout moment dans votre navigateur ou dans les Réglages iOS."
           },
           {
-            "id": "audio",
-            "title": "Lecture audio en streaming",
-            "body": "La narration est diffusée depuis dcaudiotours.com. Comme tout serveur web, celui-ci reçoit les informations techniques qui accompagnent chaque requête, comme votre adresse IP et le fichier audio demandé. L'audio est hébergé sur Google Firebase et Google Cloud."
+            "id": "use",
+            "title": "Comment nous utilisons les informations",
+            "body": "Nous utilisons les informations pour faire fonctionner l'application et diffuser l'audio, pour livrer et restaurer les achats, pour assurer la sécurité du service et prévenir la fraude, pour comprendre quelles visites sont utilisées afin de les améliorer, pour répondre à vos demandes, pour envoyer les actualités que vous avez choisi de recevoir et pour respecter la loi. Lorsque le RGPD (GDPR) ou des lois similaires s'appliquent, nous nous fondons sur l'exécution de notre contrat avec vous, sur nos intérêts légitimes à exploiter et améliorer un service sécurisé, sur votre consentement (par exemple pour les actualités par e-mail, et pour les statistiques lorsque cela est requis) et sur nos obligations légales."
           },
           {
-            "id": "purchases",
-            "title": "Achats",
-            "body": "Les achats se font via l'App Store et sont traités par Apple. Nous ne voyons jamais vos données de carte ou de paiement. Pour débloquer l'audio acheté, l'app envoie à notre serveur la preuve d'achat d'Apple afin de la vérifier."
+            "id": "share",
+            "title": "Qui traite vos informations",
+            "body": "Nous ne partageons des informations qu'avec des prestataires de services qui nous aident à faire fonctionner l'application, selon leurs propres conditions : Stripe (paiements sur le site web), Apple (App Store et Maps), Google (Analytics sur le site web ; Firebase et Google Cloud pour l'hébergement, le stockage et notre base de données) et un fournisseur d'e-mails qui envoie les codes de restauration et les messages. ElevenLabs produit à l'avance les voix d'IA ; l'application n'envoie à ElevenLabs aucune information vous concernant. Nous pouvons divulguer des informations si la loi l'exige, pour protéger des droits et la sécurité, ou dans le cadre d'une vente ou d'une réorganisation de notre entreprise. Nous ne vendons pas vos données personnelles et ne les partageons pas à des fins de publicité comportementale intercontextuelle."
           },
           {
-            "id": "device",
-            "title": "Stocké sur votre appareil",
-            "body": "L'app conserve uniquement sur votre appareil votre choix de langue, votre progression d'écoute, la vitesse de lecture et votre acceptation des Conditions."
+            "id": "retention",
+            "title": "Combien de temps nous les conservons",
+            "body": "Nous conservons les justificatifs d'achat aussi longtemps que nécessaire pour vous donner accès au contenu, restaurer vos achats, traiter les remboursements et respecter nos obligations comptables et légales. Les codes de restauration sont supprimés une fois utilisés ou après leur expiration. Les données d'analyse sont conservées selon les paramètres de conservation de l'outil d'analyse. Sur demande, nous supprimons ou anonymisons les données personnelles dont nous n'avons plus besoin."
           },
           {
-            "id": "thirdparties",
-            "title": "Tiers",
-            "body": "Apple (App Store, Plans), Google Firebase et Google Cloud (hébergement et stockage) et ElevenLabs (les voix IA, produites à l'avance ; l'app n'envoie aucune donnée vous concernant à ElevenLabs) interviennent dans le fonctionnement de l'app. Voir Services tiers dans les Conditions d'utilisation."
+            "id": "rights",
+            "title": "Vos choix et vos droits",
+            "body": "Vous pouvez nous demander d'accéder à vos données personnelles, de les corriger ou de les supprimer, ou de cesser de vous envoyer des actualités par e-mail, en écrivant à customerservice@fettink.com ; chaque message d'actualités comporte également un lien de désabonnement. Selon l'endroit où vous vivez (par exemple la Californie, l'Espace économique européen ou le Royaume-Uni), vous pouvez également avoir le droit de recevoir une copie de vos données, de vous opposer à certaines utilisations ou de les restreindre, de retirer votre consentement et de déposer une plainte auprès de votre autorité de protection des données. Nous ne vous traiterons pas différemment parce que vous exercez ces droits. Vous pouvez bloquer les cookies d'analyse dans votre navigateur, et vous pouvez effacer les données stockées en effaçant les données du site ou en supprimant l'application."
           },
           {
-            "id": "deletion",
-            "title": "Questions et demandes de suppression",
-            "body": "Pour poser une question ou demander la suppression des données que nous détenons sur vous, écrivez à customerservice@fettink.com."
+            "id": "transfer",
+            "title": "Lieu de traitement des données, sécurité et enfants",
+            "body": "Nos systèmes et nos prestataires se trouvent principalement aux États-Unis ; vos informations peuvent donc être transférées et traitées aux États-Unis et dans d'autres pays. Nous utilisons des mesures techniques et organisationnelles raisonnables pour les protéger, mais aucun service n'est totalement sûr. L'application et le site web ne s'adressent pas aux enfants de moins de 13 ans, et nous ne collectons pas sciemment leurs données personnelles. Si vous pensez qu'un enfant nous a communiqué des données, contactez-nous et nous les supprimerons."
+          },
+          {
+            "id": "changes",
+            "title": "Modifications de la politique de confidentialité et contact",
+            "body": "Nous pouvons mettre à jour la présente politique. La date en haut des présentes conditions indique la dernière mise à jour, et nous vous demanderons de donner à nouveau votre accord si une modification est importante. Pour toute question ou demande, écrivez à customerservice@fettink.com."
           }
         ]
       }
@@ -325,106 +394,129 @@
     "de": {
       "terms": {
         "title": "Nutzungsbedingungen & Haftungsausschluss",
-        "updated": "Zuletzt aktualisiert: Mai 2026",
+        "updated": "Zuletzt aktualisiert: Dezember 2026",
         "agreeLabel": "Ich habe die Nutzungsbedingungen und den Haftungsausschluss gelesen und stimme ihnen zu, einschließlich der vollständigen Übernahme aller mit der Nutzung dieser App verbundenen Risiken.",
         "sections": [
           {
             "id": "what",
             "title": "Was diese App ist",
-            "body": "What's Up Metro DC ist eine inoffizielle, selbstgeführte Stadterkundungs-App von Fettink LLC. Sie ist nicht mit WMATA, der Stadtregierung von DC oder genannten Orten oder Unternehmen verbunden oder von ihnen unterstützt."
+            "body": "DC Audio Tours (auch bekannt als What's Up Metro DC) ist eine inoffizielle App und Website für selbstgeführte Audiotouren und die Erkundung der Metro, betrieben von Fettink LLC („wir“ oder „uns“). Sie steht in keiner Verbindung zu WMATA, der Washington Metropolitan Area Transit Authority, der Smithsonian Institution, dem National Park Service, der Regierung des District of Columbia oder einem in der App erwähnten Veranstaltungsort, Unternehmen, einer Sehenswürdigkeit oder einem Wahrzeichen und wird von diesen weder unterstützt noch gesponsert noch gebilligt. Alle Ortsnamen, Logos und Marken gehören ihren jeweiligen Inhabern und werden nur verwendet, um die Orte zu bezeichnen, die die Touren beschreiben."
+          },
+          {
+            "id": "eligibility",
+            "title": "Wer die App nutzen darf",
+            "body": "Die App richtet sich an Personen ab 13 Jahren. Wenn Sie an Ihrem Wohnort noch nicht volljährig sind, nutzen Sie sie nur mit Erlaubnis und unter Aufsicht eines Elternteils oder Erziehungsberechtigten. Sie sind dafür verantwortlich, die Gesetze einzuhalten, die für Sie dort gelten, wo Sie die App nutzen."
+          },
+          {
+            "id": "purchases",
+            "title": "Käufe und Rückerstattungen",
+            "body": "Einige Touren sind kostenpflichtig. Ein Kauf ist eine einmalige Zahlung für den Zugang zu den von Ihnen gekauften Touren zu Ihrer persönlichen, nicht gewerblichen Nutzung. Er ist kein Abonnement und verlängert sich nicht. Käufe auf der Website werden von Stripe abgewickelt, Käufe in der iOS-App von Apple über den App Store. Preise werden vor dem Kauf angezeigt und können sich für künftige Käufe ändern. Für Käufe über den App Store gelten die Zahlungs- und Rückerstattungsbedingungen von Apple; bitte wenden Sie sich für eine Rückerstattung an Apple. Für Käufe auf der Website senden Sie innerhalb von 14 Tagen nach dem Kauf eine E-Mail an customerservice@fettink.com, und wir prüfen eine Rückerstattung; danach oder nachdem Sie den größten Teil einer Tour angehört haben, können wir sie ablehnen, es sei denn, das Gesetz gibt Ihnen ein Recht auf Rückerstattung. Wir können eine Tour ändern oder entfernen (zum Beispiel, wenn ein Ort schließt). Wenn wir eine von Ihnen gekaufte Tour entfernen, bieten wir Ihnen eine Rückerstattung oder eine vergleichbare Tour an. Bei Betrug oder Missbrauch können wir den Zugang sperren."
+          },
+          {
+            "id": "license",
+            "title": "Inhalte und Lizenz",
+            "body": "Die Touren, einschließlich Skripten, Übersetzungen, Audio, Karten, Bildern, Design und Software, gehören Fettink LLC oder deren Lizenzgebern und sind durch Urheberrecht und andere Gesetze geschützt. Wir gewähren Ihnen eine beschränkte, persönliche, nicht ausschließliche, nicht übertragbare und widerrufliche Lizenz, die Touren, auf die Sie Zugriff haben, zu Ihrer eigenen nicht gewerblichen Nutzung anzuhören und zu lesen. Sie dürfen nicht kopieren, aufzeichnen, weiterverbreiten, weiterverkaufen oder Ihren Zugang mit anderen teilen, die App oder Website nicht auslesen (Scraping), die Inhalte nicht zum Training von KI-Modellen verwenden und keine Hinweise entfernen. Die Offline-Download-Funktion der App ist für Ihre eigene Nutzung erlaubt. Wenn Sie uns Feedback oder Vorschläge senden, dürfen wir diese ohne Verpflichtung Ihnen gegenüber verwenden."
           },
           {
             "id": "risk",
-            "title": "Nutzung auf eigenes Risiko",
-            "body": "Sie sind allein für Ihre Entscheidungen, Route, Zeitplanung, Umgebung und persönliche Sicherheit verantwortlich, wenn Sie die App oder eine selbstgeführte Tour nutzen. Beachten Sie stets Verkehrsregeln, ÖPNV-Regeln, Beschilderungen, Wetterhinweise und offizielle Anweisungen."
-          },
-          {
-            "id": "warranty",
-            "title": "Keine Gewährleistung",
-            "body": "Diese App und alle Touren werden wie besehen nur zu Informations- und Unterhaltungszwecken bereitgestellt. Fahrzeiten, Fußwege, Routenbedingungen, Barrierefreiheit, Ortsinformationen und Eventdaten können ungenau, verspätet, nicht verfügbar oder ohne Vorankündigung geändert sein."
-          },
-          {
-            "id": "liability",
-            "title": "Risikoübernahme und Haftungsausschluss",
-            "body": "Durch die Nutzung der App oder Teilnahme an einer Tour übernehmen Sie sämtliche Risiken für Verletzungen, Verlust, Schäden, Diebstahl, Verzögerungen, verpasste Verkehrsmittel, Wetterbelastung, Unfälle oder sonstige Schäden. Fettink LLC und die Ersteller der App haften nicht für Ereignisse vor, während oder nach Ihrer Tour."
-          },
-          {
-            "id": "thirdParty",
-            "title": "Drittanbieter-Dienste und Orte",
-            "body": "Die App nutzt Drittanbieter-Dienste, darunter WMATA (Zugdaten), Stripe (Zahlungen), Google Analytics (Nutzungsanalyse) sowie Google Firebase und Google Cloud (Hosting und Speicher). Die Audio-Erzählung wird mit KI-Stimmen von ElevenLabs erzeugt. Die App verlinkt auf Daten, Karten, Unternehmen, Orte und Ticketquellen von Drittanbietern. Wir kontrollieren oder garantieren deren Genauigkeit, Sicherheit, Verfügbarkeit, Preise oder Verhalten nicht."
+            "title": "Risikoübernahme",
+            "body": "Selbstgeführte Touren finden an realen öffentlichen Orten statt und beinhalten Orientierung, Gehen und die Nutzung des Nahverkehrs in der realen Welt. Sie übernehmen freiwillig alle Risiken, die mit der Nutzung dieser App verbunden sind, einschließlich, aber nicht beschränkt auf Körperverletzung, Sachschäden, Diebstahl, Krankheit, Wettereinflüsse oder Menschenmengen, Unfälle, verpasste Verkehrsmittel und das Vertrauen auf ungenaue oder veraltete Informationen. Sie sind jederzeit allein für Ihre eigene Sicherheit, Ihre Entscheidungen, Ihre Umgebung und Ihr Verhalten verantwortlich. Beachten Sie stets die Verkehrsgesetze, Nahverkehrsregeln, aufgestellten Schilder, Hausordnungen der Veranstaltungsorte und die Anweisungen von Behördenvertretern. Nichts in diesem Abschnitt schränkt Rechte ein, die Ihnen nach dem Gesetz zustehen und auf die nicht verzichtet werden kann."
           },
           {
             "id": "ai",
             "title": "KI-generierte Inhalte",
-            "body": "Die Audio-Erzählung in dieser App wird von KI-generierten Stimmen gesprochen, und die Texte und Übersetzungen wurden mit Hilfe von KI-Werkzeugen erstellt und von uns überprüft. Wir bemühen uns um Genauigkeit, sie können aber Fehler enthalten, und Angaben wie Öffnungszeiten, Ticketregeln, Preise, Eingänge und Schließungen ändern sich oft. Prüfen Sie vor dem Besuch immer die offizielle Website des jeweiligen Ortes. Betrachten Sie die Touren als Unterhaltung und allgemeine Information, nicht als fachliche, Sicherheits- oder Navigationsberatung."
+            "body": "Die Audiosprecher in dieser App sind KI-generierte Stimmen, und die schriftlichen Skripte und Übersetzungen wurden mit Hilfe von KI-Werkzeugen erstellt und von uns geprüft. Wir bemühen uns um Genauigkeit, doch sie können Fehler enthalten, und Angaben wie Öffnungszeiten, Ticketregeln, Preise, Eingänge und Schließungen ändern sich häufig. Prüfen Sie vor einem Besuch immer die offizielle Website des jeweiligen Ortes. Betrachten Sie die Touren als Unterhaltung und allgemeine Information, nicht als fachliche Beratung, Sicherheitshinweise oder Navigationshilfe."
+          },
+          {
+            "id": "warranty",
+            "title": "Keine Gewährleistung",
+            "body": "Diese App und alle Touren werden „WIE BESEHEN“ und „WIE VERFÜGBAR“ ohne jegliche ausdrückliche oder stillschweigende Gewährleistung bereitgestellt. Fettink LLC schließt ausdrücklich alle Gewährleistungen aus, einschließlich der Marktgängigkeit, der Eignung für einen bestimmten Zweck, der Richtigkeit und der Nichtverletzung von Rechten. Zugzeiten, Streckenbedingungen, Barrierefreiheit, Informationen zur Nachbarschaft und Ortsangaben können ungenau, verzögert oder nicht verfügbar sein. Wir garantieren nicht, dass die App unterbrechungsfrei, fehlerfrei oder frei von schädlichen Komponenten ist. Manche Rechtsordnungen lassen diese Haftungsausschlüsse nicht zu, und es können Ihnen Verbraucherrechte zustehen, auf die nicht verzichtet werden kann; diese Rechte bleiben unberührt."
+          },
+          {
+            "id": "liability",
+            "title": "Haftungsbeschränkung",
+            "body": "SOWEIT GESETZLICH ZULÄSSIG, HAFTEN FETTINK LLC SOWIE IHRE INHABER, FÜHRUNGSKRÄFTE, MITARBEITER UND BEAUFTRAGTEN NICHT FÜR MITTELBARE, ZUFÄLLIGE, BESONDERE, FOLGE- ODER STRAFSCHÄDEN, EINSCHLIESSLICH PERSONENSCHÄDEN, SACHSCHÄDEN, ENTGANGENEN GEWINNS ODER DATENVERLUSTS, DIE AUS IHRER NUTZUNG ODER NICHTNUTZBARKEIT DER APP ODER EINER TOUR ENTSTEHEN, SELBST WENN AUF DIE MÖGLICHKEIT SOLCHER SCHÄDEN HINGEWIESEN WURDE. UNSERE GESAMTHAFTUNG ÜBERSTEIGT NICHT DEN HÖHEREN BETRAG AUS DEM, WAS SIE IN DEN LETZTEN 12 MONATEN AN FETTINK LLC GEZAHLT HABEN, ODER ZWANZIG DOLLAR ($20). Nichts in diesen Bedingungen schließt eine Haftung aus oder beschränkt sie, die nach dem Gesetz nicht ausgeschlossen oder beschränkt werden kann, einschließlich der Haftung für Betrug oder vorsätzliches Fehlverhalten und, soweit das Gesetz einen Ausschluss nicht zulässt, für Tod oder Körperverletzung durch Fahrlässigkeit. Manche Rechtsordnungen lassen einzelne dieser Beschränkungen nicht zu, sodass sie für Sie möglicherweise nicht vollständig gelten; in diesem Fall gelten sie nur, soweit das Gesetz es erlaubt."
+          },
+          {
+            "id": "thirdParty",
+            "title": "Dienste Dritter",
+            "body": "Die App stützt sich auf Dienste Dritter, darunter WMATA (Zugdaten), Stripe (Zahlungen auf der Website), Apple (Zahlungen über den App Store und, in der iOS-App, Fußgängernavigation mit Apple Maps), Google Analytics (Nutzungsanalyse auf der Website), Google Firebase und Google Cloud (Hosting, Speicher und Datenbank) sowie einen E-Mail-Versanddienstleister, der einmalige Wiederherstellungscodes sendet. Die Audiosprecher werden mit KI-Stimmen von ElevenLabs erzeugt. Wir haben keine Kontrolle über die Richtigkeit, Verfügbarkeit oder das Verhalten dieser Dienste und sind dafür nicht verantwortlich. Für Ihre Nutzung dieser Dienste gelten deren eigene Bedingungen und Datenschutzrichtlinien, einschließlich der Bedingungen von Stripe und Apple für Zahlungen."
+          },
+          {
+            "id": "apple",
+            "title": "Apple App Store (iOS-Nutzer)",
+            "body": "Wenn Sie die App aus dem Apple App Store heruntergeladen haben, gilt zusätzlich Folgendes. (1) Diese Bedingungen bestehen ausschließlich zwischen Ihnen und Fettink LLC, nicht mit Apple; Apple ist für die App oder deren Inhalte nicht verantwortlich. (2) Ihre Lizenz ist auf die Nutzung auf Geräten der Marke Apple beschränkt, die Sie besitzen oder kontrollieren, wie es die Nutzungsregeln des App Store erlauben. (3) Wir, nicht Apple, sind für Wartung und Support verantwortlich; wenden Sie sich an customerservice@fettink.com. Apple ist nicht verpflichtet, solche Leistungen zu erbringen. (4) Wenn die App eine anwendbare Gewährleistung nicht erfüllt, können Sie Apple benachrichtigen, und Apple erstattet den Kaufpreis der App, falls ein solcher gezahlt wurde. Soweit gesetzlich zulässig, hat Apple keine weitere Gewährleistungspflicht, und alle sonstigen Ansprüche, Verluste, Verbindlichkeiten, Schäden, Kosten oder Aufwendungen liegen in unserer Verantwortung. (5) Wir, nicht Apple, sind für alle Ansprüche im Zusammenhang mit der App oder Ihrer Nutzung der App verantwortlich, einschließlich Produkthaftung, Einhaltung gesetzlicher oder behördlicher Vorgaben, Verbraucherschutz und Ansprüchen wegen Verletzung der Rechte des geistigen Eigentums Dritter. (6) Sie bestätigen, dass Sie sich nicht in einem Land befinden, das einem Embargo der US-Regierung unterliegt oder von dieser als Terrorismus unterstützendes Land eingestuft ist, und dass Sie auf keiner Liste der US-Regierung für verbotene oder beschränkte Parteien stehen. (7) Sie müssen alle anwendbaren Bedingungen Dritter einhalten, etwa die Ihres Mobilfunkanbieters. (8) Apple und seine Tochtergesellschaften sind Drittbegünstigte dieser Bedingungen und können sie, sobald Sie sie akzeptiert haben, Ihnen gegenüber durchsetzen."
+          },
+          {
+            "id": "operator",
+            "title": "Anwendbares Recht und Streitigkeiten",
+            "body": "Diese Bedingungen unterliegen dem Recht des District of Columbia, Vereinigte Staaten, unter Ausschluss der Kollisionsnormen. Bevor Sie einen Anspruch geltend machen, senden Sie bitte eine E-Mail an customerservice@fettink.com und geben Sie uns 30 Tage Zeit, eine Lösung zu versuchen. Wenn wir keine Lösung finden, wird jede Streitigkeit aus diesen Bedingungen oder Ihrer Nutzung der App durch ein verbindliches individuelles Schiedsverfahren beigelegt, nicht vor Gericht und nicht als Sammelklage. Das Schiedsverfahren wird von der American Arbitration Association nach ihren Consumer Arbitration Rules in Washington, DC durchgeführt (oder, wenn Sie es bevorzugen, per Video oder Telefon), und wir tragen die Einreichungs- und Schiedsrichtergebühren, die wir nach diesen Regeln tragen müssen. Jede von uns kann stattdessen eine individuelle Klage vor einem Small-Claims-Gericht (Gericht für Bagatellsachen) erheben, und jede von uns kann ein Gericht anrufen, um die Verletzung oder den Missbrauch geistigen Eigentums zu unterbinden. Sie verzichten auf jedes Recht auf ein Geschworenenverfahren und auf die Teilnahme an einem Sammel- oder Gruppenverfahren. Sie können dem Schiedsverfahren innerhalb von 30 Tagen, nachdem Sie diese Bedingungen erstmals akzeptiert haben, widersprechen, indem Sie eine E-Mail an customerservice@fettink.com mit dem Betreff „Arbitration opt-out“ (Widerspruch gegen das Schiedsverfahren) senden; in diesem Fall werden Streitigkeiten vor den Gerichten des District of Columbia beigelegt. Wenn Sie Verbraucher in der Europäischen Union, im Vereinigten Königreich oder an einem anderen Ort sind, an dem Ihnen zwingendes Verbraucherrecht das Recht gibt, Ansprüche vor Ihren örtlichen Gerichten geltend zu machen oder sich auf Ihr örtliches Recht zu berufen, bleiben diese Rechte durch diesen Abschnitt unberührt."
           },
           {
             "id": "privacy",
             "title": "Datenschutz",
-            "body": "Wir verkaufen Ihre Daten nicht und schalten keine Werbung. Der Standort bleibt lokal in Ihrem Browser. Wir verwenden leichte anonyme Produktanalysen und speichern E-Mail-Adressen nur, wenn Sie diese freiwillig für Updates, Angebote oder Wiederherstellung eingeben."
+            "body": "Wir verkaufen Ihre personenbezogenen Daten nicht, und wir schalten weder in der App noch auf der Website Werbung. Diese Richtlinie erklärt, was wir erheben, warum, wer die Daten verarbeitet und welche Wahlmöglichkeiten Sie haben. Sie gilt für die Website unter dcaudiotours.com und die iOS-App, die beide von Fettink LLC betrieben werden."
           },
           {
             "id": "changes",
-            "title": "Änderungen",
-            "body": "Wir können diese Bedingungen jederzeit aktualisieren. Wenn Sie die App weiter nutzen, akzeptieren Sie die jeweils aktuelle Version."
-          },
-          {
-            "id": "operator",
-            "title": "Betreiber",
-            "body": "Dieses Projekt wird von Fettink LLC betrieben. Der öffentliche App-Name bleibt What's Up Metro DC."
+            "title": "Änderungen dieser Bedingungen",
+            "body": "Fettink LLC kann diese Bedingungen von Zeit zu Zeit aktualisieren. Wir veröffentlichen die neue Fassung mit einem neuen Datum am Anfang. Wenn eine Änderung wesentlich ist, bitten wir Sie, erneut zuzustimmen, bevor Sie die App weiter nutzen oder einen Kauf tätigen. Änderungen gelten nicht für Streitigkeiten, die vor der Änderung begonnen haben."
           },
           {
             "id": "contact",
             "title": "Kontakt",
-            "body": "Für den Kundensupport schreiben Sie an customerservice@fettink.com."
+            "body": "Für Support oder rechtliche Mitteilungen wenden Sie sich an Fettink LLC unter customerservice@fettink.com. Wir sind ein kleines Team und antworten zeitnah."
           }
         ]
       },
       "privacy": {
         "title": "Datenschutzerklärung",
-        "updated": "Zuletzt aktualisiert: Mai 2026",
-        "draft": true,
-        "draftNotice": "ENTWURF, rechtliche Prüfung steht aus. Diese Zusammenfassung beschreibt, wie die iOS-App mit Daten umgeht. Bei Abweichungen von den Nutzungsbedingungen kontaktieren Sie uns bitte.",
+        "updated": "Zuletzt aktualisiert: Dezember 2026",
         "sections": [
           {
-            "id": "termsSummary",
+            "id": "intro",
             "title": "Datenschutz",
-            "body": "Wir verkaufen Ihre Daten nicht und schalten keine Werbung. Der Standort bleibt lokal in Ihrem Browser. Wir verwenden leichte anonyme Produktanalysen und speichern E-Mail-Adressen nur, wenn Sie diese freiwillig für Updates, Angebote oder Wiederherstellung eingeben."
+            "body": "Wir verkaufen Ihre personenbezogenen Daten nicht, und wir schalten weder in der App noch auf der Website Werbung. Diese Richtlinie erklärt, was wir erheben, warum, wer die Daten verarbeitet und welche Wahlmöglichkeiten Sie haben. Sie gilt für die Website unter dcaudiotours.com und die iOS-App, die beide von Fettink LLC betrieben werden."
           },
           {
             "id": "collect",
             "title": "Was wir erheben",
-            "body": "Die App hat keine Konten und fragt weder nach Ihrem Namen noch nach Ihrer E-Mail-Adresse. Wir verkaufen Ihre Daten nicht, und die App enthält weder Werbung noch Tracking über Apps oder Websites anderer Unternehmen hinweg."
+            "body": "Nutzungs- und technische Daten: Auf der Website erheben wir anonyme Nutzungsanalysen (aufgerufene Seiten, geöffnete Touren, Sprache, Geräte- und Browsertyp, ungefähre Region und Herkunftsquelle) über Google Analytics und eine eigene schlanke Analyse. Unsere Server erhalten außerdem Ihre IP-Adresse und die von Ihnen angeforderten Audiodateien. Die iOS-App enthält keine Analyse- oder Werbewerkzeuge und verfolgt Sie nicht.\n\nKäufe: Wenn Sie auf der Website bezahlen, erhebt Stripe Ihre Zahlungsdaten und Ihre E-Mail-Adresse. Wir erhalten Ihre E-Mail-Adresse, was Sie gekauft haben, den Zahlungsstatus und das Datum sowie einen Nachweis, dass Sie diese Bedingungen akzeptiert haben. Ihre Kartennummer sehen wir nie. Käufe im App Store werden von Apple abgewickelt; wir erhalten einen signierten Kaufnachweis, den wir prüfen, nicht aber Ihren Namen oder Ihre Zahlungsdaten.\n\nE-Mail: Wir speichern Ihre E-Mail-Adresse, wenn Sie sie uns zum Kaufen, zum Wiederherstellen eines Kaufs oder zum Erhalt von Neuigkeiten mitteilen (Neuigkeiten nur, wenn Sie sich dafür entscheiden; Sie können sich jederzeit abmelden). Zur Wiederherstellung eines Kaufs senden wir Ihnen per E-Mail einen sechsstelligen Code, der nach 10 Minuten abläuft; wir speichern nur eine verschlüsselte (gehashte) Form des Codes.\n\nAuf Ihrem Gerät: Ihre Sprache, Ihr Hörfortschritt, Ihre Einstellungen, Ihre Zustimmung zu diesen Bedingungen, Offline-Downloads und ein Zugangstoken, das nachweist, was Sie gekauft haben (es enthält keine personenbezogenen Daten), werden in Ihrem Browser oder auf Ihrem Gerät gespeichert."
           },
           {
             "id": "location",
             "title": "Standort",
-            "body": "Ihr Standort wird auf Ihrem Gerät verwendet, um Sie auf der Karte anzuzeigen, Sie bei der Ankunft an der nächsten Station zu benachrichtigen (auch bei ausgeschaltetem Bildschirm, wenn Sie den Zugriff „Immer“ erlauben) und Fußwegnavigation zu starten. Er wird nicht an unsere Server gesendet. Zur Berechnung einer Fußgängerroute fragt die App Apple Karten ab; Apple erhält dabei Start- und Zielpunkt der Route gemäß der Datenschutzrichtlinie von Apple. Den Standortzugriff können Sie jederzeit in den iOS-Einstellungen ändern."
+            "body": "Der Standort wird nur auf Ihrem Gerät, in Ihrem Browser oder in der App verwendet, um anzuzeigen, wo Sie sich befinden, um Sie zu benachrichtigen, wenn Sie an der nächsten Station ankommen (in der App auch bei ausgeschaltetem Bildschirm, wenn Sie den Zugriff „Immer“ erlauben), und um die Fußgängernavigation zu starten. Wir empfangen oder speichern Ihren Standort nicht. In der iOS-App werden Fußwege von Apple Maps berechnet, sodass Apple den Start- und Endpunkt der Route gemäß der Datenschutzrichtlinie von Apple erhält. Sie können den Standort jederzeit in Ihrem Browser oder in den iOS-Einstellungen ausschalten."
           },
           {
-            "id": "audio",
-            "title": "Audio-Streaming",
-            "body": "Die Erzählung wird von dcaudiotours.com gestreamt. Wie jeder Webserver erhält dieser die technischen Informationen, die mit jeder Anfrage übermittelt werden, etwa Ihre IP-Adresse und die angeforderte Audiodatei. Das Audio wird auf Google Firebase und Google Cloud gehostet."
+            "id": "use",
+            "title": "Wie wir Informationen verwenden",
+            "body": "Wir verwenden Informationen, um die App zu betreiben und Audio zu streamen, um Käufe abzuwickeln und wiederherzustellen, um den Dienst sicher zu halten und Betrug zu verhindern, um zu verstehen, welche Touren genutzt werden, damit wir sie verbessern können, um Ihre Anfragen zu beantworten, um Neuigkeiten zu senden, die Sie erhalten möchten, und um gesetzliche Vorgaben einzuhalten. Soweit die DSGVO (GDPR) oder ähnliche Gesetze gelten, stützen wir uns auf die Erfüllung unseres Vertrags mit Ihnen, auf unsere berechtigten Interessen am Betrieb und an der Verbesserung eines sicheren Dienstes, auf Ihre Einwilligung (zum Beispiel für E-Mail-Neuigkeiten und, wo erforderlich, für Analysen) und auf rechtliche Verpflichtungen."
           },
           {
-            "id": "purchases",
-            "title": "Käufe",
-            "body": "Käufe erfolgen über den App Store und werden von Apple abgewickelt. Ihre Karten- oder Zahlungsdaten sehen wir nie. Um das gekaufte Audio freizuschalten, sendet die App den Kaufnachweis von Apple zur Überprüfung an unseren Server."
+            "id": "share",
+            "title": "Wer Ihre Informationen verarbeitet",
+            "body": "Wir geben Informationen nur an Dienstleister weiter, die uns beim Betrieb der App unterstützen, und zwar nach deren eigenen Bedingungen: Stripe (Zahlungen auf der Website), Apple (App Store und Maps), Google (Analytics auf der Website; Firebase und Google Cloud für Hosting, Speicher und unsere Datenbank) sowie ein E-Mail-Anbieter, der Wiederherstellungscodes und Nachrichten zustellt. ElevenLabs erzeugt die KI-Stimmen im Voraus; die App sendet keine Informationen über Sie an ElevenLabs. Wir können Informationen offenlegen, wenn das Gesetz es verlangt, zum Schutz von Rechten und Sicherheit oder bei einem Verkauf oder einer Umstrukturierung unseres Unternehmens. Wir verkaufen Ihre personenbezogenen Daten nicht und geben sie nicht für kontextübergreifende verhaltensbasierte Werbung weiter."
           },
           {
-            "id": "device",
-            "title": "Auf Ihrem Gerät gespeichert",
-            "body": "Die App speichert Ihre Sprachwahl, Ihren Hörfortschritt, die Wiedergabegeschwindigkeit und Ihre Zustimmung zu den Bedingungen ausschließlich auf Ihrem Gerät."
+            "id": "retention",
+            "title": "Wie lange wir Daten speichern",
+            "body": "Wir bewahren Kaufunterlagen so lange auf, wie es erforderlich ist, um Ihren Zugang bereitzustellen, Ihre Käufe wiederherzustellen, Rückerstattungen zu bearbeiten und Buchführungs- und gesetzliche Pflichten zu erfüllen. Wiederherstellungscodes werden gelöscht, wenn sie verwendet wurden oder abgelaufen sind. Analysedaten werden gemäß den Aufbewahrungseinstellungen des Analysewerkzeugs gespeichert. Auf Anfrage löschen oder anonymisieren wir personenbezogene Daten, die wir nicht mehr benötigen."
           },
           {
-            "id": "thirdparties",
-            "title": "Dritte",
-            "body": "Apple (App Store, Karten), Google Firebase und Google Cloud (Hosting und Speicher) sowie ElevenLabs (die KI-Stimmen, vorab erzeugt; die App sendet keine Daten über Sie an ElevenLabs) sind am Betrieb der App beteiligt. Siehe Drittanbieter-Dienste in den Nutzungsbedingungen."
+            "id": "rights",
+            "title": "Ihre Wahlmöglichkeiten und Rechte",
+            "body": "Sie können uns per E-Mail an customerservice@fettink.com bitten, Ihnen Zugang zu Ihren personenbezogenen Daten zu gewähren, sie zu berichtigen oder zu löschen oder keine E-Mail-Neuigkeiten mehr an Sie zu senden; jede Nachricht enthält außerdem einen Abmeldelink. Je nachdem, wo Sie leben (zum Beispiel Kalifornien, der Europäische Wirtschaftsraum oder das Vereinigte Königreich), haben Sie möglicherweise auch das Recht, eine Kopie Ihrer Daten zu erhalten, bestimmten Verwendungen zu widersprechen oder sie einzuschränken, eine Einwilligung zu widerrufen und sich bei Ihrer Datenschutzbehörde zu beschweren. Wir behandeln Sie nicht anders, wenn Sie diese Rechte ausüben. Sie können Analyse-Cookies in Ihrem Browser blockieren, und Sie können gespeicherte Daten löschen, indem Sie die Websitedaten löschen oder die App deinstallieren."
           },
           {
-            "id": "deletion",
-            "title": "Fragen und Löschanfragen",
-            "body": "Für Fragen oder um die Löschung von Daten zu verlangen, die wir über Sie gespeichert haben, schreiben Sie an customerservice@fettink.com."
+            "id": "transfer",
+            "title": "Wo Daten verarbeitet werden, Sicherheit und Kinder",
+            "body": "Unsere Systeme und Dienstleister befinden sich hauptsächlich in den Vereinigten Staaten, sodass Ihre Informationen in die Vereinigten Staaten und andere Länder übermittelt und dort verarbeitet werden können. Wir setzen angemessene technische und organisatorische Maßnahmen zu ihrem Schutz ein, aber kein Dienst ist vollständig sicher. Die App und die Website richten sich nicht an Kinder unter 13 Jahren, und wir erheben wissentlich keine personenbezogenen Daten von ihnen. Wenn Sie glauben, dass ein Kind uns Daten übermittelt hat, kontaktieren Sie uns, und wir löschen sie."
+          },
+          {
+            "id": "changes",
+            "title": "Änderungen der Datenschutzrichtlinie und Kontakt",
+            "body": "Wir können diese Richtlinie aktualisieren. Das Datum am Anfang dieser Bedingungen zeigt die letzte Aktualisierung an, und wir bitten Sie um erneute Zustimmung, wenn eine Änderung wesentlich ist. Bei Fragen oder Anliegen senden Sie eine E-Mail an customerservice@fettink.com."
           }
         ]
       }
@@ -432,106 +524,129 @@
     "ja": {
       "terms": {
         "title": "利用規約および免責事項",
-        "updated": "最終更新：2026年5月",
+        "updated": "最終更新:2026年12月",
         "agreeLabel": "利用規約および免責事項を読み、本アプリの使用に伴うすべてのリスクを全面的に引き受けることを含め、これに同意します。",
         "sections": [
           {
             "id": "what",
-            "title": "このアプリについて",
-            "body": "What's Up Metro DC は Fettink LLC が運営する非公式のセルフガイド型街歩きアプリです。WMATA、DC政府、またはアプリ内で紹介される施設・事業者とは提携していません。"
+            "title": "本アプリについて",
+            "body": "DC Audio Tours(What's Up Metro DC とも呼ばれます)は、Fettink LLC(以下「当社」といいます。)が運営する、非公式のセルフガイド型オーディオツアーおよびメトロ探訪用のアプリおよびウェブサイトです。本アプリは、WMATA(ワシントン首都圏交通局)、スミソニアン協会、国立公園局、コロンビア特別区政府、および本アプリで言及されるいかなる施設、事業者、観光名所、ランドマークとも、提携、承認、後援、その他の関係を一切有しません。すべての地名、ロゴおよび商標はそれぞれの所有者に帰属し、ツアーで紹介する場所を特定する目的でのみ使用しています。"
+          },
+          {
+            "id": "eligibility",
+            "title": "ご利用いただける方",
+            "body": "本アプリは13歳以上の方を対象としています。お住まいの地域で成年に達していない場合は、保護者の許可と監督のもとでのみご利用ください。お客様は、本アプリを利用する地域で適用される法令を遵守する責任を負います。"
+          },
+          {
+            "id": "purchases",
+            "title": "購入および返金",
+            "body": "一部のツアーは有料です。購入は、お客様が購入したツアーへのアクセス権を、個人的かつ非商用の目的で利用するための一回払いです。定期購入(サブスクリプション)ではなく、自動更新されません。ウェブサイトでの購入は Stripe が処理し、iOSアプリでの購入は App Store を通じて Apple が処理します。価格は購入前に表示され、今後の購入については変更されることがあります。App Store を通じた購入には Apple の支払いおよび返金に関する規約が適用されますので、返金は Apple にお問い合わせください。ウェブサイトでの購入については、購入から14日以内に customerservice@fettink.com 宛てにメールでご連絡ください。当社は返金を検討しますが、14日を過ぎた場合、またはツアーの大部分をお聴きになった後は、法律により返金を受ける権利が認められている場合を除き、お断りすることがあります。当社は、ツアーを変更または削除することがあります(たとえば、場所が閉鎖された場合など)。お客様が購入したツアーを当社が削除した場合は、返金または同等のツアーをご提供します。当社は、不正行為または濫用があった場合、アクセスを停止することがあります。"
+          },
+          {
+            "id": "license",
+            "title": "コンテンツおよびライセンス",
+            "body": "台本、翻訳、音声、地図、画像、デザインおよびソフトウェアを含むツアーは、Fettink LLC またはそのライセンサーに帰属し、著作権その他の法律により保護されています。当社は、お客様に対し、アクセス権を有するツアーを、お客様自身の非商用目的で聴取および閲覧するための、限定的、個人的、非独占的、譲渡不能かつ取消可能なライセンスを付与します。お客様は、複製、録音、再配布、転売、アクセス権の他者との共有、本アプリまたはウェブサイトのスクレイピング、コンテンツをAIモデルの学習に使用すること、および表示された通知の削除を行ってはなりません。本アプリのオフラインダウンロード機能は、お客様自身の利用に限り認められます。お客様が当社にフィードバックまたはご提案を送信された場合、当社はお客様に対する義務を負うことなく、それらを使用できるものとします。"
           },
           {
             "id": "risk",
-            "title": "自己責任でご利用ください",
-            "body": "アプリやセルフガイドツアーの利用中は、ルート、時間、周囲の状況、身の安全について利用者自身が責任を負います。交通ルール、施設ルール、天候、公式案内に必ず従ってください。"
-          },
-          {
-            "id": "warranty",
-            "title": "保証について",
-            "body": "このアプリとすべてのツアーは情報提供および娯楽目的で現状のまま提供されます。列車時刻、徒歩案内、施設情報、イベント情報などは不正確・遅延・変更される場合があります。"
-          },
-          {
-            "id": "liability",
-            "title": "リスク引受けと免責",
-            "body": "本アプリまたはツアーを利用することで、けが、損失、盗難、遅延、事故、悪天候などのあらゆるリスクを利用者が負うものとします。Fettink LLC およびアプリ制作者は責任を負いません。"
-          },
-          {
-            "id": "thirdParty",
-            "title": "第三者サービスと場所",
-            "body": "このアプリは、WMATA（列車データ）、Stripe（決済）、Google Analytics（利用状況分析）、Google FirebaseおよびGoogle Cloud（ホスティングとストレージ）などの第三者サービスを利用しています。音声ナレーションは、ElevenLabsのAI音声で制作されています。アプリには第三者の地図、データ、店舗、会場、チケットサービスへのリンクが含まれます。それらの正確性、安全性、価格、可用性は保証されません。"
+            "title": "リスクの引受け",
+            "body": "セルフガイド型ツアーは、実際の公共空間で行われ、現実世界での移動、歩行および公共交通機関の利用を伴います。お客様は、本アプリの利用に伴うすべてのリスクを自らの意思で引き受けるものとし、これには、身体の負傷、財産の損害、盗難、病気、天候や混雑への曝露、事故、交通機関への乗り遅れ、不正確または古い情報への依拠が含まれますが、これらに限られません。お客様は、ご自身の安全、判断、周囲の状況および行動について、常に単独で責任を負います。交通法規、交通機関の規則、掲示された標識、施設の方針および公務員の指示には、常に従ってください。本条のいかなる規定も、法律上放棄することができないお客様の権利を制限するものではありません。"
           },
           {
             "id": "ai",
             "title": "AI生成コンテンツ",
-            "body": "このアプリの音声ナレーションはAI生成の音声で読み上げられており、原稿と翻訳はAIツールの助けを借りて作成し、当社で確認しています。正確を期していますが、誤りが含まれる場合があり、開館時間、チケットのルール、料金、入口、閉鎖などの情報は頻繁に変わります。お出かけの前には、必ず各スポットの公式サイトをご確認ください。ツアーは娯楽および一般的な情報であり、専門的な助言、安全上の助言、ナビゲーションの助言ではありません。"
+            "body": "本アプリの音声ナレーションはAI生成の音声で読み上げられており、文章の台本および翻訳はAIツールの支援を受けて作成され、当社が確認したものです。当社は正確性の維持に努めていますが、誤りが含まれる可能性があり、営業時間、チケットの規則、料金、入口、閉鎖などの情報は頻繁に変更されます。訪問前に、必ずその場所の公式サイトをご確認ください。ツアーは娯楽および一般的な情報としてお取り扱いいただき、専門的な助言、安全に関する助言、または道案内としてはお取り扱いにならないでください。"
+          },
+          {
+            "id": "warranty",
+            "title": "保証の否認",
+            "body": "本アプリおよびすべてのツアーは、明示的か黙示的かを問わず、いかなる種類の保証もなく、現状有姿(AS-IS)かつ提供可能な範囲(AS-AVAILABLE)で提供されます。Fettink LLC は、商品性、特定目的への適合性、正確性および非侵害性を含むすべての保証を明示的に否認します。列車の時刻、経路の状況、アクセシビリティ、地域情報および場所の一覧は、不正確であったり、遅延したり、利用できなかったりする場合があります。当社は、本アプリが中断なく動作すること、エラーがないこと、または有害な要素を含まないことを保証しません。地域によってはこれらの免責が認められない場合があり、お客様には放棄することができない消費者の権利がある場合があります。そのような権利は影響を受けません。"
+          },
+          {
+            "id": "liability",
+            "title": "責任の制限",
+            "body": "【責任制限条項】法律で認められる最大限の範囲において、Fettink LLC ならびにその所有者、役員、従業員および代理人は、本アプリまたはいずれかのツアーの利用または利用不能から生じる、間接的、付随的、特別、結果的または懲罰的損害(人身傷害、財産の損害、逸失利益、データの喪失を含みます。)について、そのような損害の可能性を知らされていた場合であっても、責任を負いません。当社の責任総額は、お客様が過去12か月間に Fettink LLC に支払った金額と20米ドル($20)のいずれか大きい方を超えないものとします。本規約のいかなる規定も、法律上排除または制限することができない責任(詐欺または故意の不正行為に対する責任、および、法律上排除が認められない場合における、過失による死亡または人身傷害に対する責任を含みます。)を排除または制限するものではありません。地域によってはこれらの制限の一部が認められない場合があり、その場合、これらの制限はお客様に完全には適用されないことがあります。その場合、これらの制限は法律が許容する範囲でのみ適用されます。"
+          },
+          {
+            "id": "thirdParty",
+            "title": "第三者サービス",
+            "body": "本アプリは、WMATA(列車データ)、Stripe(ウェブサイトでの決済)、Apple(App Store での決済、およびiOSアプリにおける Apple マップの徒歩ルート案内)、Google Analytics(ウェブサイトの利用状況分析)、Google Firebase および Google Cloud(ホスティング、ストレージおよびデータベース)、ならびに一回限りの復元コードを送信するメール配信事業者を含む第三者サービスに依存しています。音声ナレーションは、ElevenLabs のAI音声を用いて制作されています。当社は、これらのサービスの正確性、可用性または行為について、管理しておらず、責任を負いません。お客様によるこれらのサービスの利用には、それぞれの規約およびプライバシーポリシー(決済に関する Stripe および Apple の規約を含みます。)が適用されます。"
+          },
+          {
+            "id": "apple",
+            "title": "Apple App Store(iOSユーザー向け)",
+            "body": "本アプリを Apple App Store からダウンロードされた場合は、以下も適用されます。(1) 本規約は、お客様と Fettink LLC のみとの間の契約であり、Apple との間の契約ではありません。Apple は、本アプリまたはそのコンテンツについて責任を負いません。(2) お客様のライセンスは、App Store の利用規則で認められる範囲で、お客様が所有または管理する Apple ブランドのデバイスでの使用に限定されます。(3) 保守およびサポートについては、Apple ではなく当社が責任を負います。customerservice@fettink.com までご連絡ください。Apple には、これらを提供する義務はありません。(4) 本アプリが適用される保証を満たさない場合、お客様は Apple に通知することができ、Apple は本アプリの購入価格(ある場合)を返金します。法律で認められる最大限の範囲において、Apple はそれ以外の保証義務を負わず、その他の請求、損失、責任、損害、費用または経費については当社が責任を負います。(5) 本アプリまたはお客様による本アプリの利用に関する請求(製造物責任、法令または規制の遵守、消費者保護に関する請求、および本アプリが第三者の知的財産権を侵害するという請求を含みます。)については、Apple ではなく当社が責任を負います。(6) お客様は、米国政府による禁輸措置の対象となっている国、またはテロ支援国家に指定されている国に所在しないこと、および米国政府の禁止または制限対象者のリストに掲載されていないことを確認します。(7) お客様は、携帯電話事業者の規約など、適用される第三者の規約に従わなければなりません。(8) Apple およびその子会社は、本規約の第三者受益者であり、お客様が本規約に同意した時点で、お客様に対して本規約を行使する権利を有します。"
+          },
+          {
+            "id": "operator",
+            "title": "準拠法および紛争解決",
+            "body": "本規約は、法の抵触に関する規則にかかわらず、アメリカ合衆国コロンビア特別区の法律に準拠します。請求を提起する前に、customerservice@fettink.com 宛てにメールでご連絡のうえ、当社が解決を試みるための30日間をお与えください。解決できない場合、本規約または本アプリの利用から生じるすべての紛争は、裁判所ではなく、また集団訴訟によることなく、拘束力のある個別の仲裁によって解決されます。仲裁は、米国仲裁協会(American Arbitration Association)がその消費者仲裁規則(Consumer Arbitration Rules)に基づき、ワシントンDCで(ご希望の場合はビデオまたは電話により)運営し、当社は、当該規則により当社が負担すべき申立手数料および仲裁人報酬を負担します。当事者のいずれも、これに代えて、少額訴訟裁判所に個別の請求を提起することができ、また当事者のいずれも、知的財産の侵害または濫用を差し止めるために裁判所に申し立てることができます。お客様は、陪審裁判を受ける権利、ならびに集団的または共同的な手続に参加する権利を放棄します。お客様は、本規約に初めて同意した日から30日以内に、件名を「Arbitration opt-out」(仲裁のオプトアウト)として customerservice@fettink.com 宛てにメールを送信することにより、仲裁から除外される(オプトアウトする)ことができます。オプトアウトされた場合、紛争はコロンビア特別区の裁判所で解決されます。お客様が欧州連合、英国、またはその他の強行的な消費者法により現地の裁判所に請求を提起する権利や現地の法律に依拠する権利が認められている地域の消費者である場合、それらの権利は本条により影響を受けません。"
           },
           {
             "id": "privacy",
             "title": "プライバシー",
-            "body": "当社はデータを販売せず、広告も表示しません。位置情報はブラウザ内に留まります。匿名の軽量分析を使用し、メールアドレスは更新情報や購入復元のために任意で送信された場合のみ保存します。"
+            "body": "当社は、お客様の個人データを販売せず、本アプリおよびウェブサイトで広告も行っていません。本ポリシーは、当社が収集する情報、その目的、取扱者、およびお客様の選択肢について説明するものです。本ポリシーは、いずれも Fettink LLC が運営する dcaudiotours.com のウェブサイトおよびiOSアプリを対象とします。"
           },
           {
             "id": "changes",
-            "title": "変更",
-            "body": "本規約はいつでも更新される場合があります。アプリを継続利用することで最新の規約に同意したものとみなされます。"
-          },
-          {
-            "id": "operator",
-            "title": "運営者",
-            "body": "このプロジェクトは Fettink LLC により運営されています。公開アプリ名は What's Up Metro DC のままです。"
+            "title": "本規約の変更",
+            "body": "Fettink LLC は、随時、本規約を更新することがあります。新しい版は、冒頭に新しい日付を付して掲載します。変更が重要なものである場合、お客様が本アプリの利用または購入を続ける前に、再度同意をお願いします。変更は、変更前に開始された紛争には適用されません。"
           },
           {
             "id": "contact",
             "title": "お問い合わせ",
-            "body": "カスタマーサポートは customerservice@fettink.com までご連絡ください。"
+            "body": "サポートまたは法的通知については、customerservice@fettink.com の Fettink LLC までご連絡ください。当社は小規模なチームですが、速やかに対応いたします。"
           }
         ]
       },
       "privacy": {
         "title": "プライバシーポリシー",
-        "updated": "最終更新：2026年5月",
-        "draft": true,
-        "draftNotice": "草案（法務確認待ち）。この要約は iOS アプリがデータをどのように扱うかを説明しています。利用規約と異なる点がある場合はご連絡ください。",
+        "updated": "最終更新:2026年12月",
         "sections": [
           {
-            "id": "termsSummary",
+            "id": "intro",
             "title": "プライバシー",
-            "body": "当社はデータを販売せず、広告も表示しません。位置情報はブラウザ内に留まります。匿名の軽量分析を使用し、メールアドレスは更新情報や購入復元のために任意で送信された場合のみ保存します。"
+            "body": "当社は、お客様の個人データを販売せず、本アプリおよびウェブサイトで広告も行っていません。本ポリシーは、当社が収集する情報、その目的、取扱者、およびお客様の選択肢について説明するものです。本ポリシーは、いずれも Fettink LLC が運営する dcaudiotours.com のウェブサイトおよびiOSアプリを対象とします。"
           },
           {
             "id": "collect",
             "title": "収集する情報",
-            "body": "このアプリにはアカウントがなく、お名前やメールアドレスをお尋ねすることはありません。お客様のデータを販売することはなく、広告も、他社のアプリやウェブサイトをまたいだトラッキングもありません。"
+            "body": "利用状況および技術データ:ウェブサイトでは、Google Analytics および当社独自の軽量な分析ツールを通じて、匿名の利用状況分析データ(閲覧ページ、開いたツアー、言語、デバイスおよびブラウザの種類、おおよその地域、参照元)を収集します。また、当社のサーバーは、お客様のIPアドレスおよびお客様がリクエストした音声ファイルを受信します。iOSアプリには分析ツールや広告ツールは含まれておらず、お客様を追跡しません。\n\n購入:ウェブサイトでお支払いいただく際、Stripe がお客様の決済情報およびメールアドレスを収集します。当社は、お客様のメールアドレス、購入内容、決済状況および日付、ならびに本規約に同意された記録を受け取ります。当社がカード番号を見ることはありません。App Store での購入は Apple が処理します。当社は、署名付きの購入証明を受け取って検証しますが、お客様のお名前や決済情報は受け取りません。\n\nメール:お客様が、購入、購入の復元、または更新情報の受信(更新情報はオプトインされた場合に限り、いつでも配信停止できます。)のために当社にメールアドレスを提供された場合、当社はそのメールアドレスを保存します。購入を復元するために、当社は有効期限が10分の6桁のコードをメールでお送りします。当社は、そのコードを暗号化(ハッシュ化)した形式のみを保管します。\n\nお客様のデバイス上:お客様の言語、聴取の進行状況、設定、本規約への同意、オフラインダウンロード、およびお客様が購入したものを証明するアクセストークン(個人情報は含まれません。)は、お客様のブラウザまたはデバイスに保存されます。"
           },
           {
             "id": "location",
             "title": "位置情報",
-            "body": "位置情報は、地図上の現在地の表示、次のスポットへの到着通知（「常に」を許可した場合は画面オフ時も）、徒歩ルート案内の開始のために、お使いのデバイス上で利用されます。当社のサーバーには送信されません。徒歩ルートの計算にはApple マップを利用するため、ルートの出発地と目的地は Apple のプライバシーポリシーに従って Apple に送信されます。位置情報へのアクセスは iOS の設定でいつでも変更できます。"
+            "body": "位置情報は、お客様のデバイス、ブラウザまたはアプリ上でのみ使用され、現在地の表示、次の停留地点への到着時の通知(アプリでは、「常に許可」を許可された場合、画面がオフの状態でも通知します。)、および徒歩ルート案内の開始のために使用されます。当社は、お客様の位置情報を受信も保存もしません。iOSアプリでは、徒歩ルートは Apple マップにより計算されるため、Apple は、Apple のプライバシーポリシーに基づき、ルートの出発地点および終了地点を受信します。位置情報は、ブラウザまたはiOSの設定で、いつでもオフにすることができます。"
           },
           {
-            "id": "audio",
-            "title": "音声のストリーミング",
-            "body": "ナレーションは dcaudiotours.com からストリーミングされます。一般的なウェブサーバーと同様に、IP アドレスやリクエストした音声ファイルなど、各リクエストに付随する技術情報がサーバーに届きます。音声は Google Firebase および Google Cloud でホストされています。"
+            "id": "use",
+            "title": "情報の利用方法",
+            "body": "当社は、情報を、本アプリの運営および音声のストリーミング、購入の提供および復元、サービスの安全確保および不正の防止、ツアーを改善するためにどのツアーが利用されているかの把握、お客様のご要望への対応、お客様が受信を選択した更新情報の送信、ならびに法令の遵守のために使用します。GDPRまたは類似の法律が適用される場合、当社は、お客様との契約の履行、安全なサービスを運営および改善することについての当社の正当な利益、お客様の同意(たとえば、メールでの更新情報について、また、必要とされる場合には分析について)、および法的義務を法的根拠とします。"
           },
           {
-            "id": "purchases",
-            "title": "購入",
-            "body": "購入は App Store を通じて行われ、Apple が処理します。カード情報や支払い情報を当社が見ることはありません。購入した音声を利用可能にするため、アプリは Apple の購入証明を検証のために当社のサーバーに送信します。"
+            "id": "share",
+            "title": "情報の取扱者",
+            "body": "当社は、本アプリの運営を支援するサービスプロバイダーに対してのみ、各社の規約に基づき情報を共有します。具体的には、Stripe(ウェブサイトでの決済)、Apple(App Store およびマップ)、Google(ウェブサイトの Analytics、ならびにホスティング、ストレージおよび当社のデータベース用の Firebase および Google Cloud)、ならびに復元コードおよびメッセージを配信するメールプロバイダーです。ElevenLabs はAI音声を事前に制作しており、本アプリがお客様に関する情報を ElevenLabs に送信することはありません。当社は、法律により求められる場合、権利および安全を保護するため、または当社事業の売却もしくは再編に際して、情報を開示することがあります。当社は、お客様の個人データを販売せず、また、クロスコンテキスト行動ターゲティング広告のために共有することもありません。"
           },
           {
-            "id": "device",
-            "title": "デバイスに保存される情報",
-            "body": "言語の選択、再生の進捗、再生速度、利用規約への同意は、お使いのデバイスにのみ保存されます。"
+            "id": "retention",
+            "title": "保管期間",
+            "body": "当社は、お客様のアクセスの提供、購入の復元、返金対応、ならびに会計上および法的義務の履行に必要な期間、購入記録を保管します。復元コードは、使用された時点、または有効期限が切れた後に削除されます。分析データは、分析ツールの保持設定に従って保管されます。ご要望があれば、当社は、不要となった個人データを削除または匿名化します。"
           },
           {
-            "id": "thirdparties",
-            "title": "第三者",
-            "body": "アプリの提供には、Apple（App Store、マップ）、Google Firebase および Google Cloud（ホスティングとストレージ）、ElevenLabs（事前に生成された AI 音声。アプリがお客様に関するデータを ElevenLabs に送信することはありません）が関わっています。利用規約の「第三者サービス」もご覧ください。"
+            "id": "rights",
+            "title": "お客様の選択肢および権利",
+            "body": "お客様は、customerservice@fettink.com 宛てにメールを送信することにより、個人データへのアクセス、訂正もしくは削除、またはメールでの更新情報の送信停止を当社に求めることができます。各更新情報には配信停止リンクも付いています。お住まいの地域(たとえば、カリフォルニア州、欧州経済領域、英国)によっては、お客様は、データの写しを受け取る権利、特定の利用に異議を述べ、または制限する権利、同意を撤回する権利、およびデータ保護当局に苦情を申し立てる権利を有する場合もあります。当社は、お客様がこれらの権利を行使したことを理由に、お客様を異なる取扱いとすることはありません。お客様は、ブラウザで分析用Cookieをブロックすることができ、サイトデータを消去するか、アプリを削除することで、保存されたデータを消去することができます。"
           },
           {
-            "id": "deletion",
-            "title": "お問い合わせと削除のご依頼",
-            "body": "ご質問や、当社が保有するお客様のデータの削除をご希望の場合は、customerservice@fettink.com までメールでご連絡ください。"
+            "id": "transfer",
+            "title": "データの処理場所、セキュリティおよび子ども",
+            "body": "当社のシステムおよびプロバイダーは主にアメリカ合衆国にあるため、お客様の情報は、アメリカ合衆国およびその他の国に移転され、そこで処理されることがあります。当社は、情報を保護するために合理的な技術的および組織的措置を講じていますが、完全に安全なサービスは存在しません。本アプリおよびウェブサイトは13歳未満の子どもを対象としておらず、当社は、13歳未満の子どもの個人データを故意に収集することはありません。お子様が当社にデータを提供したとお考えの場合は、当社までご連絡ください。当社はそのデータを削除します。"
+          },
+          {
+            "id": "changes",
+            "title": "プライバシーポリシーの変更およびお問い合わせ",
+            "body": "当社は、本ポリシーを更新することがあります。本規約の冒頭の日付が最新の更新日を示し、変更が重要なものである場合は、再度同意をお願いします。ご質問またはご要望は、customerservice@fettink.com 宛てにメールでお寄せください。"
           }
         ]
       }
@@ -539,106 +654,129 @@
     "ko": {
       "terms": {
         "title": "이용약관 및 책임 면책",
-        "updated": "최종 업데이트: 2026년 5월",
+        "updated": "최종 업데이트: 2026년 12월",
         "agreeLabel": "본 앱 사용과 관련된 모든 위험의 전적인 부담을 포함하여 이용약관 및 책임 면책을 읽었으며 이에 동의합니다.",
         "sections": [
           {
             "id": "what",
-            "title": "앱 소개",
-            "body": "What's Up Metro DC는 Fettink LLC가 운영하는 비공식 셀프 가이드 도시 탐험 앱입니다. WMATA, DC 정부, 또는 앱에 언급된 시설과 제휴되어 있지 않습니다."
+            "title": "본 앱 소개",
+            "body": "DC Audio Tours(What's Up Metro DC라고도 합니다)는 Fettink LLC(이하 “당사”)가 운영하는 비공식 셀프 가이드 오디오 투어 및 메트로 탐방 앱 및 웹사이트입니다. 본 앱은 WMATA(워싱턴 수도권 교통국), 스미소니언 협회, 국립공원관리청, 컬럼비아 특별구 정부, 그리고 앱에서 언급되는 모든 장소, 업체, 명소 또는 랜드마크와 제휴, 보증 또는 후원 관계에 있지 않으며 어떠한 관련도 없습니다. 모든 장소 이름, 로고 및 상표는 각 소유자에게 귀속되며, 투어가 설명하는 장소를 식별하는 목적으로만 사용됩니다."
+          },
+          {
+            "id": "eligibility",
+            "title": "이용 대상",
+            "body": "본 앱은 만 13세 이상을 대상으로 합니다. 거주 지역에서 성년 연령에 미달하는 경우에는 부모 또는 보호자의 허락과 감독 하에서만 이용하셔야 합니다. 앱을 이용하는 지역에서 본인에게 적용되는 법률을 준수할 책임은 이용자에게 있습니다."
+          },
+          {
+            "id": "purchases",
+            "title": "구매 및 환불",
+            "body": "일부 투어는 유료입니다. 구매는 이용자가 구매한 투어에 대한 접근 권한을 개인적, 비상업적 용도로 이용하기 위한 1회성 결제입니다. 구독이 아니며 자동으로 갱신되지 않습니다. 웹사이트에서의 구매는 Stripe가 처리하며, iOS 앱에서의 구매는 App Store를 통해 Apple이 처리합니다. 가격은 구매 전에 표시되며 향후 구매에 대해서는 변경될 수 있습니다. App Store를 통한 구매에는 Apple의 결제 및 환불 약관이 적용되므로 환불은 Apple에 요청해 주시기 바랍니다. 웹사이트 구매의 경우, 구매 후 14일 이내에 customerservice@fettink.com으로 이메일을 보내주시면 환불을 검토하겠습니다. 그 이후이거나 투어 대부분을 이미 청취한 경우에는, 법률에 따라 환불받을 권리가 있는 경우를 제외하고 당사가 거절할 수 있습니다. 당사는 투어를 변경하거나 삭제할 수 있습니다(예: 해당 장소가 폐쇄되는 경우). 이용자가 구매한 투어를 당사가 삭제하는 경우, 환불 또는 이에 상응하는 다른 투어를 제공하겠습니다. 당사는 사기 또는 남용의 경우 접근을 정지할 수 있습니다."
+          },
+          {
+            "id": "license",
+            "title": "콘텐츠 및 라이선스",
+            "body": "스크립트, 번역, 오디오, 지도, 이미지, 디자인 및 소프트웨어를 포함한 투어는 Fettink LLC 또는 그 라이선스 제공자에게 귀속되며 저작권법 및 기타 법률의 보호를 받습니다. 당사는 이용자에게 접근 권한이 있는 투어를 본인의 비상업적 용도로 청취하고 열람할 수 있는 제한적, 개인적, 비독점적, 양도 불가능하며 철회 가능한 라이선스를 부여합니다. 이용자는 투어를 복사, 녹음, 재배포 또는 재판매하거나 접근 권한을 타인과 공유하거나, 앱 또는 웹사이트를 스크래핑하거나, 콘텐츠를 AI 모델 학습에 사용하거나, 어떠한 고지 사항도 제거해서는 안 됩니다. 앱의 오프라인 다운로드 기능은 이용자 본인의 사용 목적으로 허용됩니다. 이용자가 당사에 의견이나 제안을 보내시는 경우, 당사는 이용자에 대한 어떠한 의무 없이 이를 사용할 수 있습니다."
           },
           {
             "id": "risk",
-            "title": "본인 책임 하에 이용",
-            "body": "앱이나 셀프 가이드 투어를 이용하는 동안 경로, 시간, 주변 환경, 개인 안전은 전적으로 이용자의 책임입니다. 교통법규와 안내 표지, 시설 규칙, 공식 지시를 반드시 따라야 합니다."
-          },
-          {
-            "id": "warranty",
-            "title": "보증 없음",
-            "body": "이 앱과 모든 투어는 정보 및 오락 목적으로 현 상태 그대로 제공됩니다. 열차 시간, 도보 경로, 접근성, 장소 정보, 이벤트 데이터는 부정확하거나 지연되거나 변경될 수 있습니다."
-          },
-          {
-            "id": "liability",
-            "title": "위험 인수 및 면책",
-            "body": "앱 또는 투어를 이용함으로써 부상, 손실, 도난, 지연, 사고, 날씨 등 모든 위험을 스스로 부담하는 데 동의합니다. Fettink LLC와 제작자는 이에 대해 책임을 지지 않습니다."
-          },
-          {
-            "id": "thirdParty",
-            "title": "제3자 서비스 및 장소",
-            "body": "이 앱은 WMATA(열차 데이터), Stripe(결제), Google Analytics(이용 분석), Google Firebase 및 Google Cloud(호스팅 및 저장) 등 제3자 서비스를 이용합니다. 오디오 내레이션은 ElevenLabs의 AI 음성으로 제작됩니다. 앱은 제3자 데이터, 지도, 장소, 티켓 서비스에 연결될 수 있습니다. 그 정확성, 안전성, 가격, 이용 가능 여부는 보장되지 않습니다."
+            "title": "위험의 인수",
+            "body": "셀프 가이드 투어는 실제 공공장소에서 이루어지며 실제 환경에서의 길 찾기, 도보 이동 및 대중교통 이용을 수반합니다. 이용자는 신체 상해, 재산 피해, 도난, 질병, 날씨 또는 인파에의 노출, 사고, 교통편 놓침, 부정확하거나 오래된 정보에 대한 의존을 포함하되 이에 한정되지 않는, 본 앱 이용과 관련된 모든 위험을 자발적으로 인수합니다. 이용자는 항상 본인의 안전, 판단, 주변 상황 및 행동에 대해 단독으로 책임을 집니다. 교통 법규, 대중교통 규정, 게시된 표지판, 시설 규정 및 공무원의 지시를 항상 준수하십시오. 본 조항의 어떠한 내용도 법률상 포기할 수 없는 이용자의 권리를 제한하지 않습니다."
           },
           {
             "id": "ai",
             "title": "AI 생성 콘텐츠",
-            "body": "이 앱의 오디오 내레이션은 AI가 생성한 음성으로 낭독되며, 원고와 번역은 AI 도구의 도움으로 작성되고 당사가 검토했습니다. 정확성을 위해 노력하지만 오류가 있을 수 있으며, 운영 시간, 티켓 규정, 요금, 출입구, 휴관 등의 정보는 자주 바뀝니다. 방문 전에 항상 해당 장소의 공식 웹사이트를 확인하세요. 투어는 오락 및 일반 정보이며 전문적, 안전 또는 길 안내 조언이 아닙니다."
+            "body": "본 앱의 오디오 내레이션은 AI가 생성한 음성으로 낭독되며, 서면 스크립트와 번역은 AI 도구의 도움을 받아 작성되고 당사가 검토하였습니다. 당사는 이를 정확하게 유지하기 위해 노력하지만 오류가 포함될 수 있으며, 운영 시간, 입장권 규정, 가격, 출입구 및 폐쇄 여부와 같은 사실은 자주 변경됩니다. 방문하기 전에 항상 해당 장소의 공식 사이트를 확인하십시오. 투어는 오락 및 일반 정보로 간주해야 하며, 전문적인 조언, 안전 조언 또는 길 안내 조언으로 간주해서는 안 됩니다."
           },
           {
-            "id": "privacy",
-            "title": "개인정보",
-            "body": "우리는 데이터를 판매하거나 광고를 운영하지 않습니다. 위치 정보는 브라우저에만 머무릅니다. 미리보기와 결제 성능 향상을 위한 익명 분석을 사용하며, 이메일 주소는 사용자가 자발적으로 제공한 경우에만 저장합니다."
+            "id": "warranty",
+            "title": "보증의 부인",
+            "body": "본 앱과 모든 투어는 명시적이든 묵시적이든 어떠한 종류의 보증 없이 있는 그대로(AS-IS), 제공 가능한 상태(AS-AVAILABLE)로 제공됩니다. Fettink LLC는 상품성, 특정 목적에의 적합성, 정확성 및 비침해성에 대한 보증을 포함한 모든 보증을 명시적으로 부인합니다. 열차 시간, 경로 상태, 접근성, 지역 정보 및 장소 목록은 부정확하거나 지연되거나 이용할 수 없을 수 있습니다. 당사는 앱이 중단 없이 제공되거나, 오류가 없거나, 유해한 구성 요소가 없다는 점을 보장하지 않습니다. 일부 지역에서는 이러한 부인이 허용되지 않으며, 이용자에게는 포기할 수 없는 소비자 권리가 있을 수 있습니다. 이러한 권리는 영향을 받지 않습니다."
           },
           {
-            "id": "changes",
-            "title": "변경 사항",
-            "body": "약관은 언제든 업데이트될 수 있습니다. 앱을 계속 사용하면 최신 약관에 동의한 것으로 간주됩니다."
+            "id": "liability",
+            "title": "책임의 제한",
+            "body": "법률이 허용하는 최대 한도 내에서, Fettink LLC와 그 소유자, 임원, 직원 및 대리인은 앱 또는 투어의 이용 또는 이용 불능으로 인해 발생하는 간접적, 부수적, 특별, 결과적 또는 징벌적 손해(신체 상해, 재산 피해, 영업 이익 손실 또는 데이터 손실을 포함합니다)에 대하여, 그러한 손해의 가능성을 사전에 고지받았더라도 책임을 지지 않습니다. 당사의 총 책임은 이용자가 최근 12개월 동안 Fettink LLC에 지급한 금액 또는 20달러($20) 중 더 큰 금액을 초과하지 않습니다. 본 약관의 어떠한 내용도, 법률상 배제하거나 제한할 수 없는 책임을 배제하거나 제한하지 않으며, 여기에는 사기 또는 고의적 위법 행위에 대한 책임과, 법률상 배제가 허용되지 않는 경우 과실로 인한 사망 또는 신체 상해에 대한 책임이 포함됩니다. 일부 지역에서는 이러한 제한 중 일부가 허용되지 않으므로 이용자에게 완전히 적용되지 않을 수 있으며, 그러한 경우 이 제한은 법률이 허용하는 범위에서만 적용됩니다."
+          },
+          {
+            "id": "thirdParty",
+            "title": "제3자 서비스",
+            "body": "본 앱은 WMATA(열차 데이터), Stripe(웹사이트 결제), Apple(App Store 결제 및 iOS 앱에서의 Apple 지도 도보 길 안내), Google Analytics(웹사이트 이용 분석), Google Firebase 및 Google Cloud(호스팅, 저장소 및 데이터베이스), 그리고 일회용 복원 코드를 발송하는 이메일 발송 업체를 포함한 제3자 서비스에 의존합니다. 오디오 내레이션은 ElevenLabs의 AI 음성으로 제작됩니다. 당사는 이러한 서비스의 정확성, 이용 가능성 또는 행위를 통제하지 않으며 이에 대해 책임을 지지 않습니다. 결제에 대한 Stripe와 Apple의 약관을 포함하여, 이러한 서비스의 자체 약관과 개인정보 처리방침이 이용자의 해당 서비스 이용에 적용됩니다."
+          },
+          {
+            "id": "apple",
+            "title": "Apple App Store(iOS 이용자)",
+            "body": "Apple App Store에서 앱을 다운로드하신 경우 다음 사항이 추가로 적용됩니다. (1) 본 약관은 이용자와 Fettink LLC 사이에서만 체결되며 Apple은 당사자가 아닙니다. Apple은 앱 또는 그 콘텐츠에 대해 책임을 지지 않습니다. (2) 이용자의 라이선스는 App Store 이용 규칙이 허용하는 바에 따라 이용자가 소유하거나 통제하는 Apple 브랜드 기기에서의 사용으로 제한됩니다. (3) 유지보수 및 지원에 대한 책임은 Apple이 아닌 당사에 있으며, customerservice@fettink.com으로 문의하십시오. Apple은 이를 제공할 의무가 없습니다. (4) 앱이 적용 가능한 보증을 충족하지 못하는 경우, 이용자는 Apple에 통지할 수 있으며 Apple은 앱의 구매 가격(있는 경우)을 환불합니다. 법률이 허용하는 최대 한도 내에서 Apple은 그 외의 어떠한 보증 의무도 지지 않으며, 그 밖의 모든 청구, 손실, 책임, 손해, 비용 또는 경비는 당사의 책임입니다. (5) 제조물 책임, 법적 또는 규제상의 준수, 소비자 보호, 앱이 타인의 지적재산권을 침해한다는 주장을 포함하여, 앱 또는 이용자의 앱 이용에 관한 모든 청구에 대한 책임은 Apple이 아닌 당사에 있습니다. (6) 이용자는 미국 정부의 금수 조치 대상 국가 또는 테러 지원국으로 지정된 국가에 위치하고 있지 않으며, 미국 정부의 거래 금지 또는 제한 대상자 명단에 포함되어 있지 않음을 확인합니다. (7) 이용자는 이동통신사의 약관 등 적용되는 제3자 약관을 준수해야 합니다. (8) Apple과 그 자회사는 본 약관의 제3자 수혜자이며, 이용자가 본 약관에 동의하면 이용자에 대하여 본 약관을 집행할 수 있습니다."
           },
           {
             "id": "operator",
-            "title": "운영사",
-            "body": "이 프로젝트는 Fettink LLC가 운영합니다. 공개 앱 이름은 What's Up Metro DC로 유지됩니다."
+            "title": "준거법 및 분쟁",
+            "body": "본 약관은 법의 충돌 원칙과 관계없이 미국 컬럼비아 특별구의 법률에 따라 규율됩니다. 청구를 제기하기 전에 customerservice@fettink.com으로 이메일을 보내 주시고, 당사가 해결을 시도할 수 있도록 30일의 기간을 주시기 바랍니다. 해결되지 않는 경우, 본 약관 또는 이용자의 앱 이용에서 발생하는 모든 분쟁은 법원에서의 소송이나 집단소송이 아닌, 구속력 있는 개별 중재로 해결됩니다. 중재는 미국중재협회(American Arbitration Association)가 소비자 중재 규칙(Consumer Arbitration Rules)에 따라 워싱턴 DC에서(이용자가 원하는 경우 화상 또는 전화로) 진행하며, 해당 규칙에 따라 당사가 부담해야 하는 신청 수수료와 중재인 수수료는 당사가 부담합니다. 양 당사자 중 어느 쪽이든 중재 대신 소액 사건 법원에 개별 청구를 제기할 수 있으며, 양 당사자 중 어느 쪽이든 지적재산권의 침해 또는 오용을 중지시키기 위해 법원에 갈 수 있습니다. 이용자는 배심 재판을 받을 권리와 모든 집단 또는 공동 절차에 참여할 권리를 포기합니다. 이용자는 본 약관에 처음 동의한 날로부터 30일 이내에 제목을 “Arbitration opt-out”(중재 거부)으로 하여 customerservice@fettink.com으로 이메일을 보냄으로써 중재를 거부할 수 있으며, 이 경우 분쟁은 컬럼비아 특별구의 법원에서 해결됩니다. 이용자가 유럽연합, 영국 또는 강행적 소비자법에 따라 현지 법원에 청구를 제기하거나 현지 법률에 의존할 권리가 있는 다른 지역의 소비자인 경우, 그러한 권리는 본 조항의 영향을 받지 않습니다."
+          },
+          {
+            "id": "privacy",
+            "title": "개인정보 보호",
+            "body": "당사는 이용자의 개인 데이터를 판매하지 않으며, 앱이나 웹사이트에서 광고를 게재하지 않습니다. 본 방침은 당사가 무엇을, 왜 수집하는지, 누가 이를 처리하는지, 그리고 이용자의 선택권을 설명합니다. 본 방침은 모두 Fettink LLC가 운영하는 dcaudiotours.com 웹사이트와 iOS 앱에 적용됩니다."
+          },
+          {
+            "id": "changes",
+            "title": "약관의 변경",
+            "body": "Fettink LLC는 수시로 본 약관을 개정할 수 있습니다. 당사는 상단에 새로운 날짜를 표시하여 새 버전을 게시하겠습니다. 변경이 중대한 경우, 이용자가 계속 앱을 이용하거나 구매하기 전에 다시 동의하실 것을 요청하겠습니다. 변경은 변경 이전에 시작된 분쟁에는 적용되지 않습니다."
           },
           {
             "id": "contact",
             "title": "문의",
-            "body": "고객 지원은 customerservice@fettink.com 으로 연락해 주세요."
+            "body": "지원 또는 법적 통지가 필요하시면 customerservice@fettink.com으로 Fettink LLC에 문의하십시오. 당사는 소규모 팀이며 신속하게 답변드리겠습니다."
           }
         ]
       },
       "privacy": {
         "title": "개인정보 처리방침",
-        "updated": "최종 업데이트: 2026년 5월",
-        "draft": true,
-        "draftNotice": "초안, 법률 검토 대기 중. 이 요약은 iOS 앱이 데이터를 처리하는 방식을 설명합니다. 이용약관과 다른 점이 있으면 문의해 주세요.",
+        "updated": "최종 업데이트: 2026년 12월",
         "sections": [
           {
-            "id": "termsSummary",
-            "title": "개인정보",
-            "body": "우리는 데이터를 판매하거나 광고를 운영하지 않습니다. 위치 정보는 브라우저에만 머무릅니다. 미리보기와 결제 성능 향상을 위한 익명 분석을 사용하며, 이메일 주소는 사용자가 자발적으로 제공한 경우에만 저장합니다."
+            "id": "intro",
+            "title": "개인정보 보호",
+            "body": "당사는 이용자의 개인 데이터를 판매하지 않으며, 앱이나 웹사이트에서 광고를 게재하지 않습니다. 본 방침은 당사가 무엇을, 왜 수집하는지, 누가 이를 처리하는지, 그리고 이용자의 선택권을 설명합니다. 본 방침은 모두 Fettink LLC가 운영하는 dcaudiotours.com 웹사이트와 iOS 앱에 적용됩니다."
           },
           {
             "id": "collect",
             "title": "수집하는 정보",
-            "body": "이 앱에는 계정이 없으며 이름이나 이메일 주소를 요구하지 않습니다. 사용자의 데이터를 판매하지 않으며, 광고나 다른 회사의 앱·웹사이트에 걸친 추적도 없습니다."
+            "body": "이용 및 기술 데이터: 웹사이트에서는 Google Analytics와 당사의 자체 경량 분석을 통해 익명의 이용 분석 정보(조회한 페이지, 열어 본 투어, 언어, 기기 및 브라우저 유형, 대략적인 지역, 유입 경로)를 수집합니다. 또한 당사 서버는 이용자의 IP 주소와 이용자가 요청한 오디오 파일을 수신합니다. iOS 앱에는 분석 또는 광고 도구가 포함되어 있지 않으며 이용자를 추적하지 않습니다.\n\n구매: 웹사이트에서 결제하시면 Stripe가 이용자의 결제 정보와 이메일 주소를 수집합니다. 당사는 이용자의 이메일 주소, 구매 내역, 결제 상태 및 날짜, 그리고 이용자가 본 약관에 동의했다는 기록을 수신합니다. 당사는 카드 번호를 볼 수 없습니다. App Store 구매는 Apple이 처리하며, 당사는 서명된 구매 증명을 수신하여 이를 검증하고, 이용자의 이름이나 결제 정보는 수신하지 않습니다.\n\n이메일: 당사는 이용자가 구매, 구매 복원 또는 업데이트 수신을 위해 이메일 주소를 제공하는 경우 이를 저장합니다(업데이트는 수신에 동의한 경우에 한하며, 언제든지 수신을 거부할 수 있습니다). 구매를 복원하기 위해 당사는 10분 후 만료되는 6자리 코드를 이메일로 보내며, 코드는 변환된(해시) 형태로만 보관합니다.\n\n이용자의 기기: 이용자의 언어, 청취 진행 상황, 설정, 본 약관에 대한 동의, 오프라인 다운로드, 그리고 이용자가 구매한 내역을 증명하는 접근 토큰(개인 정보를 포함하지 않습니다)은 이용자의 브라우저 또는 기기에 보관됩니다."
           },
           {
             "id": "location",
             "title": "위치 정보",
-            "body": "위치 정보는 지도에 현재 위치를 표시하고, 다음 정류 지점에 도착했을 때(\"항상\" 접근을 허용하면 화면이 꺼져 있을 때도) 알려 주고, 도보 길찾기를 시작하기 위해 사용자의 기기에서 사용됩니다. 당사 서버로 전송되지 않습니다. 도보 경로를 계산하기 위해 앱이 Apple 지도에 요청하므로, 해당 경로의 출발지와 도착지가 Apple의 개인정보 처리방침에 따라 Apple에 전달됩니다. 위치 접근 권한은 iOS 설정에서 언제든 변경할 수 있습니다."
+            "body": "위치 정보는 이용자의 기기, 브라우저 또는 앱 내에서만 사용되며, 이용자의 현재 위치를 표시하고, 다음 정류장에 도착했을 때 알려 주며(앱에서는 이용자가 항상 허용 접근을 허락한 경우 화면이 꺼져 있을 때도 포함), 도보 길 안내를 시작하는 데 사용됩니다. 당사는 이용자의 위치를 수신하거나 저장하지 않습니다. iOS 앱에서는 도보 경로가 Apple 지도에 의해 계산되므로, Apple은 Apple의 개인정보 처리방침에 따라 경로의 출발지와 도착지를 수신합니다. 이용자는 언제든지 브라우저 또는 iOS 설정에서 위치 정보를 끌 수 있습니다."
           },
           {
-            "id": "audio",
-            "title": "오디오 스트리밍",
-            "body": "내레이션은 dcaudiotours.com에서 스트리밍됩니다. 다른 웹 서버와 마찬가지로 IP 주소, 요청한 오디오 파일 등 각 요청에 포함되는 기술 정보를 받습니다. 오디오는 Google Firebase 및 Google Cloud에서 호스팅됩니다."
+            "id": "use",
+            "title": "정보 이용 방법",
+            "body": "당사는 앱을 운영하고 오디오를 스트리밍하기 위해, 구매를 제공하고 복원하기 위해, 서비스를 안전하게 유지하고 사기를 방지하기 위해, 사람들이 어떤 투어를 이용하는지 파악하여 이를 개선하기 위해, 이용자의 요청에 응답하기 위해, 이용자가 수신하기로 선택한 업데이트를 보내기 위해, 그리고 법률을 준수하기 위해 정보를 이용합니다. GDPR 또는 유사한 법률이 적용되는 경우, 당사는 이용자와의 계약 이행, 안전한 서비스를 운영하고 개선하는 데 대한 당사의 정당한 이익, 이용자의 동의(예: 이메일 업데이트 및 필요한 경우 분석), 그리고 법적 의무를 근거로 합니다."
           },
           {
-            "id": "purchases",
-            "title": "구매",
-            "body": "구매는 App Store를 통해 이루어지며 Apple이 처리합니다. 당사는 카드 또는 결제 정보를 볼 수 없습니다. 구매한 오디오를 잠금 해제하기 위해 앱은 Apple의 구매 증명을 검증용으로 당사 서버에 전송합니다."
+            "id": "share",
+            "title": "정보를 처리하는 주체",
+            "body": "당사는 앱 운영을 돕는 서비스 제공업체와만, 그들 자체의 약관에 따라 정보를 공유합니다. 해당 업체는 Stripe(웹사이트 결제), Apple(App Store 및 지도), Google(웹사이트의 Analytics, 그리고 호스팅, 저장소 및 당사 데이터베이스를 위한 Firebase와 Google Cloud), 그리고 복원 코드와 메시지를 발송하는 이메일 업체입니다. ElevenLabs는 AI 음성을 사전에 제작하며, 앱은 이용자에 관한 어떠한 정보도 ElevenLabs에 전송하지 않습니다. 당사는 법률이 요구하는 경우, 권리와 안전을 보호하기 위해, 또는 당사 사업의 매각 또는 재편 시에 정보를 공개할 수 있습니다. 당사는 이용자의 개인 데이터를 판매하지 않으며, 교차 맥락 행동 기반 광고를 위해 공유하지도 않습니다."
           },
           {
-            "id": "device",
-            "title": "기기에 저장되는 정보",
-            "body": "언어 선택, 청취 진행 상황, 재생 속도, 이용약관 동의 내역은 사용자의 기기에만 저장됩니다."
+            "id": "retention",
+            "title": "보관 기간",
+            "body": "당사는 이용자의 접근 권한을 제공하고, 구매를 복원하고, 환불을 처리하며, 회계 및 법적 의무를 이행하는 데 필요한 기간 동안 구매 기록을 보관합니다. 복원 코드는 사용되거나 만료되면 삭제됩니다. 분석 데이터는 해당 분석 도구의 보관 설정에 따라 보관됩니다. 요청이 있는 경우, 당사는 더 이상 필요하지 않은 개인 데이터를 삭제하거나 익명화합니다."
           },
           {
-            "id": "thirdparties",
-            "title": "제3자",
-            "body": "앱 제공에는 Apple(App Store, 지도), Google Firebase 및 Google Cloud(호스팅 및 저장), ElevenLabs(사전에 제작된 AI 음성이며, 앱은 사용자에 관한 데이터를 ElevenLabs로 보내지 않음)가 관여합니다. 이용약관의 제3자 서비스를 참고하세요."
+            "id": "rights",
+            "title": "이용자의 선택권과 권리",
+            "body": "이용자는 customerservice@fettink.com으로 이메일을 보내 개인 데이터에 대한 열람, 정정 또는 삭제를 요청하거나 이메일 업데이트 발송 중단을 요청할 수 있으며, 각 업데이트에는 수신 거부 링크도 있습니다. 거주 지역(예: 캘리포니아, 유럽 경제 지역 또는 영국)에 따라 이용자는 데이터 사본을 받을 권리, 특정 이용에 대해 이의를 제기하거나 이를 제한할 권리, 동의를 철회할 권리, 그리고 관할 개인정보 보호 당국에 민원을 제기할 권리도 가질 수 있습니다. 당사는 이러한 권리를 행사했다는 이유로 이용자를 차별적으로 대우하지 않습니다. 이용자는 브라우저에서 분석 쿠키를 차단할 수 있으며, 사이트 데이터를 삭제하거나 앱을 삭제하여 저장된 데이터를 지울 수 있습니다."
           },
           {
-            "id": "deletion",
-            "title": "문의 및 삭제 요청",
-            "body": "질문이 있거나 당사가 보유한 사용자 데이터의 삭제를 요청하려면 customerservice@fettink.com으로 이메일을 보내 주세요."
+            "id": "transfer",
+            "title": "데이터 처리 지역, 보안 및 아동",
+            "body": "당사의 시스템과 서비스 제공업체는 주로 미국에 있으므로 이용자의 정보는 미국 및 기타 국가로 이전되어 처리될 수 있습니다. 당사는 정보를 보호하기 위해 합리적인 기술적, 조직적 조치를 사용하지만 완전히 안전한 서비스는 없습니다. 앱과 웹사이트는 만 13세 미만의 아동을 대상으로 하지 않으며, 당사는 그들의 개인 데이터를 고의로 수집하지 않습니다. 아동이 당사에 데이터를 제공했다고 생각되시면 당사에 연락해 주시기 바랍니다. 당사가 이를 삭제하겠습니다."
+          },
+          {
+            "id": "changes",
+            "title": "개인정보 처리방침의 변경 및 문의",
+            "body": "당사는 본 방침을 개정할 수 있습니다. 본 약관 상단의 날짜는 최신 개정일을 나타내며, 변경이 중대한 경우 다시 동의하실 것을 요청하겠습니다. 질문이나 요청 사항은 customerservice@fettink.com으로 이메일을 보내 주십시오."
           }
         ]
       }
@@ -646,106 +784,129 @@
     "zh": {
       "terms": {
         "title": "服务条款与免责声明",
-        "updated": "最后更新：2026年5月",
+        "updated": "最后更新：2026年12月",
         "agreeLabel": "我已阅读并同意《服务条款与免责声明》，包括全面承担使用本应用相关的所有风险。",
         "sections": [
           {
             "id": "what",
             "title": "本应用是什么",
-            "body": "What's Up Metro DC 是由 Fettink LLC 运营的非官方自助城市探索应用。它与 WMATA、华盛顿特区政府以及应用中提及的任何场所或商家均无隶属或背书关系。"
+            "body": "DC Audio Tours（又称 What's Up Metro DC）是一款非官方的自助式语音导览及地铁探索应用和网站，由 Fettink LLC（以下称“我们”）运营。本应用与 WMATA（华盛顿都会区交通管理局）、史密森尼学会、美国国家公园管理局、哥伦比亚特区政府，以及应用中提及的任何场所、商家、景点或地标均无任何隶属、认可、赞助或关联关系。所有地名、标识和商标均归其各自所有者所有，仅用于标明导览所介绍的地点。"
+          },
+          {
+            "id": "eligibility",
+            "title": "谁可以使用本应用",
+            "body": "本应用面向13岁及以上人士。如果您尚未达到您所在地的法定成年年龄，请仅在父母或监护人的许可和监督下使用。您有责任遵守您使用本应用所在地适用于您的法律。"
+          },
+          {
+            "id": "purchases",
+            "title": "购买与退款",
+            "body": "部分导览为付费内容。每次购买均为一次性付款，用于获取您所购买导览的访问权限，仅供您个人非商业使用。购买不是订阅，也不会自动续费。在网站上的购买由 Stripe 处理，在 iOS 应用中的购买由 Apple 通过 App Store 处理。价格会在您购买前显示，未来的购买价格可能会变动。通过 App Store 进行的购买适用 Apple 的支付和退款条款，因此请向 Apple 申请退款。对于网站购买，请在购买后14天内发送电子邮件至 customerservice@fettink.com，我们将考虑给予退款；超过该期限，或者您已收听了某个导览的大部分内容，我们可能会拒绝退款，但法律赋予您退款权利的情形除外。我们可能会更改或下架某个导览（例如某地点关闭时）。如果我们下架了您已购买的导览，我们将提供退款或类似的导览。如发生欺诈或滥用行为，我们可能会暂停您的访问权限。"
+          },
+          {
+            "id": "license",
+            "title": "内容与许可",
+            "body": "各导览，包括脚本、翻译、音频、地图、图片、设计和软件，均归 Fettink LLC 或其许可方所有，并受版权法及其他法律保护。我们授予您有限的、个人的、非排他的、不可转让的、可撤销的许可，允许您收听和阅读您有权访问的导览，仅供您自己非商业使用。您不得复制、录制、再分发、转售或与他人共享您的访问权限，不得抓取本应用或网站，不得使用相关内容训练人工智能模型，也不得移除任何声明。本应用的离线下载功能允许供您自己使用。如果您向我们发送反馈或建议，我们可以使用这些反馈或建议，且对您不负任何义务。"
           },
           {
             "id": "risk",
-            "title": "请自行承担风险",
-            "body": "在使用本应用或参加任何自助导览时，您的路线、时间安排、周边环境和人身安全均由您自行负责。请始终遵守交通法规、场馆规则、天气提示和官方指示。"
-          },
-          {
-            "id": "warranty",
-            "title": "不作任何保证",
-            "body": "本应用及所有导览仅供信息和娱乐用途，按现状提供。列车时间、步行路线、无障碍信息、地点信息和活动数据可能不准确、延迟、不可用或随时更改。"
-          },
-          {
-            "id": "liability",
-            "title": "风险承担与责任免除",
-            "body": "使用本应用或参加任何导览即表示您自行承担受伤、损失、失窃、延误、错过交通、天气暴露、事故或其他损害的全部风险。Fettink LLC 及应用创建者对此不承担责任。"
-          },
-          {
-            "id": "thirdParty",
-            "title": "第三方服务与地点",
-            "body": "本应用使用第三方服务，包括WMATA（列车数据）、Stripe（支付）、Google Analytics（使用情况分析）以及Google Firebase和Google Cloud（托管与存储）。音频解说由ElevenLabs的AI语音制作。本应用可能链接到第三方地图、数据、商家、场馆和票务来源。我们不控制也不保证其准确性、安全性、可用性、价格或行为。"
+            "title": "风险自担",
+            "body": "自助式导览发生在真实的公共场所，涉及现实中的导航、步行和乘坐公共交通。您自愿承担与使用本应用相关的一切风险，包括但不限于人身伤害、财产损失、失窃、疾病、暴露于恶劣天气或拥挤人群、事故、误乘交通工具，以及依赖不准确或过时的信息。您始终须对自己的安全、决定、周围环境和行为独自负责。请始终遵守交通法规、交通运营规则、张贴的标识、场所规定以及政府官员的指示。本节的任何内容均不限制您依法享有的、不可放弃的任何权利。"
           },
           {
             "id": "ai",
-            "title": "AI生成内容",
-            "body": "本应用的音频解说由AI生成的语音朗读，文稿和翻译借助AI工具编写，并由我们审阅。我们力求准确，但内容可能有误，开放时间、门票规定、价格、入口和关闭等信息经常变化。出发前请务必查看各地点的官方网站。请将这些路线视为娱乐和一般信息，而不是专业、安全或导航方面的建议。"
+            "title": "AI 生成内容",
+            "body": "本应用中的语音讲解由 AI 生成的声音朗读，书面脚本和翻译是借助 AI 工具编写并经我们审阅的。我们努力保证其准确性，但其中仍可能存在错误，且开放时间、门票规定、价格、入口和关闭情况等信息经常变化。出行前请务必查看相关地点的官方网站。请将这些导览视为娱乐和一般性信息，而非专业、安全或导航方面的建议。"
+          },
+          {
+            "id": "warranty",
+            "title": "不提供任何保证",
+            "body": "本应用及所有导览均按“现状”和“可用”状态提供，不附带任何明示或默示的保证。Fettink LLC 明确否认一切保证，包括适销性、特定用途适用性、准确性和不侵权的保证。列车时刻、路线状况、无障碍设施、周边街区信息和地点列表可能不准确、有延迟或无法获取。我们不保证本应用不会中断、没有错误或不含有害组件。某些地区不允许这些免责声明，您可能享有不可放弃的消费者权利；这些权利不受影响。"
+          },
+          {
+            "id": "liability",
+            "title": "责任限制",
+            "body": "在法律允许的最大范围内，Fettink LLC 及其所有者、管理人员、员工和代理人不对因您使用或无法使用本应用或任何导览而产生的任何间接的、附带的、特殊的、后果性的或惩罚性的损害承担责任，包括人身伤害、财产损失、利润损失或数据丢失，即使已被告知可能发生此类损害。我们的全部责任不应超过您在过去12个月内向 Fettink LLC 支付的金额与二十美元（$20）两者中的较高者。本条款中的任何内容均不排除或限制依法不能排除或限制的责任，包括欺诈或故意不当行为的责任，以及在法律不允许排除的情况下，因过失造成的死亡或人身伤害的责任。某些地区不允许部分此类限制，因此这些限制可能不完全适用于您；在这种情况下，这些限制仅在法律允许的范围内适用。"
+          },
+          {
+            "id": "thirdParty",
+            "title": "第三方服务",
+            "body": "本应用依赖第三方服务，包括 WMATA（列车数据）、Stripe（网站支付）、Apple（App Store 支付，以及在 iOS 应用中提供的 Apple 地图步行导航）、Google Analytics（网站使用情况分析）、Google Firebase 和 Google Cloud（托管、存储和数据库），以及发送一次性恢复验证码的电子邮件投递服务商。语音讲解使用 ElevenLabs 的 AI 声音制作。我们不控制这些服务，也不对其准确性、可用性或行为负责。您使用这些服务时适用其各自的条款和隐私政策，包括 Stripe 和 Apple 的支付条款。"
+          },
+          {
+            "id": "apple",
+            "title": "Apple App Store（iOS 用户）",
+            "body": "如果您是从 Apple App Store 下载的本应用，以下条款同样适用。(1) 本条款仅在您与 Fettink LLC 之间订立，Apple 不是当事方；Apple 不对本应用或其内容负责。(2) 您的许可仅限于在您拥有或控制的 Apple 品牌设备上，按 App Store 使用规则允许的方式使用。(3) 维护和支持由我们而非 Apple 负责；请联系 customerservice@fettink.com。Apple 没有提供任何维护或支持的义务。(4) 如果本应用未能符合适用的保证，您可以通知 Apple，Apple 将退还本应用的购买价款（如有）。在法律允许的最大范围内，Apple 不承担任何其他保证义务，任何其他索赔、损失、责任、损害、成本或费用均由我们负责。(5) 对于有关本应用或您使用本应用的任何索赔，包括产品责任、法律或监管合规、消费者保护，以及指称本应用侵犯他人知识产权的索赔，均由我们而非 Apple 负责。(6) 您确认您不在受美国政府禁运的国家或被认定为支持恐怖主义的国家，并且您不在任何美国政府的禁止或限制交易方名单上。(7) 您必须遵守任何适用的第三方条款，例如您的移动运营商的条款。(8) Apple 及其子公司是本条款的第三方受益人，在您接受本条款后，有权向您强制执行本条款。"
+          },
+          {
+            "id": "operator",
+            "title": "适用法律与争议",
+            "body": "本条款受美国哥伦比亚特区法律管辖，不考虑其法律冲突规则。在提起索赔之前，请先发送电子邮件至 customerservice@fettink.com，并给予我们30天时间尝试解决。如果我们无法解决，因本条款或您使用本应用而产生的任何争议，将通过具有约束力的个人仲裁解决，而不是通过法院诉讼，也不是通过集体诉讼。仲裁将由美国仲裁协会（American Arbitration Association）根据其《消费者仲裁规则》在华盛顿特区进行（如您愿意，也可通过视频或电话进行），并且我们将支付这些规则要求我们支付的申请费和仲裁员费用。我们任何一方均可改为在小额索赔法院提起个人索赔，并且任何一方均可向法院申请制止知识产权侵权或滥用。您放弃陪审团审判的任何权利，也放弃参与任何集体或共同诉讼程序的权利。您可以在首次接受本条款后的30天内选择退出仲裁，方法是发送电子邮件至 customerservice@fettink.com，并将邮件主题写为“Arbitration opt-out”（仲裁退出）；如果您退出，争议将由哥伦比亚特区的法院解决。如果您是欧盟、英国或其他地区的消费者，且当地强制性消费者法律赋予您向当地法院提起索赔或依据当地法律主张权利的权利，则这些权利不受本节影响。"
           },
           {
             "id": "privacy",
             "title": "隐私",
-            "body": "我们不会出售您的数据，也不投放广告。位置信息保留在浏览器本地。我们使用轻量级匿名分析来改进预览和结账体验，并且仅在您自愿提交邮箱时才会保存。"
+            "body": "我们不会出售您的个人数据，也不会在应用或网站上投放广告。本政策说明我们收集什么信息、为什么收集、由谁处理，以及您有哪些选择。本政策适用于网站 dcaudiotours.com 和 iOS 应用，二者均由 Fettink LLC 运营。"
           },
           {
             "id": "changes",
-            "title": "变更",
-            "body": "我们可随时更新这些条款。继续使用本应用即表示您接受当前版本。"
-          },
-          {
-            "id": "operator",
-            "title": "运营方",
-            "body": "本项目由 Fettink LLC 运营。应用对外名称仍为 What's Up Metro DC。"
+            "title": "本条款的变更",
+            "body": "Fettink LLC 可能会不时更新本条款。我们将发布新版本，并在顶部注明新的日期。如果变更属于重大变更，我们会在您继续使用本应用或进行购买之前，要求您再次表示同意。变更不适用于在变更之前已经开始的争议。"
           },
           {
             "id": "contact",
-            "title": "联系",
-            "body": "客户支持邮箱：customerservice@fettink.com。"
+            "title": "联系方式",
+            "body": "如需支持或接收法律通知，请通过 customerservice@fettink.com 联系 Fettink LLC。我们是一个小团队，会及时回复。"
           }
         ]
       },
       "privacy": {
         "title": "隐私政策",
-        "updated": "最后更新：2026年5月",
-        "draft": true,
-        "draftNotice": "草案，待法律审核。本摘要说明 iOS 应用如何处理数据。如与服务条款有出入，请与我们联系。",
+        "updated": "最后更新：2026年12月",
         "sections": [
           {
-            "id": "termsSummary",
+            "id": "intro",
             "title": "隐私",
-            "body": "我们不会出售您的数据，也不投放广告。位置信息保留在浏览器本地。我们使用轻量级匿名分析来改进预览和结账体验，并且仅在您自愿提交邮箱时才会保存。"
+            "body": "我们不会出售您的个人数据，也不会在应用或网站上投放广告。本政策说明我们收集什么信息、为什么收集、由谁处理，以及您有哪些选择。本政策适用于网站 dcaudiotours.com 和 iOS 应用，二者均由 Fettink LLC 运营。"
           },
           {
             "id": "collect",
             "title": "我们收集的信息",
-            "body": "本应用没有账户，也不会要求您提供姓名或电子邮件地址。我们不出售您的数据，应用不含广告，也不会跨其他公司的应用或网站追踪您。"
+            "body": "使用及技术数据：在网站上，我们通过 Google Analytics 以及我们自己的轻量级分析工具收集匿名的使用情况分析数据（浏览的页面、打开的导览、语言、设备和浏览器类型、大致地区以及来源渠道）。我们的服务器还会接收您的 IP 地址以及您请求的音频文件。iOS 应用不包含任何分析或广告工具，也不会追踪您。\n\n购买：当您在网站上付款时，Stripe 会收集您的支付信息和电子邮件地址。我们会收到您的电子邮件地址、您购买的内容、付款状态和日期，以及您已接受本条款的记录。我们不会看到您的银行卡号。App Store 的购买由 Apple 处理；我们会收到经签名的购买凭证并对其进行验证，但不会收到您的姓名或支付信息。\n\n电子邮件：如果您为了购买、恢复购买或接收更新而向我们提供电子邮件地址，我们会存储该地址（仅当您选择接收时才发送更新；您可以随时退订）。为恢复购买，我们会向您发送一个六位数验证码，该验证码在10分钟后失效；我们仅保存该验证码经过扰乱处理（哈希）的形式。\n\n在您的设备上：您的语言、收听进度、设置、您对本条款的接受情况、离线下载内容，以及证明您已购买内容的访问令牌（不含任何个人信息），均保存在您的浏览器或设备中。"
           },
           {
             "id": "location",
             "title": "位置信息",
-            "body": "您的位置信息仅在设备上用于在地图上显示您的位置、在您到达下一站时提醒您（若允许“始终”访问，屏幕关闭时也会提醒），以及开始步行导航。位置信息不会发送到我们的服务器。为计算步行路线，应用会向 Apple 地图发出请求，因此 Apple 会根据其隐私政策收到该路线的起点和终点。您可随时在 iOS 设置中更改位置访问权限。"
+            "body": "位置信息仅在您的设备上、您的浏览器中或应用中使用，用于显示您所在的位置、在您到达下一站时提醒您（在应用中，如果您允许“始终”访问，则包括屏幕关闭时），以及启动步行导航。我们不会接收或存储您的位置信息。在 iOS 应用中，步行路线由 Apple 地图计算，因此 Apple 会根据 Apple 的隐私政策接收路线的起点和终点。您可以随时在浏览器或 iOS 设置中关闭位置功能。"
           },
           {
-            "id": "audio",
-            "title": "音频流媒体",
-            "body": "讲解音频从 dcaudiotours.com 流式传输。与任何网络服务器一样，它会收到每次请求附带的技术信息，例如您的 IP 地址和所请求的音频文件。音频托管于 Google Firebase 和 Google Cloud。"
+            "id": "use",
+            "title": "我们如何使用信息",
+            "body": "我们使用信息来运行本应用和流式播放音频、交付和恢复购买、保障服务安全并防止欺诈、了解人们使用了哪些导览以便我们改进这些导览、回应您的请求、发送您选择接收的更新，以及遵守法律。在 GDPR 或类似法律适用的情况下，我们依据的是履行我们与您之间的合同、我们在运营和改进安全服务方面的合法利益、您的同意（例如电子邮件更新，以及在需要时的分析），以及法律义务。"
           },
           {
-            "id": "purchases",
-            "title": "购买",
-            "body": "购买通过 App Store 进行，由 Apple 处理。我们不会看到您的银行卡或支付信息。为解锁您购买的音频，应用会将 Apple 的购买凭证发送到我们的服务器进行验证。"
+            "id": "share",
+            "title": "谁会处理您的信息",
+            "body": "我们仅与协助我们运行本应用的服务提供商共享信息，并遵循它们各自的条款：Stripe（网站支付）、Apple（App Store 和地图）、Google（网站上的 Analytics；用于托管、存储和我们数据库的 Firebase 和 Google Cloud），以及发送恢复验证码和邮件的电子邮件服务商。ElevenLabs 提前制作 AI 声音；本应用不会向 ElevenLabs 发送任何关于您的信息。如果法律要求、为保护权利和安全，或在我们的业务出售或重组时，我们可能会披露信息。我们不会出售您的个人数据，也不会为跨情境行为广告而共享这些数据。"
           },
           {
-            "id": "device",
-            "title": "存储在您设备上的信息",
-            "body": "您的语言选择、收听进度、播放速度以及对条款的同意仅保存在您的设备上。"
+            "id": "retention",
+            "title": "我们保存信息多长时间",
+            "body": "我们会在为您提供访问权限、恢复您的购买、处理退款以及履行会计和法律义务所需的期限内保存购买记录。恢复验证码在使用后或过期后即被删除。分析数据按照分析工具的保留设置保存。应您的要求，我们会删除或匿名化我们不再需要的个人数据。"
           },
           {
-            "id": "thirdparties",
-            "title": "第三方",
-            "body": "Apple（App Store、地图）、Google Firebase 和 Google Cloud（托管与存储）以及 ElevenLabs（AI 语音，已提前制作；应用不会向 ElevenLabs 发送任何与您有关的数据）参与提供本应用。请参阅服务条款中的“第三方服务”。"
+            "id": "rights",
+            "title": "您的选择与权利",
+            "body": "您可以发送电子邮件至 customerservice@fettink.com，要求我们访问、更正或删除您的个人数据，或停止向您发送电子邮件更新；每封更新邮件中也有退订链接。根据您所在的地区（例如加利福尼亚州、欧洲经济区或英国），您还可能有权获取您的数据副本、反对或限制某些用途、撤回同意，以及向您所在地的数据保护机构投诉。我们不会因您行使这些权利而对您区别对待。您可以在浏览器中阻止分析类 Cookie，也可以通过清除网站数据或删除应用来清除已存储的数据。"
           },
           {
-            "id": "deletion",
-            "title": "问题与删除请求",
-            "body": "如有疑问，或要求删除我们持有的您的任何数据，请发送电子邮件至 customerservice@fettink.com。"
+            "id": "transfer",
+            "title": "数据处理地点、安全与儿童",
+            "body": "我们的系统和服务提供商主要位于美国，因此您的信息可能会被传输至美国和其他国家并在当地处理。我们采取合理的技术和组织措施来保护这些信息，但没有任何服务是完全安全的。本应用和网站不面向13岁以下儿童，我们也不会故意收集其个人数据。如果您认为有儿童向我们提供了数据，请联系我们，我们将予以删除。"
+          },
+          {
+            "id": "changes",
+            "title": "隐私政策的变更与联系方式",
+            "body": "我们可能会更新本政策。本条款顶部的日期显示最近一次更新的时间，如果变更属于重大变更，我们会要求您再次表示同意。如有问题或请求，请发送电子邮件至 customerservice@fettink.com。"
           }
         ]
       }
@@ -753,106 +914,129 @@
     "pt": {
       "terms": {
         "title": "Termos de serviço e isenção de responsabilidade",
-        "updated": "Última atualização: maio de 2026",
+        "updated": "Última atualização: dezembro de 2026",
         "agreeLabel": "Li e concordo com os Termos de serviço e a isenção de responsabilidade, incluindo a assunção total de todos os riscos associados ao uso deste aplicativo.",
         "sections": [
           {
             "id": "what",
-            "title": "O que é este app",
-            "body": "What's Up Metro DC é um app não oficial de exploração urbana autoguiada operado pela Fettink LLC. Não é afiliado nem endossado pela WMATA, pelo governo de DC ou por qualquer local citado no app."
+            "title": "O que é este aplicativo",
+            "body": "O DC Audio Tours (também conhecido como What's Up Metro DC) é um aplicativo e site não oficial de tours em áudio autoguiados e de exploração do Metrô, operado pela Fettink LLC (“nós”). Ele não é afiliado, endossado, patrocinado nem conectado à WMATA (Washington Metropolitan Area Transit Authority), à Smithsonian Institution, ao National Park Service, ao governo do Distrito de Columbia, nem a qualquer local, empresa, atração ou ponto de referência mencionado no aplicativo. Todos os nomes de lugares, logotipos e marcas pertencem aos seus respectivos titulares e são usados apenas para identificar os lugares descritos nos tours."
+          },
+          {
+            "id": "eligibility",
+            "title": "Quem pode usar o aplicativo",
+            "body": "O aplicativo é destinado a pessoas com 13 anos ou mais. Se você for menor de idade de acordo com a lei do local onde mora, use-o somente com a permissão e a supervisão de um dos pais ou responsável legal. Você é responsável por cumprir as leis aplicáveis a você no local onde usa o aplicativo."
+          },
+          {
+            "id": "purchases",
+            "title": "Compras e reembolsos",
+            "body": "Alguns tours são pagos. A compra é um pagamento único pelo acesso aos tours adquiridos, para o seu uso pessoal e não comercial. Não é uma assinatura e não é renovada. As compras feitas no site são processadas pela Stripe, e as compras feitas no aplicativo para iOS são processadas pela Apple por meio da App Store. Os preços são exibidos antes da compra e podem mudar para compras futuras. As compras feitas pela App Store estão sujeitas aos termos de pagamento e reembolso da Apple, portanto solicite o reembolso à Apple. Para compras feitas no site, envie um e-mail para customerservice@fettink.com em até 14 dias após a compra e analisaremos o reembolso; depois desse prazo, ou depois que você tiver ouvido a maior parte de um tour, podemos recusá-lo, exceto quando a lei lhe garantir o direito ao reembolso. Podemos alterar ou remover um tour (por exemplo, se um local for fechado). Se removermos um tour que você comprou, ofereceremos um reembolso ou um tour comparável. Podemos suspender o acesso em casos de fraude ou abuso."
+          },
+          {
+            "id": "license",
+            "title": "Conteúdo e licença",
+            "body": "Os tours, incluindo roteiros, traduções, áudio, mapas, imagens, design e software, pertencem à Fettink LLC ou aos seus licenciadores e são protegidos por direitos autorais e outras leis. Concedemos a você uma licença limitada, pessoal, não exclusiva, intransferível e revogável para ouvir e ler os tours aos quais você tem acesso, para seu próprio uso não comercial. Você não pode copiar, gravar, redistribuir, revender ou compartilhar seu acesso com terceiros, extrair dados do aplicativo ou do site (scraping), usar o conteúdo para treinar modelos de IA nem remover quaisquer avisos. O recurso de download offline do aplicativo é permitido para seu próprio uso. Se você nos enviar comentários ou sugestões, poderemos usá-los sem qualquer obrigação para com você."
           },
           {
             "id": "risk",
-            "title": "Use por sua conta e risco",
-            "body": "Você é o único responsável por suas escolhas, rota, tempo, entorno e segurança pessoal ao usar o app ou fazer qualquer passeio autoguiado. Siga sempre as regras de trânsito, de transporte e as orientações oficiais."
-          },
-          {
-            "id": "warranty",
-            "title": "Sem garantias",
-            "body": "Este app e todos os passeios são fornecidos no estado em que se encontram apenas para fins informativos e de entretenimento. Horários, direções, condições e dados podem estar incorretos, atrasados ou mudar sem aviso prévio."
-          },
-          {
-            "id": "liability",
-            "title": "Assunção de risco e isenção de responsabilidade",
-            "body": "Ao usar o app ou participar de qualquer passeio, você assume todos os riscos de lesão, perda, dano, roubo, atraso, exposição ao clima, acidentes ou qualquer outro problema. A Fettink LLC e os criadores do app não são responsáveis pelo que acontecer antes, durante ou depois do passeio."
-          },
-          {
-            "id": "thirdParty",
-            "title": "Serviços e locais de terceiros",
-            "body": "O app usa serviços de terceiros, incluindo WMATA (dados de trens), Stripe (pagamentos), Google Analytics (análise de uso) e Google Firebase e Google Cloud (hospedagem e armazenamento). A narração em áudio é produzida com vozes de IA da ElevenLabs. O app pode apontar para mapas, dados, locais e serviços de terceiros. Não controlamos nem garantimos sua precisão, segurança, disponibilidade, preços ou conduta."
+            "title": "Assunção de riscos",
+            "body": "Os tours autoguiados ocorrem em espaços públicos reais e envolvem navegação, caminhada e uso de transporte público no mundo real. Você assume voluntariamente todos os riscos associados ao uso deste aplicativo, incluindo, entre outros, lesões físicas, danos materiais, furto ou roubo, doenças, exposição ao clima ou a multidões, acidentes, perda de transporte e confiança em informações imprecisas ou desatualizadas. Você é o único responsável por sua própria segurança, suas decisões, seu entorno e sua conduta em todos os momentos. Obedeça sempre às leis de trânsito, às regras de transporte público, às placas sinalizadoras, às políticas dos locais e às instruções de autoridades públicas. Nada nesta seção limita qualquer direito que você tenha por lei e que não possa ser renunciado."
           },
           {
             "id": "ai",
             "title": "Conteúdo gerado por IA",
-            "body": "A narração em áudio deste app é lida por vozes geradas por IA, e os roteiros e as traduções foram preparados com a ajuda de ferramentas de IA e revisados por nós. Procuramos manter a precisão, mas pode haver erros, e informações como horários, regras de ingressos, preços, entradas e fechamentos mudam com frequência. Confira sempre o site oficial de cada lugar antes de ir. Considere os tours como entretenimento e informação geral, não como aconselhamento profissional, de segurança ou de navegação."
+            "body": "A narração em áudio deste aplicativo é feita por vozes geradas por IA, e os roteiros escritos e as traduções foram preparados com a ajuda de ferramentas de IA e revisados por nós. Trabalhamos para mantê-los precisos, mas eles podem conter erros, e informações como horários de funcionamento, regras de ingresso, preços, entradas e fechamentos mudam com frequência. Sempre consulte o site oficial de um lugar antes de ir. Trate os tours como entretenimento e informação geral, e não como aconselhamento profissional, de segurança ou de navegação."
+          },
+          {
+            "id": "warranty",
+            "title": "Isenção de garantias",
+            "body": "Este aplicativo e todos os tours são fornecidos “NO ESTADO EM QUE SE ENCONTRAM” e “CONFORME DISPONÍVEIS”, sem garantias de qualquer tipo, expressas ou implícitas. A Fettink LLC se isenta expressamente de todas as garantias, incluindo comercialização, adequação a uma finalidade específica, precisão e não violação de direitos. Horários de trens, condições de rotas, acessibilidade, informações sobre bairros e listagens de lugares podem ser imprecisos, atrasados ou indisponíveis. Não garantimos que o aplicativo funcionará sem interrupções, sem erros ou livre de componentes nocivos. Alguns locais não permitem essas isenções, e você pode ter direitos de consumidor que não podem ser renunciados; esses direitos não são afetados."
+          },
+          {
+            "id": "liability",
+            "title": "Limitação de responsabilidade",
+            "body": "NA MÁXIMA EXTENSÃO PERMITIDA POR LEI, A FETTINK LLC E SEUS PROPRIETÁRIOS, DIRETORES, FUNCIONÁRIOS E REPRESENTANTES NÃO SERÃO RESPONSÁVEIS POR QUAISQUER DANOS INDIRETOS, INCIDENTAIS, ESPECIAIS, CONSEQUENCIAIS OU PUNITIVOS, INCLUINDO LESÕES PESSOAIS, DANOS MATERIAIS, LUCROS CESSANTES OU PERDA DE DADOS, DECORRENTES DO SEU USO OU DA IMPOSSIBILIDADE DE USO DO APLICATIVO OU DE QUALQUER TOUR, MESMO QUE ADVERTIDOS DA POSSIBILIDADE DE TAIS DANOS. NOSSA RESPONSABILIDADE TOTAL NÃO EXCEDERÁ O MAIOR VALOR ENTRE O QUE VOCÊ PAGOU À FETTINK LLC NOS ÚLTIMOS 12 MESES E VINTE DÓLARES (US$ 20). Nada nestes termos exclui ou limita a responsabilidade que não possa ser excluída ou limitada por lei, incluindo a responsabilidade por fraude ou dolo e, quando a lei não permitir que seja excluída, por morte ou lesão pessoal causada por negligência. Alguns locais não permitem alguns desses limites, portanto eles podem não se aplicar integralmente a você; nesse caso, aplicam-se apenas na medida em que a lei permitir."
+          },
+          {
+            "id": "thirdParty",
+            "title": "Serviços de terceiros",
+            "body": "O aplicativo depende de serviços de terceiros, incluindo a WMATA (dados de trens), a Stripe (pagamentos no site), a Apple (pagamentos na App Store e, no aplicativo para iOS, rotas a pé do Apple Maps), o Google Analytics (análise de uso no site), o Google Firebase e o Google Cloud (hospedagem, armazenamento e banco de dados) e um provedor de entrega de e-mails que envia códigos de restauração de uso único. A narração em áudio é produzida com vozes de IA da ElevenLabs. Não controlamos esses serviços e não somos responsáveis por sua precisão, disponibilidade ou conduta. Os termos e políticas de privacidade próprios de cada um se aplicam ao seu uso deles, incluindo os termos da Stripe e da Apple para pagamentos."
+          },
+          {
+            "id": "apple",
+            "title": "Apple App Store (usuários de iOS)",
+            "body": "Se você baixou o aplicativo da Apple App Store, também se aplica o seguinte. (1) Estes termos são firmados entre você e a Fettink LLC apenas, e não com a Apple; a Apple não é responsável pelo aplicativo nem por seu conteúdo. (2) Sua licença é limitada ao uso em dispositivos da marca Apple que você possua ou controle, conforme permitido pelas regras de uso da App Store. (3) Nós, e não a Apple, somos responsáveis pela manutenção e pelo suporte; entre em contato pelo e-mail customerservice@fettink.com. A Apple não tem nenhuma obrigação de prestá-los. (4) Se o aplicativo não cumprir uma garantia aplicável, você poderá notificar a Apple, e a Apple reembolsará o preço de compra do aplicativo, se houver. Na máxima extensão permitida por lei, a Apple não tem nenhuma outra obrigação de garantia, e quaisquer outras reclamações, perdas, responsabilidades, danos, custos ou despesas são de nossa responsabilidade. (5) Nós, e não a Apple, somos responsáveis por quaisquer reclamações relativas ao aplicativo ou ao seu uso dele, incluindo responsabilidade pelo produto, conformidade legal ou regulatória, defesa do consumidor e alegações de que o aplicativo viola direitos de propriedade intelectual de terceiros. (6) Você confirma que não está localizado em um país sujeito a embargo do governo dos EUA ou designado como país que apoia o terrorismo, e que não consta em nenhuma lista do governo dos EUA de partes proibidas ou restritas. (7) Você deve cumprir quaisquer termos de terceiros aplicáveis, como os da sua operadora de telefonia móvel. (8) A Apple e suas subsidiárias são terceiros beneficiários destes termos e, depois que você os aceitar, poderão fazê-los valer contra você."
+          },
+          {
+            "id": "operator",
+            "title": "Lei aplicável e disputas",
+            "body": "Estes termos são regidos pelas leis do Distrito de Columbia, Estados Unidos, sem considerar suas regras de conflito de leis. Antes de apresentar uma reclamação, envie um e-mail para customerservice@fettink.com e nos dê 30 dias para tentar resolvê-la. Se não conseguirmos, qualquer disputa decorrente destes termos ou do seu uso do aplicativo será resolvida por arbitragem individual vinculante, e não em tribunal nem por ação coletiva. A arbitragem será administrada pela American Arbitration Association, de acordo com suas Consumer Arbitration Rules, em Washington, DC (ou por vídeo ou telefone, se você preferir), e pagaremos as taxas de registro e de árbitro que essas regras exigirem que paguemos. Qualquer uma das partes poderá, em vez disso, apresentar uma reclamação individual em um juizado de pequenas causas, e qualquer uma das partes poderá recorrer à justiça para impedir a violação ou o uso indevido de propriedade intelectual. Você renuncia a qualquer direito a julgamento por júri e a participar de qualquer procedimento coletivo. Você pode optar por não participar da arbitragem em até 30 dias após aceitar estes termos pela primeira vez, enviando um e-mail para customerservice@fettink.com com o assunto \"Arbitration opt-out\" (Exclusão da arbitragem); se o fizer, as disputas serão resolvidas nos tribunais do Distrito de Columbia. Se você for consumidor na União Europeia, no Reino Unido ou em outro local em que a lei de defesa do consumidor de caráter obrigatório lhe dê o direito de apresentar reclamações nos tribunais locais ou de invocar a lei local, esses direitos não são afetados por esta seção."
           },
           {
             "id": "privacy",
             "title": "Privacidade",
-            "body": "Não vendemos seus dados nem exibimos anúncios. A localização fica local no navegador. Usamos análises anônimas leves e só armazenamos e-mails quando você os fornece voluntariamente para novidades, ofertas ou restauração de compra."
+            "body": "Não vendemos seus dados pessoais e não exibimos publicidade no aplicativo nem no site. Esta política explica o que coletamos, por quê, quem os trata e quais são suas opções. Ela abrange o site dcaudiotours.com e o aplicativo para iOS, ambos operados pela Fettink LLC."
           },
           {
             "id": "changes",
-            "title": "Alterações",
-            "body": "Podemos atualizar estes termos a qualquer momento. O uso contínuo do app significa aceitação da versão atual."
-          },
-          {
-            "id": "operator",
-            "title": "Operadora",
-            "body": "Este projeto é operado pela Fettink LLC. O nome público do app continua sendo What's Up Metro DC."
+            "title": "Alterações destes termos",
+            "body": "A Fettink LLC pode atualizar estes termos de tempos em tempos. Publicaremos a nova versão com uma nova data no topo. Se a alteração for relevante, pediremos que você concorde novamente antes de continuar usando o aplicativo ou fazer uma compra. As alterações não se aplicam a disputas iniciadas antes da alteração."
           },
           {
             "id": "contact",
             "title": "Contato",
-            "body": "Para atendimento ao cliente, envie um e-mail para customerservice@fettink.com."
+            "body": "Para suporte ou notificações legais, entre em contato com a Fettink LLC pelo e-mail customerservice@fettink.com. Somos uma equipe pequena e responderemos prontamente."
           }
         ]
       },
       "privacy": {
         "title": "Política de Privacidade",
-        "updated": "Última atualização: maio de 2026",
-        "draft": true,
-        "draftNotice": "RASCUNHO, pendente de revisão jurídica. Este resumo descreve como o app iOS trata dados. Se houver diferença em relação aos Termos de Serviço, entre em contato.",
+        "updated": "Última atualização: dezembro de 2026",
         "sections": [
           {
-            "id": "termsSummary",
+            "id": "intro",
             "title": "Privacidade",
-            "body": "Não vendemos seus dados nem exibimos anúncios. A localização fica local no navegador. Usamos análises anônimas leves e só armazenamos e-mails quando você os fornece voluntariamente para novidades, ofertas ou restauração de compra."
+            "body": "Não vendemos seus dados pessoais e não exibimos publicidade no aplicativo nem no site. Esta política explica o que coletamos, por quê, quem os trata e quais são suas opções. Ela abrange o site dcaudiotours.com e o aplicativo para iOS, ambos operados pela Fettink LLC."
           },
           {
             "id": "collect",
             "title": "O que coletamos",
-            "body": "O app não tem contas e não pede seu nome nem seu e-mail. Não vendemos seus dados, e o app não contém anúncios nem rastreia você em apps ou sites de outras empresas."
+            "body": "Dados de uso e técnicos: no site, coletamos dados anônimos de uso (páginas visualizadas, tours abertos, idioma, tipo de dispositivo e de navegador, região aproximada e origem do acesso) por meio do Google Analytics e de ferramentas de análise leves próprias. Nossos servidores também recebem seu endereço IP e os arquivos de áudio que você solicita. O aplicativo para iOS não contém ferramentas de análise nem de publicidade e não rastreia você.\n\nCompras: quando você paga no site, a Stripe coleta seus dados de pagamento e seu endereço de e-mail. Nós recebemos seu endereço de e-mail, o que você comprou, a situação e a data do pagamento e um registro de que você aceitou estes termos. Nunca vemos o número do seu cartão. As compras na App Store são processadas pela Apple; recebemos um comprovante de compra assinado, que verificamos, e não seu nome nem seus dados de pagamento.\n\nE-mail: armazenamos seu endereço de e-mail se você o fornecer para comprar, restaurar uma compra ou receber novidades (as novidades somente se você optar por recebê-las; você pode cancelar a inscrição a qualquer momento). Para restaurar uma compra, enviamos por e-mail um código de seis dígitos que expira após 10 minutos; guardamos apenas uma forma embaralhada (hash) do código.\n\nNo seu dispositivo: seu idioma, seu progresso de escuta, suas configurações, sua aceitação destes termos, os downloads offline e um token de acesso que comprova o que você comprou (ele não contém informações pessoais) ficam armazenados no seu navegador ou no seu dispositivo."
           },
           {
             "id": "location",
             "title": "Localização",
-            "body": "Sua localização é usada no seu dispositivo para mostrar onde você está no mapa, avisar quando você chega à próxima parada (inclusive com a tela apagada, se você permitir o acesso \"Sempre\") e iniciar rotas a pé. Ela não é enviada aos nossos servidores. Para calcular uma rota a pé, o app consulta o Apple Maps, e a Apple recebe os pontos de partida e de chegada dessa rota conforme a política de privacidade da Apple. Você pode alterar o acesso à localização a qualquer momento nos Ajustes do iOS."
+            "body": "A localização é usada apenas no seu dispositivo, no seu navegador ou no aplicativo, para mostrar onde você está, para avisar quando você chegar à próxima parada (no aplicativo, inclusive com a tela desligada, se você permitir o acesso “Sempre”) e para iniciar as rotas a pé. Não recebemos nem armazenamos sua localização. No aplicativo para iOS, as rotas a pé são calculadas pelo Apple Maps, de modo que a Apple recebe os pontos de partida e de chegada da rota, de acordo com a política de privacidade da Apple. Você pode desativar a localização a qualquer momento no seu navegador ou nos Ajustes do iOS."
           },
           {
-            "id": "audio",
-            "title": "Streaming de áudio",
-            "body": "A narração é transmitida de dcaudiotours.com. Como qualquer servidor web, ele recebe as informações técnicas que acompanham cada solicitação, como seu endereço IP e o arquivo de áudio solicitado. O áudio é hospedado no Google Firebase e no Google Cloud."
+            "id": "use",
+            "title": "Como usamos as informações",
+            "body": "Usamos as informações para operar o aplicativo e transmitir o áudio, para entregar e restaurar compras, para manter o serviço seguro e prevenir fraudes, para entender quais tours as pessoas usam e assim melhorá-los, para responder às suas solicitações, para enviar as novidades que você escolheu receber e para cumprir a lei. Quando o GDPR ou leis semelhantes se aplicarem, nos baseamos na execução do nosso contrato com você, em nossos interesses legítimos em operar e melhorar um serviço seguro, no seu consentimento (por exemplo, para novidades por e-mail e, quando exigido, para análises) e em obrigações legais."
           },
           {
-            "id": "purchases",
-            "title": "Compras",
-            "body": "As compras são feitas pela App Store e processadas pela Apple. Nunca vemos os dados do seu cartão ou de pagamento. Para liberar o áudio que você comprou, o app envia o comprovante de compra da Apple ao nosso servidor para verificação."
+            "id": "share",
+            "title": "Quem trata suas informações",
+            "body": "Compartilhamos informações somente com prestadores de serviços que nos ajudam a operar o aplicativo, sob seus próprios termos: Stripe (pagamentos no site), Apple (App Store e Maps), Google (Analytics no site; Firebase e Google Cloud para hospedagem, armazenamento e nosso banco de dados) e um provedor de e-mail que entrega códigos de restauração e mensagens. A ElevenLabs produz antecipadamente as vozes de IA; o aplicativo não envia à ElevenLabs nenhuma informação sobre você. Podemos divulgar informações se a lei exigir, para proteger direitos e a segurança, ou em caso de venda ou reorganização da nossa empresa. Não vendemos seus dados pessoais nem os compartilhamos para publicidade comportamental entre contextos."
           },
           {
-            "id": "device",
-            "title": "Armazenado no seu dispositivo",
-            "body": "O app guarda sua escolha de idioma, seu progresso de escuta, a velocidade de reprodução e seu aceite dos Termos somente no seu dispositivo."
+            "id": "retention",
+            "title": "Por quanto tempo os mantemos",
+            "body": "Mantemos os registros de compra pelo tempo necessário para fornecer seu acesso, restaurar suas compras, tratar reembolsos e cumprir obrigações contábeis e legais. Os códigos de restauração são excluídos quando usados ou depois que expiram. Os dados de análise são mantidos de acordo com as configurações de retenção da ferramenta de análise. Mediante solicitação, excluímos ou anonimizamos os dados pessoais de que não precisamos mais."
           },
           {
-            "id": "thirdparties",
-            "title": "Terceiros",
-            "body": "Apple (App Store, Mapas), Google Firebase e Google Cloud (hospedagem e armazenamento) e ElevenLabs (as vozes de IA, produzidas com antecedência; o app não envia nenhum dado sobre você à ElevenLabs) participam da prestação do app. Veja Serviços de Terceiros nos Termos de Serviço."
+            "id": "rights",
+            "title": "Suas escolhas e direitos",
+            "body": "Você pode nos pedir para acessar, corrigir ou excluir seus dados pessoais, ou para deixar de enviar novidades por e-mail, escrevendo para customerservice@fettink.com; cada mensagem de novidades também tem um link para cancelar a inscrição. Dependendo de onde você mora (por exemplo, Califórnia, Espaço Econômico Europeu ou Reino Unido), você também pode ter o direito de receber uma cópia dos seus dados, de se opor a certos usos ou restringi-los, de retirar o consentimento e de reclamar à sua autoridade de proteção de dados. Não trataremos você de forma diferente por exercer esses direitos. Você pode bloquear cookies de análise no seu navegador e pode apagar os dados armazenados limpando os dados do site ou excluindo o aplicativo."
           },
           {
-            "id": "deletion",
-            "title": "Dúvidas e pedidos de exclusão",
-            "body": "Para tirar uma dúvida ou pedir a exclusão de qualquer dado que tenhamos sobre você, escreva para customerservice@fettink.com."
+            "id": "transfer",
+            "title": "Onde os dados são tratados, segurança e crianças",
+            "body": "Nossos sistemas e prestadores de serviços estão principalmente nos Estados Unidos, portanto suas informações podem ser transferidas e tratadas nos Estados Unidos e em outros países. Usamos medidas técnicas e organizacionais razoáveis para protegê-las, mas nenhum serviço é totalmente seguro. O aplicativo e o site não são direcionados a crianças menores de 13 anos, e não coletamos conscientemente dados pessoais delas. Se você acredita que uma criança nos forneceu dados, entre em contato conosco e os excluiremos."
+          },
+          {
+            "id": "changes",
+            "title": "Alterações da Política de Privacidade e contato",
+            "body": "Podemos atualizar esta política. A data no topo destes termos mostra a atualização mais recente, e pediremos que você concorde novamente se a alteração for relevante. Para dúvidas ou solicitações, envie um e-mail para customerservice@fettink.com."
           }
         ]
       }
