@@ -18,6 +18,7 @@ struct TourDetailView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 0) {
                 header(tour)
+                OfflineControl(tour: tour)
                 overview(tour)
                 timeline(tour)
             }
@@ -168,6 +169,7 @@ struct StopRow: View {
                 HStack(spacing: 7) {
                     LineStack(lines: stop.lines, size: 18)
                     Text(stop.station).font(.system(size: 13)).foregroundStyle(Ed.textMuted)
+                    OfflineBadge(stop: stop)
                 }
             }
             Spacer(minLength: 8)

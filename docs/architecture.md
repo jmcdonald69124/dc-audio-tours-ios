@@ -49,6 +49,30 @@ tests in the same commit.
 - `AVAudioSession` category `.playback`, mode `.spokenAudio`; interruptions and headphone-unplug handled;
   Now Playing + remote commands (±15 s, scrub, rate, next/previous **stop**).
 
+## Offline tour packs
+
+*Built; not yet run on a device. The web app does not cache audio — offline is native-only.*
+
+- **Plan (TourKit `OfflinePlanner`, pure, tested):** for a tour + language + entitlements, lists exactly the clips the
+  listener may hear — each unlocked stop's narration (tour-prefixed file first, plain id as fallback) plus its sub-stop
+  narration and directions clips. Locked stops contribute nothing; a tour that is not owned is "partial" and cannot be
+  downloaded. Sizes are estimated from the narration text (`SizeEstimator`, calibrate `bytesPerSecond`); the real size is
+  shown once downloaded. `AudioDownloadPlan.remaining(isComplete:)` is the resume logic.
+- **Download (`OfflineStore`):** one background `URLSession` (fixed identifier, delegate, `sessionSendsLaunchEvents`);
+  `OfflineAppDelegate` completes `handleEventsForBackgroundURLSession` and creating the store at launch reconnects to
+  tasks that finished while the app was gone. Each task carries its pack/clip in `taskDescription`. Files are verified
+  (non-zero, `Content-Length`), staged as `.part`, then moved into `Application Support/Audio/<lang>/` and marked
+  `isExcludedFromBackup`; a file only exists under its final name once complete.
+- **Failure rules (`OfflinePolicy`):** 5xx/408/429 and network errors retry with exponential backoff (max 5 per clip, resume
+  data used when present); 404 on a candidate tries the next file name, 404 on the last skips the clip; **401/403 marks the
+  pack "needs purchase or refresh" and is never retried**. Free space is checked before starting (estimate + slack).
+- **Token:** every download request carries `?t=<token>` from `AppModel.offlineAudioToken` (a marked hook in
+  `AppModel+Offline.swift`; it must return the same token as `audioURLs(for:)`).
+- **Playback:** `AppModel.audioURLs(for:)` and `playSubStop` put local files *before* the streaming URLs; the player's
+  existing candidate fallthrough therefore streams if a local file can't be read.
+- **UI:** `OfflineControl` on the tour screen, `OfflineBadge` on stop rows, Settings ▸ Downloads (sizes, delete, delete
+  all, cellular toggle, default Wi-Fi only). Cancel keeps finished clips so a later Download resumes.
+
 ## Arrival detection
 
 iOS allows 20 monitored regions per app. `GeofencePlanner` picks the next ≤18 upcoming stops (route order) or

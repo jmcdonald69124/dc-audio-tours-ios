@@ -24,7 +24,7 @@ The web app already does tours well. A native app earns its place with things a 
 | "Resume my tour" by voice; tours in Spotlight search | App Intents, Core Spotlight | Compiles; not yet run |
 | Dynamic Type, VoiceOver labels, haptics | SwiftUI | Compiles; not yet run |
 | In-app purchase, Sign in with Apple, shared entitlements with the web | StoreKit 2, Firebase Auth | Planned (phase 2) |
-| Offline tour packs | background `URLSession` | Planned (phase 2) |
+| Offline tour packs (download a tour per language, play with no signal) | background `URLSession`, `Application Support/Audio/<lang>/` | Built; not yet run. The web app does not cache audio, so this is native-only |
 | Live Activity: "next stop in 90 m" on the lock screen | ActivityKit | Planned (phase 2) |
 | Events near your station | Firestore | Planned (phase 3) |
 
@@ -59,8 +59,8 @@ Known gap: walking-route notes and exit directions in the catalog are English-on
 
 ```
 Packages/TourKit/        Pure-Swift core: models, access rules, geofence planner, audio file naming.
-                         No UIKit/Firebase — builds and tests on Linux. 32 tests, including data-quality
-                         checks that decode the real bundled content.
+                         No UIKit/Firebase — builds and tests on Linux. 32 tests plus offline-planner tests, including data-quality
+                         checks that decode the real bundled content. Includes the offline-pack planner.
 App/DCAudioTours/        SwiftUI app: services (audio, location, directions), views, resources.
   Resources/Content/     Bundled catalog + per-language text (generated — see below).
 docs/                    Architecture, Firestore schema, what the backend must add.
@@ -82,7 +82,9 @@ The export writes `catalog.json` (tours, stops, coordinates, route legs, audio f
 The same shape is what Firestore will serve in phase 2 ([schema](docs/firestore-schema.md)).
 
 Audio is **streamed** from `https://dcaudiotours.com/audio/…`; free stops need no token. The 952 MP3s
-(~600 MB) are not bundled.
+(~600 MB) are not bundled. Listeners can instead **download a tour for offline use** (per language; Wi-Fi only unless
+they allow cellular data) — see [docs/architecture.md](docs/architecture.md#offline-tour-packs). The web app does
+not cache audio; offline is a native-app feature.
 
 ## Known data issues
 

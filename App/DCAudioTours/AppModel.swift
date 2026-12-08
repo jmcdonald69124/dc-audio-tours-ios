@@ -49,6 +49,8 @@ final class AppModel {
     let walking = WalkingDirectionsService()
     private let notificationDelegate = NotificationCenterDelegate()
     let audioBaseURL: URL
+    /// Offline tour packs (background downloads + local files). See OfflineStore / AppModel+Offline.
+    let offline: OfflineStore
 
     private enum Keys {
         static let language = "language"
@@ -61,6 +63,7 @@ final class AppModel {
         language = defaults.string(forKey: Keys.language).flatMap(TourLanguage.init(rawValue:)) ?? TourLanguage.resolve()
         let configured = Bundle.main.object(forInfoDictionaryKey: "AudioBaseURL") as? String
         audioBaseURL = URL(string: configured ?? "https://dcaudiotours.com") ?? URL(string: "https://dcaudiotours.com")!
+        offline = OfflineStore(baseURL: audioBaseURL)
         activeTourId = defaults.string(forKey: Keys.activeTour)
         if let data = defaults.data(forKey: Keys.progress),
            let saved = try? JSONDecoder().decode([String: TourProgress].self, from: data) {
@@ -81,6 +84,7 @@ final class AppModel {
             return
         }
         await loadContent()
+        configureOffline()
 
         location.onArrival = { [weak self] stopId in self?.handleArrival(stopId: stopId) }
         audio.onFinished = { [weak self] in self?.handlePlaybackFinished() }
@@ -165,7 +169,10 @@ final class AppModel {
     // MARK: Playback
 
     func audioURLs(for stop: Stop) -> [URL] {
-        AudioFiles.stopFiles(for: stop, language: language).map { AudioFiles.url(base: audioBaseURL, file: $0) }
+        let files = AudioFiles.stopFiles(for: stop, language: language)
+        // Offline copies first; the streaming URLs stay as the fallback if a local file can't be read.
+        return offline.localURLs(forFiles: files, language: language)
+            + files.map { AudioFiles.url(base: audioBaseURL, file: $0) }
     }
 
     func play(_ stop: Stop, in tour: Tour) {
@@ -187,7 +194,8 @@ final class AppModel {
         guard access(to: stop).isUnlocked else { return }
         Haptics.tap()
         let url = AudioFiles.url(base: audioBaseURL, file: file)
-        audio.play(NowPlaying(id: "\(tour.id)/\(stop.id)/\(file)", title: title, subtitle: stop.name[language], urls: [url]))
+        let urls = offline.localURLs(forFiles: [file], language: language) + [url]
+        audio.play(NowPlaying(id: "\(tour.id)/\(stop.id)/\(file)", title: title, subtitle: stop.name[language], urls: urls))
     }
 
     /// The stop currently loaded in the player, if it belongs to a tour stop (not a sub-stop clip).

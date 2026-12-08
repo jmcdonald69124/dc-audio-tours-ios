@@ -22,7 +22,7 @@ glanceable, low-attention use — and for things a mobile web page cannot do.
 |---|---|---|
 | Purchases | StoreKit 2 + server verification | See backend-requirements.md #2–3 |
 | Account | Sign in with Apple + Firebase Auth | One entitlement across web and iOS |
-| Offline packs | background `URLSession` | Underground stretches and weak signal; the commute use case |
+| Offline packs | background `URLSession` | **Built, not yet run.** Underground stretches and weak signal; the commute use case. Per tour and language, Wi-Fi only by default. The web app does not cache audio, so this is native-only. See architecture.md |
 | Live Activity / Dynamic Island | ActivityKit | "Next stop: 90 m" on the lock screen |
 | UI localization | String Catalog | Port the web app's `locales/*.json`; tour content already has 8 languages |
 | Firestore content | Firebase iOS SDK | Replace `BundledContent`; offline persistence is built in |
