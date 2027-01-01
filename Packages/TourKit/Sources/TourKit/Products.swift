@@ -76,7 +76,7 @@ public struct ProductCatalog: Sendable, Equatable {
             ProductEntry(id: allProductId(bundleId: bundleId), kind: .all, usdCents: 1999),
             ProductEntry(id: starterProductId(bundleId: bundleId), kind: .bundle, tourIds: starterTourIds, usdCents: 699),
         ]
-        for tour in catalog.tours where !tour.isFree && tour.id != catalog.freeTourId {
+        for tour in catalog.tours where !tour.isFree && (catalog.freeTourId.isEmpty || tour.id != catalog.freeTourId) {
             entries.append(ProductEntry(id: tourProductId(bundleId: bundleId, tourId: tour.id), kind: .tour, tourIds: [tour.id], usdCents: 399))
         }
         return ProductCatalog(bundleId: bundleId, products: entries)

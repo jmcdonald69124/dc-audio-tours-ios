@@ -15,7 +15,7 @@ struct ToursView: View {
                     if let catalog = model.catalog {
                         VStack(alignment: .leading, spacing: 0) {
                             HeroBand(onBrowse: { withAnimation { proxy.scrollTo("selector", anchor: .top) } },
-                                     onStartFree: { model.open(tourId: catalog.freeTourId) })
+                                     onStartFree: { model.open(tourId: catalog.featuredTourId) })
                             selector(catalog).id("selector")
                         }
                     } else if let error = model.loadError {
@@ -48,16 +48,16 @@ struct ToursView: View {
     // MARK: Selector
 
     private func selector(_ catalog: Catalog) -> some View {
-        let free = catalog.tour(id: catalog.freeTourId)
+        let featured = catalog.tour(id: catalog.featuredTourId)
         let areas = catalog.areaTours
-        let themed = catalog.themedTours.filter { $0.id != catalog.freeTourId }
+        let themed = catalog.themedTours.filter { $0.id != catalog.featuredTourId }
         let areaToggle: LocalizedStringKey = showAllAreas ? "Show fewer area walks" : "Show all \(areas.count) area walks"
         let themedToggle: LocalizedStringKey = showAllThemed ? "Show fewer themed tours" : "Show all \(themed.count) themed tours"
         let areaRows = showAllAreas ? areas : Array(areas.prefix(3))
         let themedRows = showAllThemed ? themed : Array(themed.prefix(3))
 
         return VStack(alignment: .leading, spacing: 40) {
-            if let free { FeaturedTour(tour: free) }
+            if let featured { FeaturedTour(tour: featured) }
 
             if let resume = model.resumeCandidate { ResumeCard(tour: resume.tour, stop: resume.stop) }
 
@@ -262,12 +262,10 @@ private struct FeaturedTour: View {
                     .font(.system(size: 15)).lineSpacing(3)
                     .foregroundStyle(Ed.textMuted).multilineTextAlignment(.leading)
                 HStack(spacing: 10) {
-                    Text(tour.exhibitCount > 0
-                         ? LocalizedStringKey("\(tour.stops.count) stops · \(tour.exhibitCount) exhibits inside · first stop free")
-                         : LocalizedStringKey("\(tour.stops.count) stops · first stop free"))
+                    Text(TourLabels.stopsLine(tour))
                         .font(.system(size: 13)).foregroundStyle(Ed.textMuted)
                     Spacer()
-                    FreePill()
+                    if model.access(to: tour) == .free { FreePill() } else { AccessPill(access: model.access(to: tour)) }
                 }
                 .padding(.top, 2)
             }

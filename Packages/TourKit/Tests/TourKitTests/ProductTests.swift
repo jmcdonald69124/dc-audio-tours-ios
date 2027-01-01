@@ -83,3 +83,33 @@ struct ProductTests {
         #expect(AccessPolicy(catalog: catalog).access(to: tour("oddities"), entitlements: e) == .owned)
     }
 }
+
+@Suite("Free preview stops")
+struct FreePreviewTests {
+    private func stop(_ id: String) -> Stop {
+        try! JSONDecoder().decode(Stop.self, from: Data(#"{"id":"\#(id)","order":0,"contentKey":"t/\#(id)","station":"","lines":[],"name":{"en":"\#(id)"},"audioKeys":["\#(id)"],"subStops":[]}"#.utf8))
+    }
+
+    @Test func aTourCanOfferSeveralFreeStops() {
+        let tour = Tour(id: "t", freePreviewStops: 2, title: LocalizedText(["en": "T"]), stops: [stop("a"), stop("b"), stop("c")])
+        let policy = AccessPolicy(catalog: Catalog(tours: [tour]))
+        #expect(policy.access(toStopId: "a", entitlements: .none) == .freePreview)
+        #expect(policy.access(toStopId: "b", entitlements: .none) == .freePreview)
+        #expect(policy.access(toStopId: "c", entitlements: .none) == .locked)
+        #expect(policy.access(to: tour, entitlements: .none) == .preview)
+    }
+
+    @Test func olderCatalogsDefaultToOneFreeStopAndFeatureTheFreeTour() throws {
+        let json = #"{"schemaVersion":1,"generatedAt":"","freeTourId":"t","languages":["en"],"tours":[{"id":"t","kind":"themed","title":{"en":"T"},"stops":[]}]}"#
+        let catalog = try JSONDecoder().decode(Catalog.self, from: Data(json.utf8))
+        #expect(catalog.tours[0].freePreviewStops == 1)
+        #expect(catalog.featuredTourId == "t")
+    }
+
+    @Test func noFreeTourMeansEveryTourIsSold() {
+        let catalog = Catalog(freeTourId: "", tours: [Tour(id: "a", title: LocalizedText(["en": "A"]), stops: []),
+                                                     Tour(id: "b", title: LocalizedText(["en": "B"]), stops: [])])
+        #expect(ProductCatalog.derived(from: catalog).tourProduct(forTourId: "a") != nil)
+        #expect(catalog.featuredTourId == "a")
+    }
+}

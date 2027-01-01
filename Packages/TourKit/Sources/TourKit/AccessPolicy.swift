@@ -15,7 +15,7 @@ public struct Entitlements: Codable, Equatable, Sendable {
 }
 
 public enum StopAccess: Equatable, Sendable {
-    /// First stop of any tour: always free.
+    /// One of a tour's free preview stops (the first stop, or more for some tours): always free.
     case freePreview
     /// The stop belongs to the free tour.
     case freeTour
@@ -28,12 +28,12 @@ public enum StopAccess: Equatable, Sendable {
 public enum TourAccess: Equatable, Sendable {
     case free
     case owned
-    /// Locked apart from the free first stop.
+    /// Locked apart from the free preview stops.
     case preview
 }
 
 /// Decides which stops can be played. These rules mirror the server's `isAudioAllowed`
-/// in the web repo (first stop of every tour free → free tour free → purchased), so the app
+/// in the web repo (each tour's free preview stops → free tour, if any → purchased), so the app
 /// and the audio server never disagree about what a listener may hear.
 public struct AccessPolicy: Sendable {
     private let previewStopIds: Set<String>
@@ -45,8 +45,8 @@ public struct AccessPolicy: Sendable {
         var byStop = [String: Set<String>]()
         var free = Set<String>()
         for tour in catalog.tours {
-            if tour.isFree || tour.id == catalog.freeTourId { free.insert(tour.id) }
-            if let first = tour.stops.first { previews.insert(first.id) }
+            if tour.isFree || (!catalog.freeTourId.isEmpty && tour.id == catalog.freeTourId) { free.insert(tour.id) }
+            for stop in tour.freePreviewStopList { previews.insert(stop.id) }
             for stop in tour.stops { byStop[stop.id, default: []].insert(tour.id) }
         }
         previewStopIds = previews; toursByStop = byStop; freeTourIds = free

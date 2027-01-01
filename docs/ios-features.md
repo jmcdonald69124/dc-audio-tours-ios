@@ -68,7 +68,7 @@ StoreKit session.
 
 - Products are non-consumables with ids `com.fettink.dcaudiotours.all` ($19.99, every paid tour),
   `…starter` ($6.99, oddities + food-markets) and `…tour.<tourId, '-' → '_'>` ($3.99, every paid tour including the
-  7 area tours). The free tour (`museums-monuments`) has none.
+  7 area tours, and Museums & Monuments, which was free until January 2027). Every tour is now sold.
 - `Packages/TourKit/Sources/TourKit/Products.swift` (`ProductCatalog`, unit-tested) decodes the bundled
   `Resources/Content/products.json` (`{"bundleId","products":[{"id","kind","tourIds","usdCents"}]}`, written by the
   web repo's export script — **not in the bundle yet**) and turns owned product ids into `Entitlements`. If the file is

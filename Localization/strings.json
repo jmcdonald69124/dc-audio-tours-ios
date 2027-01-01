@@ -73,6 +73,15 @@
       "zh-Hans": "%lld个站点 · 馆内%lld处展品 · 第一站免费",
       "pt-BR": "%lld paradas · %lld exposições por dentro · primeira parada grátis"
     },
+    "%lld stops · %lld exhibits inside · first %lld stops free": {
+      "es": "%lld paradas · %lld exhibiciones por dentro · primeras %lld paradas gratis",
+      "fr": "%lld arrêts · %lld expositions à l'intérieur · %lld premiers arrêts gratuits",
+      "de": "%lld Stopps · %lld Exponate drinnen · erste %lld Stopps gratis",
+      "ja": "%lldストップ · 館内の展示%lld件 · 最初の%lldストップは無料",
+      "ko": "%lld개 정류장 · 실내 전시 %lld곳 · 처음 %lld개 정류장 무료",
+      "zh-Hans": "%lld个站点 · 馆内%lld处展品 · 前%lld站免费",
+      "pt-BR": "%lld paradas · %lld exposições por dentro · primeiras %lld paradas grátis"
+    },
     "%lld stops · first stop free": {
       "es": "%lld paradas · primera parada gratis",
       "fr": "%lld arrêts · premier arrêt gratuit",
@@ -81,6 +90,15 @@
       "ko": "%lld개 정류장 · 첫 정류장 무료",
       "zh-Hans": "%lld 站 · 首站免费",
       "pt-BR": "%lld paradas · primeira parada grátis"
+    },
+    "%lld stops · first %lld stops free": {
+      "es": "%lld paradas · primeras %lld paradas gratis",
+      "fr": "%lld arrêts · %lld premiers arrêts gratuits",
+      "de": "%lld Stopps · erste %lld Stopps gratis",
+      "ja": "%lldストップ · 最初の%lldストップは無料",
+      "ko": "%lld개 정류장 · 처음 %lld개 정류장 무료",
+      "zh-Hans": "%lld个站点 · 前%lld站免费",
+      "pt-BR": "%lld paradas · primeiras %lld paradas grátis"
     },
     "%lld stops · free": {
       "es": "%lld paradas · gratis",

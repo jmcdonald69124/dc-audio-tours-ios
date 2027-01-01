@@ -102,6 +102,20 @@ extension ButtonStyle where Self == GhostPillStyle {
 
 // MARK: - Status
 
+enum TourLabels {
+    /// "16 stops · 40 exhibits inside · first 3 stops free", with the free count from the catalog.
+    static func stopsLine(_ tour: Tour) -> LocalizedStringKey {
+        let count = tour.stops.count
+        let free = tour.freePreviewStops
+        switch (tour.exhibitCount > 0, free > 1) {
+        case (true, true): return "\(count) stops · \(tour.exhibitCount) exhibits inside · first \(free) stops free"
+        case (true, false): return "\(count) stops · \(tour.exhibitCount) exhibits inside · first stop free"
+        case (false, true): return "\(count) stops · first \(free) stops free"
+        case (false, false): return "\(count) stops · first stop free"
+        }
+    }
+}
+
 struct AccessPill: View {
     let access: TourAccess
     var body: some View {

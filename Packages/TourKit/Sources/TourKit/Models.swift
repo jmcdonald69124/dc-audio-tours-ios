@@ -146,6 +146,8 @@ public struct Tour: Codable, Hashable, Sendable, Identifiable {
     public let id: String
     public let kind: TourKind
     public let isFree: Bool
+    /// How many opening stops are free to hear before buying (the web's FREE_PREVIEW_STOPS; 1 if absent).
+    public let freePreviewStops: Int
     public let title: LocalizedText
     public let tagline: LocalizedText
     public let marketing: LocalizedText?
@@ -158,16 +160,17 @@ public struct Tour: Codable, Hashable, Sendable, Identifiable {
     public let route: WalkingRoute?
 
     public init(
-        id: String, kind: TourKind = .themed, isFree: Bool = false, title: LocalizedText,
+        id: String, kind: TourKind = .themed, isFree: Bool = false, freePreviewStops: Int = 1, title: LocalizedText,
         tagline: LocalizedText = LocalizedText([:]), marketing: LocalizedText? = nil,
         accentLine: MetroLine? = nil, accentHex: String? = nil, stops: [Stop], route: WalkingRoute? = nil
     ) {
-        self.id = id; self.kind = kind; self.isFree = isFree; self.title = title; self.tagline = tagline
+        self.id = id; self.kind = kind; self.isFree = isFree; self.freePreviewStops = max(0, freePreviewStops)
+        self.title = title; self.tagline = tagline
         self.marketing = marketing; self.accentLine = accentLine; self.accentHex = accentHex; self.stops = stops; self.route = route
     }
 
     private enum CodingKeys: String, CodingKey {
-        case id, kind, isFree, title, tagline, marketing, accentLine, accentHex, stops, route
+        case id, kind, isFree, freePreviewStops, title, tagline, marketing, accentLine, accentHex, stops, route
     }
 
     public init(from decoder: Decoder) throws {
@@ -175,6 +178,7 @@ public struct Tour: Codable, Hashable, Sendable, Identifiable {
         id = try c.decode(String.self, forKey: .id)
         kind = try c.decode(TourKind.self, forKey: .kind)
         isFree = try c.decodeIfPresent(Bool.self, forKey: .isFree) ?? false
+        freePreviewStops = max(0, try c.decodeIfPresent(Int.self, forKey: .freePreviewStops) ?? 1)
         title = try c.decode(LocalizedText.self, forKey: .title)
         tagline = try c.decodeIfPresent(LocalizedText.self, forKey: .tagline) ?? LocalizedText([:])
         marketing = try c.decodeIfPresent(LocalizedText.self, forKey: .marketing)
@@ -183,6 +187,9 @@ public struct Tour: Codable, Hashable, Sendable, Identifiable {
         stops = try c.decode([Stop].self, forKey: .stops)
         route = try c.decodeIfPresent(WalkingRoute.self, forKey: .route)
     }
+
+    /// The stops a listener can hear before buying.
+    public var freePreviewStopList: ArraySlice<Stop> { stops.prefix(freePreviewStops) }
 
     /// `accentHex` parsed to 0xRRGGBB, or nil if absent/malformed.
     public var accentRGB: UInt32? {
@@ -200,13 +207,31 @@ public struct Tour: Codable, Hashable, Sendable, Identifiable {
 public struct Catalog: Codable, Sendable {
     public let schemaVersion: Int
     public let generatedAt: String
+    /// A tour that is free in full, or "" for none (every tour is paid with a free preview).
     public let freeTourId: String
+    /// The tour the home screen features and "Start free" opens.
+    public let featuredTourId: String
     public let languages: [String]
     public let tours: [Tour]
 
-    public init(schemaVersion: Int = 1, generatedAt: String = "", freeTourId: String = "", languages: [String] = [], tours: [Tour]) {
+    public init(schemaVersion: Int = 1, generatedAt: String = "", freeTourId: String = "", featuredTourId: String = "",
+                languages: [String] = [], tours: [Tour]) {
         self.schemaVersion = schemaVersion; self.generatedAt = generatedAt
         self.freeTourId = freeTourId; self.languages = languages; self.tours = tours
+        self.featuredTourId = !featuredTourId.isEmpty ? featuredTourId : (!freeTourId.isEmpty ? freeTourId : tours.first?.id ?? "")
+    }
+
+    private enum CodingKeys: String, CodingKey { case schemaVersion, generatedAt, freeTourId, featuredTourId, languages, tours }
+
+    public init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        self.init(
+            schemaVersion: try c.decodeIfPresent(Int.self, forKey: .schemaVersion) ?? 1,
+            generatedAt: try c.decodeIfPresent(String.self, forKey: .generatedAt) ?? "",
+            freeTourId: try c.decodeIfPresent(String.self, forKey: .freeTourId) ?? "",
+            featuredTourId: try c.decodeIfPresent(String.self, forKey: .featuredTourId) ?? "",
+            languages: try c.decodeIfPresent([String].self, forKey: .languages) ?? [],
+            tours: try c.decode([Tour].self, forKey: .tours))
     }
 
     public var themedTours: [Tour] { tours.filter { $0.kind == .themed } }

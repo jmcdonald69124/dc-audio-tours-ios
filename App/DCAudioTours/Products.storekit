@@ -35,6 +35,21 @@
     {
       "displayPrice": "3.99",
       "familyShareable": false,
+      "internalID": "90922BD2-7980-5CF0-9F8B-19BD8B697EF2",
+      "localizations": [
+        {
+          "description": "Full audio tour: Museums & Monuments.",
+          "displayName": "Museums & Monuments",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.fettink.dcaudiotours.tour.museums_monuments",
+      "referenceName": "Museums & Monuments",
+      "type": "NonConsumable"
+    },
+    {
+      "displayPrice": "3.99",
+      "familyShareable": false,
       "internalID": "DC3E49F9-AA2E-561A-A647-79A2C380334B",
       "localizations": [
         {

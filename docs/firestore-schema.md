@@ -7,7 +7,7 @@ not its models.
 ## Content (public read, server-only write)
 
 ```
-catalog/meta                          { schemaVersion, generatedAt, freeTourId, languages[] }
+catalog/meta                          { schemaVersion, generatedAt, freeTourId, featuredTourId, languages[] }
 
 tours/{tourId}                        { kind: "themed"|"area", isFree, title{lang}, tagline{lang}, marketing{lang}?,
                                         accentLine?, stopCount, route? { details, metricsEstimated, totalMeters,

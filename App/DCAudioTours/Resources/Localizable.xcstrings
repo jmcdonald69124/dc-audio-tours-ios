@@ -425,6 +425,59 @@
         }
       }
     },
+    "%lld stops · %lld exhibits inside · first %lld stops free": {
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Stopps · %lld Exponate drinnen · erste %lld Stopps gratis"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld stops · %lld exhibits inside · first %lld stops free"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld paradas · %lld exhibiciones por dentro · primeras %lld paradas gratis"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld arrêts · %lld expositions à l'intérieur · %lld premiers arrêts gratuits"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lldストップ · 館内の展示%lld件 · 最初の%lldストップは無料"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld개 정류장 · 실내 전시 %lld곳 · 처음 %lld개 정류장 무료"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld paradas · %lld exposições por dentro · primeiras %lld paradas grátis"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld个站点 · 馆内%lld处展品 · 前%lld站免费"
+          }
+        }
+      }
+    },
     "%lld stops · %lld exhibits inside · first stop free": {
       "extractionState": "manual",
       "localizations": {
@@ -474,6 +527,59 @@
           "stringUnit": {
             "state": "translated",
             "value": "%lld个站点 · 馆内%lld处展品 · 第一站免费"
+          }
+        }
+      }
+    },
+    "%lld stops · first %lld stops free": {
+      "extractionState": "manual",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld Stopps · erste %lld Stopps gratis"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld stops · first %lld stops free"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld paradas · primeras %lld paradas gratis"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld arrêts · %lld premiers arrêts gratuits"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lldストップ · 最初の%lldストップは無料"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld개 정류장 · 처음 %lld개 정류장 무료"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld paradas · primeiras %lld paradas grátis"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld个站点 · 前%lld站免费"
           }
         }
       }

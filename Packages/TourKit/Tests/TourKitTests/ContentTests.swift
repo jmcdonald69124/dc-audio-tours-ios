@@ -105,7 +105,7 @@ struct CatalogTests {
     @Test func everyFreeTourStopLinksToItsOfficialSite() {
         let tour = catalog.tours.first { $0.id == "museums-monuments" }
         let missing = (tour?.stops ?? []).filter { $0.officialUrl?.scheme != "https" }.map(\.id)
-        #expect(missing.isEmpty, "free-tour stops without an official link: \(missing)")
+        #expect(missing.isEmpty, "Museums & Monuments stops without an official link: \(missing)")
     }
 
     @Test func museumsTourGuidesInsideItsMuseums() {
@@ -159,10 +159,22 @@ struct AccessPolicyTests {
         }
     }
 
-    @Test func theFreeTourIsFullyUnlocked() throws {
-        let free = try #require(catalog.tour(id: catalog.freeTourId))
-        #expect(policy.access(to: free, entitlements: .none) == .free)
-        for stop in free.stops { #expect(policy.access(to: stop, entitlements: .none).isUnlocked) }
+    @Test func museumsAndMonumentsIsPaidWithItsFirstThreeStopsFree() throws {
+        #expect(catalog.freeTourId.isEmpty, "no tour is free in full any more")
+        #expect(catalog.featuredTourId == "museums-monuments")
+        let tour = try #require(catalog.tour(id: "museums-monuments"))
+        #expect(tour.freePreviewStops == 3)
+        #expect(policy.access(to: tour, entitlements: .none) == .preview)
+        for stop in tour.stops.prefix(3) { #expect(policy.access(to: stop, entitlements: .none) == .freePreview, "\(stop.id)") }
+        // Same stops the web server refuses without a purchase (tests/server/api.test.js).
+        for id in ["washington-monument", "museums-monuments-lincoln-memorial", "us-capitol", "arlington-cemetery"] {
+            #expect(policy.access(toStopId: id, entitlements: .none) == .locked, "\(id)")
+        }
+        #expect(policy.access(to: tour, entitlements: Entitlements(tourIds: ["museums-monuments"])) == .owned)
+    }
+
+    @Test func otherToursHaveOneFreeStop() {
+        for tour in catalog.tours where tour.id != "museums-monuments" { #expect(tour.freePreviewStops == 1, "\(tour.id)") }
     }
 
     @Test func aPaidTourStaysLockedUntilPurchased() throws {

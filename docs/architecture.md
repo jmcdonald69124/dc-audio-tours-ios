@@ -30,8 +30,10 @@ hop to the main actor. Move to Swift 6 mode once it builds clean.
 
 `AccessPolicy` mirrors `isAudioAllowed` in the web repo's `server/app.js`:
 
-1. The first stop of **every** tour is free (a stop id that is first in any tour is free everywhere).
-2. Every stop of the free tour (`museums-monuments`) is free.
+1. Each tour's free preview stops are free: the first stop, or more where the catalog's `freePreviewStops` says
+   so (Museums & Monuments: the first 3). A stop id that is a preview stop in any tour is free everywhere.
+2. Every stop of a fully free tour is free. There is none now (`freeTourId` is `""`); the rule stays for older
+   catalogs.
 3. Otherwise the listener must own a tour that contains the stop, or the all-access pass.
 
 Stops are shared between tours (area walks reuse themed-tour stops), so ownership is evaluated per
