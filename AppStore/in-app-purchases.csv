@@ -1,0 +1,177 @@
+product_id,language,display_name,description
+com.fettink.dcaudiotours.all,en,All-Access Pass,"Every paid tour, now and later."
+com.fettink.dcaudiotours.all,es,Pase Acceso Total,"Todos los tours de pago, ahora y después."
+com.fettink.dcaudiotours.all,fr,Pass accès illimité,"Toutes les visites payantes, même futures."
+com.fettink.dcaudiotours.all,de,All-Access-Pass,"Alle kostenpflichtigen Touren, auch neue."
+com.fettink.dcaudiotours.all,ja,オールアクセスパス,有料ツアーすべて。今後の新作も含みます。
+com.fettink.dcaudiotours.all,ko,올 액세스 패스,"모든 유료 투어, 앞으로 나올 투어까지."
+com.fettink.dcaudiotours.all,zh,全通票,所有付费导览，包括以后推出的。
+com.fettink.dcaudiotours.all,pt,Passe Acesso Total,"Todos os tours pagos, agora e depois."
+com.fettink.dcaudiotours.starter,en,Starter Bundle,Two tours: Oddities + Food & Markets.
+com.fettink.dcaudiotours.starter,es,Paquete Inicial,Dos tours: Rarezas + Comida y Mercados.
+com.fettink.dcaudiotours.starter,fr,Pack découverte,Deux visites : Curiosités + Gastronomie.
+com.fettink.dcaudiotours.starter,de,Starter-Paket,Zwei Touren: Kuriositäten + Essen & Märkte.
+com.fettink.dcaudiotours.starter,ja,スターターバンドル,2つのツアー：奇妙な場所＋フード
+com.fettink.dcaudiotours.starter,ko,스타터 번들,투어 2개: 기묘한 곳 + 음식과 시장
+com.fettink.dcaudiotours.starter,zh,入门套餐,两条导览：奇趣 + 美食与市场
+com.fettink.dcaudiotours.starter,pt,Pacote Inicial,Dois tours: Curiosidades + Comida.
+com.fettink.dcaudiotours.tour.museums_monuments,en,Museums & Monuments,Full audio tour in 8 languages.
+com.fettink.dcaudiotours.tour.museums_monuments,es,Museos y Monumentos en Metro,"Tour completo en audio, en 8 idiomas."
+com.fettink.dcaudiotours.tour.museums_monuments,fr,Musées et Monuments en Métro,Visite audio complète en 8 langues.
+com.fettink.dcaudiotours.tour.museums_monuments,de,Museen & Denkmäler,Komplette Audiotour in 8 Sprachen.
+com.fettink.dcaudiotours.tour.museums_monuments,ja,地下鉄で巡る博物館とモニュメント,8言語の音声ツアー全編。
+com.fettink.dcaudiotours.tour.museums_monuments,ko,지하철로 떠나는 박물관 & 기념물 투어,8개 언어 오디오 투어 전체.
+com.fettink.dcaudiotours.tour.museums_monuments,zh,乘地铁游览博物馆与纪念碑,完整语音导览，8 种语言。
+com.fettink.dcaudiotours.tour.museums_monuments,pt,Museus e Monumentos de Metrô,"Tour completo em áudio, em 8 idiomas."
+com.fettink.dcaudiotours.tour.oddities,en,DC Oddities,Full audio tour in 8 languages.
+com.fettink.dcaudiotours.tour.oddities,es,Las Rarezas de DC en Metro,"Tour completo en audio, en 8 idiomas."
+com.fettink.dcaudiotours.tour.oddities,fr,DC Insolite en Métro,Visite audio complète en 8 langues.
+com.fettink.dcaudiotours.tour.oddities,de,DC Kuriositäten mit der Metro,Komplette Audiotour in 8 Sprachen.
+com.fettink.dcaudiotours.tour.oddities,ja,地下鉄で巡るDCの奇妙な場所,8言語の音声ツアー全編。
+com.fettink.dcaudiotours.tour.oddities,ko,지하철로 떠나는 DC 기묘한 명소 투어,8개 언어 오디오 투어 전체.
+com.fettink.dcaudiotours.tour.oddities,zh,乘地铁游览DC奇异之地,完整语音导览，8 种语言。
+com.fettink.dcaudiotours.tour.oddities,pt,DC Oddities de Metrô,"Tour completo em áudio, em 8 idiomas."
+com.fettink.dcaudiotours.tour.music_lovers,en,DC Music Lovers,Full audio tour in 8 languages.
+com.fettink.dcaudiotours.tour.music_lovers,es,DC para Amantes de la Música,"Tour completo en audio, en 8 idiomas."
+com.fettink.dcaudiotours.tour.music_lovers,fr,DC Musique en Métro,Visite audio complète en 8 langues.
+com.fettink.dcaudiotours.tour.music_lovers,de,DC Musik per Metro,Komplette Audiotour in 8 Sprachen.
+com.fettink.dcaudiotours.tour.music_lovers,ja,地下鉄で巡るDCの音楽史,8言語の音声ツアー全編。
+com.fettink.dcaudiotours.tour.music_lovers,ko,지하철로 떠나는 DC 음악 투어,8개 언어 오디오 투어 전체.
+com.fettink.dcaudiotours.tour.music_lovers,zh,乘地铁游览DC音乐之旅,完整语音导览，8 种语言。
+com.fettink.dcaudiotours.tour.music_lovers,pt,DC Amantes da Música de Metrô,"Tour completo em áudio, em 8 idiomas."
+com.fettink.dcaudiotours.tour.civil_rights,en,DC Civil Rights History,Full audio tour in 8 languages.
+com.fettink.dcaudiotours.tour.civil_rights,es,Derechos Civiles en DC,"Tour completo en audio, en 8 idiomas."
+com.fettink.dcaudiotours.tour.civil_rights,fr,Droits civiques à DC,Visite audio complète en 8 langues.
+com.fettink.dcaudiotours.tour.civil_rights,de,DC Bürgerrechtsgeschichte,Komplette Audiotour in 8 Sprachen.
+com.fettink.dcaudiotours.tour.civil_rights,ja,地下鉄で巡るDC公民権の歴史,8言語の音声ツアー全編。
+com.fettink.dcaudiotours.tour.civil_rights,ko,지하철로 떠나는 DC 민권 역사 투어,8개 언어 오디오 투어 전체.
+com.fettink.dcaudiotours.tour.civil_rights,zh,乘地铁游览DC民权历史,完整语音导览，8 种语言。
+com.fettink.dcaudiotours.tour.civil_rights,pt,Direitos Civis em DC,"Tour completo em áudio, em 8 idiomas."
+com.fettink.dcaudiotours.tour.spy_espionage,en,DC Spy & Espionage,Full audio tour in 8 languages.
+com.fettink.dcaudiotours.tour.spy_espionage,es,Espionaje y Espías de DC,"Tour completo en audio, en 8 idiomas."
+com.fettink.dcaudiotours.tour.spy_espionage,fr,Espionnage à DC en Métro,Visite audio complète en 8 langues.
+com.fettink.dcaudiotours.tour.spy_espionage,de,DC Spionage per Metro,Komplette Audiotour in 8 Sprachen.
+com.fettink.dcaudiotours.tour.spy_espionage,ja,地下鉄で巡るDCスパイ&諜報ツアー,8言語の音声ツアー全編。
+com.fettink.dcaudiotours.tour.spy_espionage,ko,지하철로 떠나는 DC 스파이 & 첩보 투어,8개 언어 오디오 투어 전체.
+com.fettink.dcaudiotours.tour.spy_espionage,zh,乘地铁游览DC间谍与谍报,完整语音导览，8 种语言。
+com.fettink.dcaudiotours.tour.spy_espionage,pt,Espionagem em DC de Metrô,"Tour completo em áudio, em 8 idiomas."
+com.fettink.dcaudiotours.tour.cherry_blossoms,en,DC Cherry Blossoms & Gardens,Full audio tour in 8 languages.
+com.fettink.dcaudiotours.tour.cherry_blossoms,es,Cerezos en Flor y Jardines,"Tour completo en audio, en 8 idiomas."
+com.fettink.dcaudiotours.tour.cherry_blossoms,fr,Cerisiers en fleurs et jardins,Visite audio complète en 8 langues.
+com.fettink.dcaudiotours.tour.cherry_blossoms,de,DC Kirschblüten & Gärten,Komplette Audiotour in 8 Sprachen.
+com.fettink.dcaudiotours.tour.cherry_blossoms,ja,地下鉄で巡るDC桜と庭園ツアー,8言語の音声ツアー全編。
+com.fettink.dcaudiotours.tour.cherry_blossoms,ko,지하철로 떠나는 DC 벚꽃 & 정원 투어,8개 언어 오디오 투어 전체.
+com.fettink.dcaudiotours.tour.cherry_blossoms,zh,乘地铁游览DC樱花与花园,完整语音导览，8 种语言。
+com.fettink.dcaudiotours.tour.cherry_blossoms,pt,Cerejeiras e Jardins de DC,"Tour completo em áudio, em 8 idiomas."
+com.fettink.dcaudiotours.tour.architecture,en,DC Architecture & Design,Full audio tour in 8 languages.
+com.fettink.dcaudiotours.tour.architecture,es,Arquitectura y Diseño de DC,"Tour completo en audio, en 8 idiomas."
+com.fettink.dcaudiotours.tour.architecture,fr,Architecture et Design de DC,Visite audio complète en 8 langues.
+com.fettink.dcaudiotours.tour.architecture,de,DC Architektur & Design,Komplette Audiotour in 8 Sprachen.
+com.fettink.dcaudiotours.tour.architecture,ja,地下鉄で巡るDC建築&デザインツアー,8言語の音声ツアー全編。
+com.fettink.dcaudiotours.tour.architecture,ko,지하철로 떠나는 DC 건축 & 디자인 투어,8개 언어 오디오 투어 전체.
+com.fettink.dcaudiotours.tour.architecture,zh,乘地铁游览DC建筑与设计,完整语音导览，8 种语言。
+com.fettink.dcaudiotours.tour.architecture,pt,Arquitetura e Design de DC,"Tour completo em áudio, em 8 idiomas."
+com.fettink.dcaudiotours.tour.food_markets,en,DC Food & Markets,Full audio tour in 8 languages.
+com.fettink.dcaudiotours.tour.food_markets,es,Comida y Mercados de DC,"Tour completo en audio, en 8 idiomas."
+com.fettink.dcaudiotours.tour.food_markets,fr,Gastronomie et Marchés de DC,Visite audio complète en 8 langues.
+com.fettink.dcaudiotours.tour.food_markets,de,DC Essen & Märkte per Metro,Komplette Audiotour in 8 Sprachen.
+com.fettink.dcaudiotours.tour.food_markets,ja,地下鉄で巡るDCフード&マーケットツアー,8言語の音声ツアー全編。
+com.fettink.dcaudiotours.tour.food_markets,ko,지하철로 떠나는 DC 음식 & 마켓 투어,8개 언어 오디오 투어 전체.
+com.fettink.dcaudiotours.tour.food_markets,zh,乘地铁游览DC美食与市场,完整语音导览，8 种语言。
+com.fettink.dcaudiotours.tour.food_markets,pt,Comida e Mercados de DC,"Tour completo em áudio, em 8 idiomas."
+com.fettink.dcaudiotours.tour.haunted_dc,en,Haunted DC,Full audio tour in 8 languages.
+com.fettink.dcaudiotours.tour.haunted_dc,es,DC Embrujado en Metro,"Tour completo en audio, en 8 idiomas."
+com.fettink.dcaudiotours.tour.haunted_dc,fr,DC Hanté en Métro,Visite audio complète en 8 langues.
+com.fettink.dcaudiotours.tour.haunted_dc,de,Geisterhaftes DC per Metro,Komplette Audiotour in 8 Sprachen.
+com.fettink.dcaudiotours.tour.haunted_dc,ja,地下鉄で巡る幽霊のDCツアー,8言語の音声ツアー全編。
+com.fettink.dcaudiotours.tour.haunted_dc,ko,지하철로 떠나는 유령의 DC 투어,8개 언어 오디오 투어 전체.
+com.fettink.dcaudiotours.tour.haunted_dc,zh,乘地铁游览闹鬼的DC,完整语音导览，8 种语言。
+com.fettink.dcaudiotours.tour.haunted_dc,pt,DC Assombrado de Metrô,"Tour completo em áudio, em 8 idiomas."
+com.fettink.dcaudiotours.tour.street_art,en,DC Street Art & Murals,Full audio tour in 8 languages.
+com.fettink.dcaudiotours.tour.street_art,es,Arte Callejero y Murales de DC,"Tour completo en audio, en 8 idiomas."
+com.fettink.dcaudiotours.tour.street_art,fr,Art de Rue et Fresques de DC,Visite audio complète en 8 langues.
+com.fettink.dcaudiotours.tour.street_art,de,DC Street Art & Wandbilder,Komplette Audiotour in 8 Sprachen.
+com.fettink.dcaudiotours.tour.street_art,ja,地下鉄で巡るDCストリートアート&壁画ツアー,8言語の音声ツアー全編。
+com.fettink.dcaudiotours.tour.street_art,ko,지하철로 떠나는 DC 스트리트 아트 & 벽화 투어,8개 언어 오디오 투어 전체.
+com.fettink.dcaudiotours.tour.street_art,zh,乘地铁游览DC街头艺术与壁画,完整语音导览，8 种语言。
+com.fettink.dcaudiotours.tour.street_art,pt,Arte de Rua e Murais de DC,"Tour completo em áudio, em 8 idiomas."
+com.fettink.dcaudiotours.tour.film_tv,en,DC Film & TV Locations,Full audio tour in 8 languages.
+com.fettink.dcaudiotours.tour.film_tv,es,Locaciones de Cine y TV de DC,"Tour completo en audio, en 8 idiomas."
+com.fettink.dcaudiotours.tour.film_tv,fr,Lieux de Tournage de DC,Visite audio complète en 8 langues.
+com.fettink.dcaudiotours.tour.film_tv,de,DC Film- & TV-Drehorte,Komplette Audiotour in 8 Sprachen.
+com.fettink.dcaudiotours.tour.film_tv,ja,地下鉄で巡るDC映画&テレビロケ地ツアー,8言語の音声ツアー全編。
+com.fettink.dcaudiotours.tour.film_tv,ko,지하철로 떠나는 DC 영화 & TV 촬영지 투어,8개 언어 오디오 투어 전체.
+com.fettink.dcaudiotours.tour.film_tv,zh,乘地铁游览DC影视取景地,完整语音导览，8 种语言。
+com.fettink.dcaudiotours.tour.film_tv,pt,Locações de Cinema e TV de DC,"Tour completo em áudio, em 8 idiomas."
+com.fettink.dcaudiotours.tour.presidential,en,Presidential History,Full audio tour in 8 languages.
+com.fettink.dcaudiotours.tour.presidential,es,Historia Presidencial en Metro,"Tour completo en audio, en 8 idiomas."
+com.fettink.dcaudiotours.tour.presidential,fr,Histoire Présidentielle,Visite audio complète en 8 langues.
+com.fettink.dcaudiotours.tour.presidential,de,Präsidentengeschichte,Komplette Audiotour in 8 Sprachen.
+com.fettink.dcaudiotours.tour.presidential,ja,地下鉄で巡る大統領の歴史,8言語の音声ツアー全編。
+com.fettink.dcaudiotours.tour.presidential,ko,지하철로 떠나는 대통령 역사 투어,8개 언어 오디오 투어 전체.
+com.fettink.dcaudiotours.tour.presidential,zh,乘地铁探索总统历史,完整语音导览，8 种语言。
+com.fettink.dcaudiotours.tour.presidential,pt,História Presidencial de Metrô,"Tour completo em áudio, em 8 idiomas."
+com.fettink.dcaudiotours.tour.secret_washington,en,Secret Washington,Full audio tour in 8 languages.
+com.fettink.dcaudiotours.tour.secret_washington,es,El Washington Secreto,"Tour completo en audio, en 8 idiomas."
+com.fettink.dcaudiotours.tour.secret_washington,fr,Le Washington Secret,Visite audio complète en 8 langues.
+com.fettink.dcaudiotours.tour.secret_washington,de,Das geheime Washington,Komplette Audiotour in 8 Sprachen.
+com.fettink.dcaudiotours.tour.secret_washington,ja,シークレット・ワシントン,8言語の音声ツアー全編。
+com.fettink.dcaudiotours.tour.secret_washington,ko,시크릿 워싱턴,8개 언어 오디오 투어 전체.
+com.fettink.dcaudiotours.tour.secret_washington,zh,秘密华盛顿,完整语音导览，8 种语言。
+com.fettink.dcaudiotours.tour.secret_washington,pt,A Washington Secreta,"Tour completo em áudio, em 8 idiomas."
+com.fettink.dcaudiotours.tour.area_national_mall,en,The National Mall,Full audio tour in 8 languages.
+com.fettink.dcaudiotours.tour.area_national_mall,es,El National Mall,"Tour completo en audio, en 8 idiomas."
+com.fettink.dcaudiotours.tour.area_national_mall,fr,Le National Mall,Visite audio complète en 8 langues.
+com.fettink.dcaudiotours.tour.area_national_mall,de,Die National Mall,Komplette Audiotour in 8 Sprachen.
+com.fettink.dcaudiotours.tour.area_national_mall,ja,ナショナル・モール,8言語の音声ツアー全編。
+com.fettink.dcaudiotours.tour.area_national_mall,ko,내셔널 몰,8개 언어 오디오 투어 전체.
+com.fettink.dcaudiotours.tour.area_national_mall,zh,国家广场,完整语音导览，8 种语言。
+com.fettink.dcaudiotours.tour.area_national_mall,pt,O National Mall,"Tour completo em áudio, em 8 idiomas."
+com.fettink.dcaudiotours.tour.area_tidal_basin,en,Monuments & the Tidal Basin,Full audio tour in 8 languages.
+com.fettink.dcaudiotours.tour.area_tidal_basin,es,Monumentos y el Tidal Basin,"Tour completo en audio, en 8 idiomas."
+com.fettink.dcaudiotours.tour.area_tidal_basin,fr,Mémoriaux et le Tidal Basin,Visite audio complète en 8 langues.
+com.fettink.dcaudiotours.tour.area_tidal_basin,de,Denkmäler & das Tidal Basin,Komplette Audiotour in 8 Sprachen.
+com.fettink.dcaudiotours.tour.area_tidal_basin,ja,記念碑とタイダル・ベイスン,8言語の音声ツアー全編。
+com.fettink.dcaudiotours.tour.area_tidal_basin,ko,기념물과 타이달 베이슨,8개 언어 오디오 투어 전체.
+com.fettink.dcaudiotours.tour.area_tidal_basin,zh,纪念碑与潮汐湖,完整语音导览，8 种语言。
+com.fettink.dcaudiotours.tour.area_tidal_basin,pt,Monumentos e o Tidal Basin,"Tour completo em áudio, em 8 idiomas."
+com.fettink.dcaudiotours.tour.area_capitol_hill,en,Capitol Hill,Full audio tour in 8 languages.
+com.fettink.dcaudiotours.tour.area_capitol_hill,es,Capitol Hill,"Tour completo en audio, en 8 idiomas."
+com.fettink.dcaudiotours.tour.area_capitol_hill,fr,Capitol Hill,Visite audio complète en 8 langues.
+com.fettink.dcaudiotours.tour.area_capitol_hill,de,Capitol Hill,Komplette Audiotour in 8 Sprachen.
+com.fettink.dcaudiotours.tour.area_capitol_hill,ja,キャピトル・ヒル,8言語の音声ツアー全編。
+com.fettink.dcaudiotours.tour.area_capitol_hill,ko,캐피톨 힐,8개 언어 오디오 투어 전체.
+com.fettink.dcaudiotours.tour.area_capitol_hill,zh,国会山,完整语音导览，8 种语言。
+com.fettink.dcaudiotours.tour.area_capitol_hill,pt,Capitol Hill,"Tour completo em áudio, em 8 idiomas."
+com.fettink.dcaudiotours.tour.area_penn_quarter,en,Penn Quarter & Downtown,Full audio tour in 8 languages.
+com.fettink.dcaudiotours.tour.area_penn_quarter,es,Penn Quarter y el centro,"Tour completo en audio, en 8 idiomas."
+com.fettink.dcaudiotours.tour.area_penn_quarter,fr,Penn Quarter et centre-ville,Visite audio complète en 8 langues.
+com.fettink.dcaudiotours.tour.area_penn_quarter,de,Penn Quarter & Downtown,Komplette Audiotour in 8 Sprachen.
+com.fettink.dcaudiotours.tour.area_penn_quarter,ja,ペン・クォーターとダウンタウン,8言語の音声ツアー全編。
+com.fettink.dcaudiotours.tour.area_penn_quarter,ko,펜 쿼터 & 다운타운,8개 언어 오디오 투어 전체.
+com.fettink.dcaudiotours.tour.area_penn_quarter,zh,宾州区与市中心,完整语音导览，8 种语言。
+com.fettink.dcaudiotours.tour.area_penn_quarter,pt,Penn Quarter e o Centro,"Tour completo em áudio, em 8 idiomas."
+com.fettink.dcaudiotours.tour.area_u_street,en,U Street & Shaw,Full audio tour in 8 languages.
+com.fettink.dcaudiotours.tour.area_u_street,es,U Street y Shaw,"Tour completo en audio, en 8 idiomas."
+com.fettink.dcaudiotours.tour.area_u_street,fr,U Street et Shaw,Visite audio complète en 8 langues.
+com.fettink.dcaudiotours.tour.area_u_street,de,U Street & Shaw,Komplette Audiotour in 8 Sprachen.
+com.fettink.dcaudiotours.tour.area_u_street,ja,Uストリートとショウ,8言語の音声ツアー全編。
+com.fettink.dcaudiotours.tour.area_u_street,ko,U 스트리트 & 쇼,8개 언어 오디오 투어 전체.
+com.fettink.dcaudiotours.tour.area_u_street,zh,U街与肖区,完整语音导览，8 种语言。
+com.fettink.dcaudiotours.tour.area_u_street,pt,U Street e Shaw,"Tour completo em áudio, em 8 idiomas."
+com.fettink.dcaudiotours.tour.area_dupont,en,Dupont Circle & Embassy Row,Full audio tour in 8 languages.
+com.fettink.dcaudiotours.tour.area_dupont,es,Dupont Circle y Embassy Row,"Tour completo en audio, en 8 idiomas."
+com.fettink.dcaudiotours.tour.area_dupont,fr,Dupont Circle et Embassy Row,Visite audio complète en 8 langues.
+com.fettink.dcaudiotours.tour.area_dupont,de,Dupont Circle & Embassy Row,Komplette Audiotour in 8 Sprachen.
+com.fettink.dcaudiotours.tour.area_dupont,ja,デュポン・サークルとエンバシー・ロウ,8言語の音声ツアー全編。
+com.fettink.dcaudiotours.tour.area_dupont,ko,듀폰 서클 & 엠버시 로,8개 언어 오디오 투어 전체.
+com.fettink.dcaudiotours.tour.area_dupont,zh,杜邦圆环与使馆区,完整语音导览，8 种语言。
+com.fettink.dcaudiotours.tour.area_dupont,pt,Dupont Circle e Embassy Row,"Tour completo em áudio, em 8 idiomas."
+com.fettink.dcaudiotours.tour.area_georgetown,en,Georgetown,Full audio tour in 8 languages.
+com.fettink.dcaudiotours.tour.area_georgetown,es,Georgetown,"Tour completo en audio, en 8 idiomas."
+com.fettink.dcaudiotours.tour.area_georgetown,fr,Georgetown,Visite audio complète en 8 langues.
+com.fettink.dcaudiotours.tour.area_georgetown,de,Georgetown,Komplette Audiotour in 8 Sprachen.
+com.fettink.dcaudiotours.tour.area_georgetown,ja,ジョージタウン,8言語の音声ツアー全編。
+com.fettink.dcaudiotours.tour.area_georgetown,ko,조지타운,8개 언어 오디오 투어 전체.
+com.fettink.dcaudiotours.tour.area_georgetown,zh,乔治城,完整语音导览，8 种语言。
+com.fettink.dcaudiotours.tour.area_georgetown,pt,Georgetown,"Tour completo em áudio, em 8 idiomas."

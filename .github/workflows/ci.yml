@@ -12,6 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/check-strings.py
+      - run: python3 scripts/build-appstore-metadata.py --check
 
   # Pure-Swift core: models, access rules, geofence planner, and data-quality checks on the
   # bundled content. Runs on Linux, so it is fast and cheap.

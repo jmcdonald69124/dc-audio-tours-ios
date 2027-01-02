@@ -1,0 +1,233 @@
+{
+  "_comment": "App Store listing text per language. scripts/build-appstore-metadata.py checks Apple's limits and writes AppStore/metadata/<locale>/*.txt (fastlane deliver layout) plus the in-app purchase names.",
+  "urls": {
+    "support": "https://dcaudiotours.com/faq",
+    "marketing": "https://dcaudiotours.com/",
+    "privacy": {
+      "en": "https://dcaudiotours.com/privacy",
+      "es": "https://dcaudiotours.com/es/privacy",
+      "fr": "https://dcaudiotours.com/fr/privacy",
+      "de": "https://dcaudiotours.com/de/privacy",
+      "ja": "https://dcaudiotours.com/ja/privacy",
+      "ko": "https://dcaudiotours.com/ko/privacy",
+      "zh": "https://dcaudiotours.com/zh/privacy",
+      "pt": "https://dcaudiotours.com/pt/privacy"
+    }
+  },
+  "locales": {
+    "en-US": "en",
+    "es-MX": "es",
+    "es-ES": "es",
+    "fr-FR": "fr",
+    "fr-CA": "fr",
+    "de-DE": "de",
+    "ja": "ja",
+    "ko": "ko",
+    "zh-Hans": "zh",
+    "pt-BR": "pt"
+  },
+  "listing": {
+    "en": {
+      "name": "DC Audio Tours",
+      "subtitle": "Self-guided walks & museums",
+      "keywords": "washington,smithsonian,museum,monuments,walking tour,audio guide,national mall,metro,travel,history",
+      "promotional_text": "Walk Washington at your own pace: 20 narrated tours in 8 languages, and the first stop of every tour is free.",
+      "description": "Self-guided audio tours of Washington, DC, narrated in 8 languages.\n\nStart at a Metro station, put your phone in your pocket and listen as you walk. Every stop has narration, a readable transcript and walking directions from the nearest Metro exit. Inside the big museums, the tour takes you room by room to the exhibits worth your time.\n\n20 TOURS\n• 13 themed tours: Museums & Monuments, Secret Washington, DC Oddities, Spy & Espionage, Civil Rights History, Presidential History, Haunted DC, Cherry Blossoms & Gardens, Architecture & Design, Food & Markets, Street Art & Murals, Film & TV Locations, and Music Lovers\n• 7 neighborhood walks: the National Mall, the Tidal Basin, Capitol Hill, Penn Quarter, U Street & Shaw, Dupont Circle & Embassy Row, and Georgetown\n\nMADE FOR WALKING\n• Lock Screen controls, so your phone can stay in your pocket\n• An alert when you reach each stop\n• Walking routes from every Metro exit, and a map of the whole tour\n• Download a tour to listen offline, underground or with a weak signal\n• Distance to the next stop on the Lock Screen and in the Dynamic Island\n\n8 LANGUAGES\nEnglish, Spanish, French, German, Japanese, Korean, Chinese and Portuguese: the narration, the transcripts and the app itself. Switch at any time.\n\nTRY BEFORE YOU BUY\nThe first stop of every tour is free. Each tour is a one-time purchase, with no subscription, and the Starter Bundle and All-Access Pass cover several tours for less. Bought a tour on dcaudiotours.com? Restore it in the app with your email.\n\nDC Audio Tours is independent and is not affiliated with WMATA, the Smithsonian Institution or the National Park Service."
+    },
+    "es": {
+      "name": "DC Audio Tours",
+      "subtitle": "Audioguía de Washington",
+      "keywords": "washington,smithsonian,museo,monumentos,tour a pie,audioguía,national mall,metro,viaje,historia",
+      "promotional_text": "Recorre Washington a tu ritmo: 20 tours narrados en 8 idiomas, y la primera parada de cada tour es gratis.",
+      "description": "Audioguías autoguiadas de Washington D. C., narradas en 8 idiomas, incluido el español.\n\nEmpieza en una estación de metro, guarda el teléfono en el bolsillo y escucha mientras caminas. Cada parada tiene narración, el texto para leer e indicaciones a pie desde la salida de metro más cercana. Dentro de los grandes museos, el tour te lleva sala por sala a lo que de verdad vale la pena ver.\n\n20 TOURS\n• 13 tours temáticos: Museos y Monumentos, Washington Secreto, Rarezas de DC, Espionaje, Derechos Civiles, Historia Presidencial, DC Embrujado, Cerezos en Flor y Jardines, Arquitectura y Diseño, Comida y Mercados, Arte Callejero y Murales, Cine y TV, y Música\n• 7 paseos por barrios: el National Mall, el Tidal Basin, Capitol Hill, Penn Quarter, U Street y Shaw, Dupont Circle y Embassy Row, y Georgetown\n\nPENSADA PARA CAMINAR\n• Controles en la pantalla de bloqueo, para que el teléfono se quede en el bolsillo\n• Un aviso al llegar a cada parada\n• Rutas a pie desde cada salida de metro y un mapa de todo el tour\n• Descarga un tour para escucharlo sin conexión, bajo tierra o con poca señal\n• La distancia a la siguiente parada en la pantalla de bloqueo y en la Dynamic Island\n\n8 IDIOMAS\nEspañol, inglés, francés, alemán, japonés, coreano, chino y portugués: la narración, los textos y la propia app. Cambia de idioma cuando quieras.\n\nPRUEBA ANTES DE COMPRAR\nLa primera parada de cada tour es gratis. Cada tour es un pago único, sin suscripción, y el Paquete Inicial y el Pase Acceso Total incluyen varios tours por menos. ¿Compraste un tour en dcaudiotours.com? Restáuralo en la app con tu correo.\n\nDC Audio Tours es independiente y no está afiliada a WMATA, la Smithsonian Institution ni el National Park Service."
+    },
+    "fr": {
+      "name": "DC Audio Tours",
+      "subtitle": "Visites audio de Washington",
+      "keywords": "washington,smithsonian,musée,monuments,visite à pied,audioguide,national mall,métro,voyage,histoire",
+      "promotional_text": "Découvrez Washington à votre rythme : 20 visites commentées en 8 langues, et le premier arrêt de chaque visite est gratuit.",
+      "description": "Visites audio autoguidées de Washington, commentées en 8 langues, dont le français.\n\nCommencez à une station de métro, rangez votre téléphone dans la poche et écoutez en marchant. Chaque arrêt propose un commentaire, le texte à lire et l’itinéraire à pied depuis la sortie de métro la plus proche. Dans les grands musées, la visite vous guide salle par salle vers les pièces qui valent le détour.\n\n20 VISITES\n• 13 visites thématiques : Musées et Monuments, Washington Secret, Curiosités de DC, Espionnage, Droits civiques, Histoire présidentielle, DC hanté, Cerisiers en fleurs et Jardins, Architecture et Design, Gastronomie et Marchés, Art urbain et Fresques, Lieux de tournage, et Musique\n• 7 balades de quartier : le National Mall, le Tidal Basin, Capitol Hill, Penn Quarter, U Street et Shaw, Dupont Circle et Embassy Row, et Georgetown\n\nPENSÉE POUR LA MARCHE\n• Commandes sur l’écran verrouillé : le téléphone reste dans la poche\n• Une alerte à l’arrivée à chaque arrêt\n• Itinéraires à pied depuis chaque sortie de métro et carte de toute la visite\n• Téléchargez une visite pour l’écouter hors ligne, sous terre ou avec peu de réseau\n• La distance jusqu’au prochain arrêt sur l’écran verrouillé et dans la Dynamic Island\n\n8 LANGUES\nFrançais, anglais, espagnol, allemand, japonais, coréen, chinois et portugais : le commentaire, les textes et l’app elle-même. Changez de langue à tout moment.\n\nESSAYEZ AVANT D’ACHETER\nLe premier arrêt de chaque visite est gratuit. Chaque visite est un achat unique, sans abonnement, et le Pack découverte et le Pass accès illimité regroupent plusieurs visites pour moins cher. Vous avez acheté une visite sur dcaudiotours.com ? Restaurez-la dans l’app avec votre e-mail.\n\nDC Audio Tours est indépendant et n’est affilié ni à la WMATA, ni à la Smithsonian Institution, ni au National Park Service."
+    },
+    "de": {
+      "name": "DC Audio Tours",
+      "subtitle": "Audiotouren durch Washington",
+      "keywords": "washington,smithsonian,museum,denkmäler,rundgang,audioguide,national mall,metro,reise,geschichte",
+      "promotional_text": "Washington in Ihrem Tempo: 20 Audiotouren in 8 Sprachen, und der erste Stopp jeder Tour ist kostenlos.",
+      "description": "Selbstgeführte Audiotouren durch Washington, D.C., erzählt in 8 Sprachen, auch auf Deutsch.\n\nStarten Sie an einer Metrostation, stecken Sie das Handy in die Tasche und hören Sie beim Gehen zu. Jeder Stopp bietet Erzählung, einen Text zum Mitlesen und den Fußweg vom nächsten Metro-Ausgang. In den großen Museen führt Sie die Tour Raum für Raum zu den Stücken, die sich wirklich lohnen.\n\n20 TOUREN\n• 13 Thementouren: Museen & Denkmäler, Geheimes Washington, Kuriositäten, Spionage, Bürgerrechte, Präsidenten, Spuk in DC, Kirschblüten & Gärten, Architektur & Design, Essen & Märkte, Street Art & Wandbilder, Film- & TV-Drehorte und Musik\n• 7 Viertelspaziergänge: die National Mall, das Tidal Basin, Capitol Hill, Penn Quarter, U Street & Shaw, Dupont Circle & Embassy Row und Georgetown\n\nGEMACHT ZUM GEHEN\n• Steuerung auf dem Sperrbildschirm, damit das Handy in der Tasche bleiben kann\n• Ein Hinweis, wenn Sie einen Stopp erreichen\n• Fußwege von jedem Metro-Ausgang und eine Karte der ganzen Tour\n• Touren herunterladen und offline hören, auch unter der Erde oder bei schwachem Netz\n• Entfernung zum nächsten Stopp auf dem Sperrbildschirm und in der Dynamic Island\n\n8 SPRACHEN\nDeutsch, Englisch, Spanisch, Französisch, Japanisch, Koreanisch, Chinesisch und Portugiesisch: Erzählung, Texte und die App selbst. Jederzeit umschaltbar.\n\nERST TESTEN, DANN KAUFEN\nDer erste Stopp jeder Tour ist kostenlos. Jede Tour ist ein einmaliger Kauf ohne Abo, und das Starter-Paket und der All-Access-Pass enthalten mehrere Touren günstiger. Eine Tour auf dcaudiotours.com gekauft? In der App mit Ihrer E-Mail wiederherstellen.\n\nDC Audio Tours ist unabhängig und steht in keiner Verbindung zu WMATA, der Smithsonian Institution oder dem National Park Service."
+    },
+    "ja": {
+      "name": "DC Audio Tours",
+      "subtitle": "ワシントンDCの音声ガイド",
+      "keywords": "ワシントン,スミソニアン,博物館,美術館,記念碑,観光,音声ガイド,散歩,地下鉄,アメリカ旅行,歴史,ホワイトハウス",
+      "promotional_text": "ワシントンDCを自分のペースで。日本語を含む8言語・20のツアー。どのツアーも最初のスポットは無料です。",
+      "description": "ワシントンDCを歩いて巡るセルフガイドの音声ツアー。日本語を含む8言語でナレーションを収録しています。\n\n地下鉄の駅から出発し、スマートフォンをポケットに入れたまま、歩きながら聴くだけ。各スポットにはナレーション、読めるテキスト、最寄りの地下鉄出口からの徒歩ルートがあります。大きな博物館の中では、見る価値のある展示へ部屋ごとに案内します。\n\n20のツアー\n・13のテーマツアー：博物館とモニュメント、シークレット・ワシントン、DCの奇妙な場所、スパイと諜報、公民権の歴史、大統領の歴史、幽霊のDC、桜と庭園、建築とデザイン、フードとマーケット、ストリートアートと壁画、映画・テレビのロケ地、音楽\n・7つの街歩き：ナショナル・モール、タイダル・ベイスン、キャピトル・ヒル、ペン・クォーター、UストリートとShaw、デュポン・サークルとエンバシー・ロウ、ジョージタウン\n\n歩くためのアプリ\n・ロック画面で操作でき、スマートフォンはポケットのままでOK\n・各スポットに着くとお知らせ\n・すべての地下鉄出口からの徒歩ルートと、ツアー全体の地図\n・ツアーをダウンロードしてオフラインで再生（地下や電波の弱い場所でも）\n・次のスポットまでの距離をロック画面とDynamic Islandに表示\n\n8言語\n日本語、英語、スペイン語、フランス語、ドイツ語、韓国語、中国語、ポルトガル語。ナレーション、テキスト、アプリの表示すべてに対応し、いつでも切り替えられます。\n\n買う前に試せる\nどのツアーも最初のスポットは無料。各ツアーは買い切りで、サブスクリプションはありません。スターターバンドルとオールアクセスパスなら複数のツアーがお得に。dcaudiotours.com で購入したツアーは、メールアドレスでアプリに復元できます。\n\nDC Audio Tours は独立したサービスで、WMATA、スミソニアン協会、米国国立公園局とは提携していません。"
+    },
+    "ko": {
+      "name": "DC Audio Tours",
+      "subtitle": "워싱턴 DC 오디오 가이드",
+      "keywords": "워싱턴,스미소니언,박물관,미술관,기념관,관광,오디오가이드,도보여행,지하철,미국여행,역사,백악관",
+      "promotional_text": "워싱턴 DC를 내 속도로 걸어 보세요. 한국어를 포함한 8개 언어, 20개 투어. 모든 투어의 첫 장소는 무료입니다.",
+      "description": "워싱턴 DC를 걸으며 듣는 셀프 가이드 오디오 투어. 한국어를 포함한 8개 언어로 해설합니다.\n\n지하철역에서 출발해 휴대폰을 주머니에 넣고 걸으면서 들으세요. 각 장소마다 해설, 읽을 수 있는 텍스트, 가장 가까운 지하철 출구에서의 도보 경로가 있습니다. 큰 박물관 안에서는 꼭 볼 만한 전시로 전시실마다 안내합니다.\n\n투어 20개\n• 테마 투어 13개: 박물관과 기념관, 시크릿 워싱턴, DC의 기묘한 곳들, 스파이와 첩보, 민권 운동의 역사, 대통령의 역사, 유령의 DC, 벚꽃과 정원, 건축과 디자인, 음식과 시장, 거리 예술과 벽화, 영화·TV 촬영지, 음악\n• 동네 산책 7개: 내셔널 몰, 타이들 베이슨, 캐피톨 힐, 펜 쿼터, U 스트리트와 쇼, 듀폰 서클과 엠버시 로, 조지타운\n\n걷기 위해 만든 앱\n• 잠금 화면에서 조작하니 휴대폰은 주머니에 그대로\n• 각 장소에 도착하면 알림\n• 모든 지하철 출구에서의 도보 경로와 투어 전체 지도\n• 투어를 내려받아 오프라인으로 듣기(지하나 신호가 약한 곳에서도)\n• 다음 장소까지의 거리를 잠금 화면과 Dynamic Island에 표시\n\n8개 언어\n한국어, 영어, 스페인어, 프랑스어, 독일어, 일본어, 중국어, 포르투갈어로 해설, 텍스트, 앱 화면을 모두 제공하며 언제든 바꿀 수 있습니다.\n\n사기 전에 들어 보세요\n모든 투어의 첫 장소는 무료입니다. 각 투어는 한 번만 결제하며 구독이 아닙니다. 스타터 번들과 올 액세스 패스로 여러 투어를 더 저렴하게 이용할 수 있습니다. dcaudiotours.com에서 구매한 투어는 이메일로 앱에서 복원할 수 있습니다.\n\nDC Audio Tours는 독립 서비스이며 WMATA, 스미소니언 협회, 미국 국립공원관리청과 제휴 관계가 없습니다."
+    },
+    "zh": {
+      "name": "DC Audio Tours",
+      "subtitle": "华盛顿自助语音导览",
+      "keywords": "华盛顿,史密森尼,博物馆,纪念碑,景点,语音导览,徒步游,地铁,美国旅游,历史,白宫,国家广场",
+      "promotional_text": "按自己的节奏游览华盛顿：20 条导览，支持中文等 8 种语言，每条导览的第一站免费。",
+      "description": "华盛顿特区自助语音导览，提供包括中文在内的 8 种语言讲解。\n\n从地铁站出发，把手机放进口袋，边走边听。每一站都有语音讲解、可阅读的文字，以及从最近地铁出口出发的步行路线。在大型博物馆里，导览会一个展厅一个展厅地带你去看真正值得一看的展品。\n\n20 条导览\n• 13 条主题导览：博物馆与纪念碑、秘密华盛顿、华盛顿奇趣、间谍与谍报、民权历史、总统历史、闹鬼的华盛顿、樱花与花园、建筑与设计、美食与市场、街头艺术与壁画、影视取景地、音乐\n• 7 条街区漫步：国家广场、潮汐湖、国会山、宾州区、U 街与肖区、杜邦环岛与使馆街、乔治城\n\n为步行而设计\n• 锁屏即可控制播放，手机放在口袋里就行\n• 到达每一站时提醒\n• 每个地铁出口的步行路线，以及整条导览的地图\n• 下载导览离线收听，在地下或信号弱时也能用\n• 在锁屏和灵动岛上显示到下一站的距离\n\n8 种语言\n中文、英语、西班牙语、法语、德语、日语、韩语和葡萄牙语：讲解、文字和应用界面全部支持，随时切换。\n\n先试后买\n每条导览的第一站免费。每条导览一次购买，无需订阅；入门套餐和全通票可以更优惠地获得多条导览。在 dcaudiotours.com 购买过导览？用电子邮件即可在应用中恢复。\n\nDC Audio Tours 是独立服务，与 WMATA、史密森尼学会和美国国家公园管理局均无关联。"
+    },
+    "pt": {
+      "name": "DC Audio Tours",
+      "subtitle": "Tours em áudio por Washington",
+      "keywords": "washington,smithsonian,museu,monumentos,passeio a pé,audioguia,national mall,metrô,viagem,história",
+      "promotional_text": "Conheça Washington no seu ritmo: 20 tours narrados em 8 idiomas, e a primeira parada de cada tour é grátis.",
+      "description": "Tours em áudio autoguiados por Washington, D.C., narrados em 8 idiomas, incluindo português.\n\nComece em uma estação de metrô, guarde o celular no bolso e ouça enquanto caminha. Cada parada tem narração, o texto para ler e o caminho a pé desde a saída de metrô mais próxima. Dentro dos grandes museus, o tour leva você sala por sala ao que realmente vale a pena ver.\n\n20 TOURS\n• 13 tours temáticos: Museus e Monumentos, Washington Secreta, Curiosidades de DC, Espionagem, Direitos Civis, História Presidencial, DC Assombrada, Cerejeiras e Jardins, Arquitetura e Design, Comida e Mercados, Arte de Rua e Murais, Cinema e TV, e Música\n• 7 passeios por bairros: o National Mall, o Tidal Basin, Capitol Hill, Penn Quarter, U Street e Shaw, Dupont Circle e Embassy Row, e Georgetown\n\nFEITO PARA CAMINHAR\n• Controles na tela bloqueada, para o celular ficar no bolso\n• Um aviso ao chegar a cada parada\n• Caminhos a pé desde cada saída de metrô e um mapa do tour inteiro\n• Baixe um tour para ouvir offline, no subsolo ou com sinal fraco\n• A distância até a próxima parada na tela bloqueada e na Dynamic Island\n\n8 IDIOMAS\nPortuguês, inglês, espanhol, francês, alemão, japonês, coreano e chinês: a narração, os textos e o próprio app. Troque quando quiser.\n\nEXPERIMENTE ANTES DE COMPRAR\nA primeira parada de cada tour é grátis. Cada tour é uma compra única, sem assinatura, e o Pacote Inicial e o Passe Acesso Total incluem vários tours por menos. Comprou um tour em dcaudiotours.com? Restaure no app com seu e-mail.\n\nDC Audio Tours é independente e não tem afiliação com a WMATA, a Smithsonian Institution ou o National Park Service."
+    }
+  },
+  "purchases": {
+    "all": {
+      "en": [
+        "All-Access Pass",
+        "Every paid tour, now and later."
+      ],
+      "es": [
+        "Pase Acceso Total",
+        "Todos los tours de pago, ahora y después."
+      ],
+      "fr": [
+        "Pass accès illimité",
+        "Toutes les visites payantes, même futures."
+      ],
+      "de": [
+        "All-Access-Pass",
+        "Alle kostenpflichtigen Touren, auch neue."
+      ],
+      "ja": [
+        "オールアクセスパス",
+        "有料ツアーすべて。今後の新作も含みます。"
+      ],
+      "ko": [
+        "올 액세스 패스",
+        "모든 유료 투어, 앞으로 나올 투어까지."
+      ],
+      "zh": [
+        "全通票",
+        "所有付费导览，包括以后推出的。"
+      ],
+      "pt": [
+        "Passe Acesso Total",
+        "Todos os tours pagos, agora e depois."
+      ]
+    },
+    "bundle": {
+      "en": [
+        "Starter Bundle",
+        "Two tours: {tours}."
+      ],
+      "es": [
+        "Paquete Inicial",
+        "Dos tours: {tours}."
+      ],
+      "fr": [
+        "Pack découverte",
+        "Deux visites : {tours}."
+      ],
+      "de": [
+        "Starter-Paket",
+        "Zwei Touren: {tours}."
+      ],
+      "ja": [
+        "スターターバンドル",
+        "2つのツアー：{tours}"
+      ],
+      "ko": [
+        "스타터 번들",
+        "투어 2개: {tours}"
+      ],
+      "zh": [
+        "入门套餐",
+        "两条导览：{tours}"
+      ],
+      "pt": [
+        "Pacote Inicial",
+        "Dois tours: {tours}."
+      ]
+    },
+    "tour": {
+      "en": "Full audio tour in 8 languages.",
+      "es": "Tour completo en audio, en 8 idiomas.",
+      "fr": "Visite audio complète en 8 langues.",
+      "de": "Komplette Audiotour in 8 Sprachen.",
+      "ja": "8言語の音声ツアー全編。",
+      "ko": "8개 언어 오디오 투어 전체.",
+      "zh": "完整语音导览，8 种语言。",
+      "pt": "Tour completo em áudio, em 8 idiomas."
+    },
+    "short_names": {
+      "bundle_tours": {
+        "en": "Oddities + Food & Markets",
+        "es": "Rarezas + Comida y Mercados",
+        "fr": "Curiosités + Gastronomie",
+        "de": "Kuriositäten + Essen & Märkte",
+        "ja": "奇妙な場所＋フード",
+        "ko": "기묘한 곳 + 음식과 시장",
+        "zh": "奇趣 + 美食与市场",
+        "pt": "Curiosidades + Comida"
+      }
+    },
+    "short_tour_names": {
+      "_comment": "In-app purchase names are limited to 30 characters; these replace tour titles that are longer.",
+      "museums-monuments": {
+        "de": "Museen & Denkmäler"
+      },
+      "music-lovers": {
+        "es": "DC para Amantes de la Música"
+      },
+      "civil-rights": {
+        "es": "Derechos Civiles en DC",
+        "fr": "Droits civiques à DC",
+        "de": "DC Bürgerrechtsgeschichte",
+        "pt": "Direitos Civis em DC"
+      },
+      "spy-espionage": {
+        "es": "Espionaje y Espías de DC"
+      },
+      "cherry-blossoms": {
+        "es": "Cerezos en Flor y Jardines",
+        "fr": "Cerisiers en fleurs et jardins",
+        "de": "DC Kirschblüten & Gärten",
+        "pt": "Cerejeiras e Jardins de DC"
+      },
+      "architecture": {
+        "es": "Arquitectura y Diseño de DC",
+        "fr": "Architecture et Design de DC",
+        "de": "DC Architektur & Design",
+        "pt": "Arquitetura e Design de DC"
+      },
+      "food-markets": {
+        "es": "Comida y Mercados de DC",
+        "fr": "Gastronomie et Marchés de DC",
+        "pt": "Comida e Mercados de DC"
+      },
+      "street-art": {
+        "es": "Arte Callejero y Murales de DC",
+        "fr": "Art de Rue et Fresques de DC",
+        "de": "DC Street Art & Wandbilder",
+        "pt": "Arte de Rua e Murais de DC"
+      },
+      "film-tv": {
+        "es": "Locaciones de Cine y TV de DC",
+        "fr": "Lieux de Tournage de DC",
+        "de": "DC Film- & TV-Drehorte",
+        "pt": "Locações de Cinema e TV de DC"
+      },
+      "presidential": {
+        "fr": "Histoire Présidentielle",
+        "de": "Präsidentengeschichte"
+      },
+      "area-penn-quarter": {
+        "fr": "Penn Quarter et centre-ville"
+      }
+    }
+  }
+}
