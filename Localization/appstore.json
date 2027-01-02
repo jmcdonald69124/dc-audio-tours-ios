@@ -177,53 +177,14 @@
     },
     "short_tour_names": {
       "_comment": "In-app purchase names are limited to 30 characters; these replace tour titles that are longer.",
-      "museums-monuments": {
-        "de": "Museen & Denkmäler"
-      },
-      "music-lovers": {
-        "es": "DC para Amantes de la Música"
-      },
       "civil-rights": {
         "es": "Derechos Civiles en DC",
         "fr": "Droits civiques à DC",
-        "de": "DC Bürgerrechtsgeschichte",
         "pt": "Direitos Civis em DC"
-      },
-      "spy-espionage": {
-        "es": "Espionaje y Espías de DC"
       },
       "cherry-blossoms": {
         "es": "Cerezos en Flor y Jardines",
-        "fr": "Cerisiers en fleurs et jardins",
-        "de": "DC Kirschblüten & Gärten",
-        "pt": "Cerejeiras e Jardins de DC"
-      },
-      "architecture": {
-        "es": "Arquitectura y Diseño de DC",
-        "fr": "Architecture et Design de DC",
-        "de": "DC Architektur & Design",
-        "pt": "Arquitetura e Design de DC"
-      },
-      "food-markets": {
-        "es": "Comida y Mercados de DC",
-        "fr": "Gastronomie et Marchés de DC",
-        "pt": "Comida e Mercados de DC"
-      },
-      "street-art": {
-        "es": "Arte Callejero y Murales de DC",
-        "fr": "Art de Rue et Fresques de DC",
-        "de": "DC Street Art & Wandbilder",
-        "pt": "Arte de Rua e Murais de DC"
-      },
-      "film-tv": {
-        "es": "Locaciones de Cine y TV de DC",
-        "fr": "Lieux de Tournage de DC",
-        "de": "DC Film- & TV-Drehorte",
-        "pt": "Locações de Cinema e TV de DC"
-      },
-      "presidential": {
-        "fr": "Histoire Présidentielle",
-        "de": "Präsidentengeschichte"
+        "fr": "Cerisiers en fleurs et jardins"
       },
       "area-penn-quarter": {
         "fr": "Penn Quarter et centre-ville"
