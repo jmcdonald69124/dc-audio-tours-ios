@@ -146,7 +146,7 @@ struct PurchaseSheet: View {
     private var starterTourNames: String {
         let ids = store.productCatalog.bundleProducts.first?.tourIds ?? []
         let names = ids.compactMap { model.tour(id: $0)?.title[model.language] }
-        return names.formatted(.list(type: .and, width: .standard))
+        return names.formatted(.list(type: .and, width: .standard).locale(Formatters.locale))
     }
 
     // MARK: Restore + disclosures

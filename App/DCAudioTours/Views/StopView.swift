@@ -158,7 +158,7 @@ private struct StopContentView: View {
                     VStack(alignment: .leading, spacing: 6) {
                         Label(comfort.name, systemImage: "cup.and.saucer")
                             .font(EdFont.serif(18, relativeTo: .headline)).foregroundStyle(Ed.textStrong)
-                        Text(comfort.note).font(.system(size: 14)).foregroundStyle(Ed.textMuted)
+                        Text(comfort.note[model.language]).font(.system(size: 14)).foregroundStyle(Ed.textMuted)
                     }
                     .frame(maxWidth: .infinity, alignment: .leading)
                     .card()

@@ -64,7 +64,10 @@ public struct LocalizedText: Codable, Hashable, Sendable {
     public init(_ values: [String: String]) { self.values = values }
 
     public init(from decoder: Decoder) throws {
-        values = try decoder.singleValueContainer().decode([String: String].self)
+        let container = try decoder.singleValueContainer()
+        // Older catalogs carry some fields as a plain English string; treat that as English.
+        if let plain = try? container.decode(String.self) { values = ["en": plain] }
+        else { values = try container.decode([String: String].self) }
     }
 
     public func encode(to encoder: Encoder) throws {

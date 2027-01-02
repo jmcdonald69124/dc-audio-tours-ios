@@ -127,14 +127,15 @@ public struct RouteLeg: Codable, Hashable, Sendable {
 public struct ComfortStop: Codable, Hashable, Sendable {
     public let afterStopId: String
     public let name: String
-    public let category: String
-    public let note: String
+    /// Localized: these are read on the street, so each language gets its own text.
+    public let category: LocalizedText
+    public let note: LocalizedText
 }
 
 public struct RouteDetails: Codable, Hashable, Sendable {
-    public let start: String
-    public let finish: String
-    public let pace: String
+    public let start: LocalizedText
+    public let finish: LocalizedText
+    public let pace: LocalizedText
     public let comfortStops: [ComfortStop]
 }
 

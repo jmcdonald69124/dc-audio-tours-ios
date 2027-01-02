@@ -134,9 +134,9 @@ private struct RouteSummary: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
             if let details = route.details {
-                Label(details.start, systemImage: "figure.walk.departure")
-                Label(details.finish, systemImage: "figure.walk.arrival")
-                Label(details.pace, systemImage: "speedometer")
+                Label(details.start[model.language], systemImage: "figure.walk.departure")
+                Label(details.finish[model.language], systemImage: "figure.walk.arrival")
+                Label(details.pace[model.language], systemImage: "speedometer")
             }
             Label(
                 "\(Formatters.distance(Double(route.totalMeters))) · about \(Formatters.walkTime(TimeInterval(route.totalSeconds)))",

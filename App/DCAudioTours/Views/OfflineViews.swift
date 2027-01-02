@@ -35,7 +35,7 @@ struct OfflineControl: View {
             HStack {
                 Label("Downloading…", systemImage: "arrow.down.circle").font(.system(size: 15, weight: .semibold))
                 Spacer()
-                Text(value.formatted(.percent.precision(.fractionLength(0)))).font(.system(size: 14)).foregroundStyle(Ed.textMuted)
+                Text(value.formatted(.percent.precision(.fractionLength(0)).locale(Formatters.locale))).font(.system(size: 14)).foregroundStyle(Ed.textMuted)
             }
             ProgressView(value: value).tint(Ed.accent)
             Button("Cancel") { model.cancelOfflineDownload(tour) }.buttonStyle(.ghost)

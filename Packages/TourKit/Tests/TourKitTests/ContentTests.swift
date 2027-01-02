@@ -242,3 +242,31 @@ struct RealGeofenceTests {
         }
     }
 }
+
+@Suite("Route details in every language")
+struct RouteDetailLanguageTests {
+    let catalog = Bundled.catalog
+
+    @Test("Area-walk start, finish, pace and break spots are translated, not English fallbacks")
+    func routeDetailsTranslated() {
+        let walks = catalog.tours.filter { $0.route?.details != nil }
+        #expect(!walks.isEmpty)
+        for tour in walks {
+            guard let details = tour.route?.details else { continue }
+            var texts = [details.start, details.finish, details.pace]
+            for stop in details.comfortStops { texts += [stop.category, stop.note] }
+            for text in texts {
+                for language in TourLanguage.allCases {
+                    #expect(!(text.values[language.rawValue] ?? "").isEmpty, "\(tour.id) missing \(language.rawValue)")
+                }
+            }
+        }
+    }
+
+    @Test("A plain string still decodes, as English")
+    func plainStringDecodes() throws {
+        let text = try JSONDecoder().decode(LocalizedText.self, from: Data(#""Easy, mostly level""#.utf8))
+        #expect(text[.en] == "Easy, mostly level")
+        #expect(text[.ja] == "Easy, mostly level")
+    }
+}

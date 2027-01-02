@@ -139,15 +139,24 @@ struct FreePill: View {
 }
 
 enum Formatters {
+    /// The app's chosen language with the phone's region, so words follow the language picked in the app
+    /// while units follow where the phone is set (metres for most visitors, miles for US phones).
+    nonisolated(unsafe) static var locale: Locale = Locale.current
+
+    static func setLanguage(_ language: TourLanguage) {
+        let region = Locale.current.region?.identifier ?? "US"
+        locale = Locale(identifier: "\(language.localeIdentifier)_\(region)")
+    }
+
     static func distance(_ meters: Double) -> String {
-        Measurement(value: meters, unit: UnitLength.meters).formatted(.measurement(width: .abbreviated, usage: .road))
+        Measurement(value: meters, unit: UnitLength.meters).formatted(.measurement(width: .abbreviated, usage: .road).locale(locale))
     }
 
     static func walkTime(_ seconds: TimeInterval) -> String {
-        Duration.seconds(max(60, (seconds / 60).rounded() * 60)).formatted(.units(allowed: [.hours, .minutes], width: .abbreviated))
+        Duration.seconds(max(60, (seconds / 60).rounded() * 60)).formatted(.units(allowed: [.hours, .minutes], width: .abbreviated).locale(locale))
     }
 
     static func clock(_ seconds: TimeInterval) -> String {
-        Duration.seconds(Int(max(0, seconds))).formatted(.time(pattern: .minuteSecond))
+        Duration.seconds(Int(max(0, seconds))).formatted(.time(pattern: .minuteSecond).locale(locale))
     }
 }
