@@ -131,6 +131,7 @@ private struct StopContentView: View {
         .background {
             ZStack {
                 LinearGradient(colors: [Ed.heroBg, Ed.heroBg2], startPoint: .top, endPoint: .bottom)
+                HeroDrawingWash(name: stop.image)
                 LinearGradient(colors: [lineColor.opacity(0.34), .clear],
                                startPoint: .topTrailing, endPoint: UnitPoint(x: 0.35, y: 0.75))
             }

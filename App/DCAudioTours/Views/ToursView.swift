@@ -221,7 +221,11 @@ struct EditorialRow: View {
                         .font(EdFont.serifItalic(14)).foregroundStyle(Ed.textDim)
                         .frame(width: 26, alignment: .leading)
                 }
-                Circle().fill(Theme.dot(for: tour)).frame(width: 12, height: 12)
+                if let image = tour.image {
+                    DrawingThumb(name: image, width: 66)
+                } else {
+                    Circle().fill(Theme.dot(for: tour)).frame(width: 12, height: 12)
+                }
 
                 VStack(alignment: .leading, spacing: 5) {
                     Text(tour.title[model.language])
@@ -254,6 +258,7 @@ private struct FeaturedTour: View {
         NavigationLink(value: TourRoute(id: tour.id)) {
             VStack(alignment: .leading, spacing: 12) {
                 Eyebrow("Featured", dot: Theme.dot(for: tour))
+                Drawing(name: tour.image).padding(.vertical, 4)
                 Text(tour.title[model.language])
                     .font(EdFont.serif(30, relativeTo: .title))
                     .foregroundStyle(Ed.textStrong).multilineTextAlignment(.leading)

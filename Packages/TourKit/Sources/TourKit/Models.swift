@@ -66,22 +66,26 @@ public struct Stop: Codable, Hashable, Sendable, Identifiable {
     public let subStops: [SubStopRef]
     /// The venue's own visitor page (hours, tickets, closures). Shown as a link instead of repeating details that go stale.
     public let officialUrl: URL?
+    /// Name of the stop's ink-and-watercolor drawing, bundled as `Content/Drawings/<image>.webp`
+    /// (1200×800) and `<image>-480.webp` (thumbnail). Nil when the stop has no drawing.
+    public let image: String?
 
     public init(
         id: String, order: Int, contentKey: String, station: String, lines: [MetroLine] = [],
         exit: String = "", walkMin: Int = 0, name: LocalizedText, duration: LocalizedText = LocalizedText([:]),
         stationLocation: Coordinate? = nil, location: StopLocation? = nil, audioKeys: [String]? = nil,
-        subStops: [SubStopRef] = [], officialUrl: URL? = nil
+        subStops: [SubStopRef] = [], officialUrl: URL? = nil, image: String? = nil
     ) {
         self.id = id; self.order = order; self.contentKey = contentKey; self.station = station
         self.lines = lines; self.exit = exit; self.walkMin = walkMin; self.name = name
         self.duration = duration; self.stationLocation = stationLocation; self.location = location; self.audioKeys = audioKeys ?? [id]
         self.subStops = subStops
         self.officialUrl = officialUrl
+        self.image = image
     }
 
     private enum CodingKeys: String, CodingKey {
-        case id, order, contentKey, station, lines, exit, walkMin, name, duration, stationLocation, location, audioKeys, subStops, officialUrl
+        case id, order, contentKey, station, lines, exit, walkMin, name, duration, stationLocation, location, audioKeys, subStops, officialUrl, image
     }
 
     public init(from decoder: Decoder) throws {
@@ -101,6 +105,7 @@ public struct Stop: Codable, Hashable, Sendable, Identifiable {
         audioKeys = try c.decodeIfPresent([String].self, forKey: .audioKeys) ?? [id]
         subStops = try c.decodeIfPresent([SubStopRef].self, forKey: .subStops) ?? []
         officialUrl = (try c.decodeIfPresent(String.self, forKey: .officialUrl)).flatMap(URL.init(string:))
+        image = try c.decodeIfPresent(String.self, forKey: .image)
     }
 }
 
@@ -199,6 +204,8 @@ public struct Tour: Codable, Hashable, Sendable, Identifiable {
 
     /// Colour the tour is themed with: its declared line, else the first stop's first line.
     public var themeLine: MetroLine? { accentLine ?? stops.first?.lines.first }
+    /// The tour's drawing: its first stop that has one (the web's tour pages use the same rule).
+    public var image: String? { stops.lazy.compactMap(\.image).first }
 
     /// The legs of an area tour keyed by the stop they start at.
     public func leg(from stopId: String) -> RouteLeg? { route?.legs.first { $0.from == stopId } }

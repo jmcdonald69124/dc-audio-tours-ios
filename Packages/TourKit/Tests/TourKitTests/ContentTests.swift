@@ -102,6 +102,28 @@ struct CatalogTests {
         #expect(short.isEmpty, "legs shorter than straight line: \(short)")
     }
 
+    @Test func everyStopDrawingIsBundled() {
+        let fm = FileManager.default
+        let drawings = Bundled.contentDir.appendingPathComponent("Drawings")
+        var missing: [String] = []
+        for tour in Bundled.catalog.tours {
+            for stop in tour.stops {
+                guard let image = stop.image else { missing.append("\(tour.id)/\(stop.id): no drawing"); continue }
+                for file in ["\(image).webp", "\(image)-480.webp"] where !fm.fileExists(atPath: drawings.appendingPathComponent(file).path) {
+                    missing.append("\(tour.id)/\(stop.id): \(file)")
+                }
+            }
+        }
+        #expect(missing.isEmpty, "\(missing)")
+    }
+
+    @Test func aTourUsesItsFirstStopDrawing() {
+        for tour in Bundled.catalog.tours {
+            #expect(tour.image != nil)
+            #expect(tour.image == tour.stops.first { $0.image != nil }?.image)
+        }
+    }
+
     @Test func everyFreeTourStopLinksToItsOfficialSite() {
         let tour = catalog.tours.first { $0.id == "museums-monuments" }
         let missing = (tour?.stops ?? []).filter { $0.officialUrl?.scheme != "https" }.map(\.id)

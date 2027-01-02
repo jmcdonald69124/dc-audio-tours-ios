@@ -37,6 +37,7 @@ struct TourDetailView: View {
         let next = model.nextStop(for: tour)
 
         return VStack(alignment: .leading, spacing: 20) {
+            Drawing(name: tour.image)
             Text(tour.marketing?[model.language].isEmpty == false ? tour.marketing![model.language] : tour.tagline[model.language])
                 .font(EdFont.serif(26, relativeTo: .title2))
                 .lineSpacing(5)
@@ -169,6 +170,11 @@ struct StopRow: View {
                 .foregroundStyle(line.map(Theme.ink(on:)) ?? .white)
                 .frame(width: 36, height: 36)
                 .background(line.map(Theme.color) ?? Ed.accent, in: Circle())
+
+            if let image = stop.image {
+                DrawingThumb(name: image, width: 58)
+                    .saturation(access == .locked ? 0.7 : 1)
+            }
 
             VStack(alignment: .leading, spacing: 6) {
                 Text(stop.name[model.language])
