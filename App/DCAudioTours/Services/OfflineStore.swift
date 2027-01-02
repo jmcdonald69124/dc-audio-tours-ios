@@ -418,7 +418,7 @@ final class OfflineStore {
         Task { await cancelTasks(forKey: nil) }
         packs.removeAll()
         try? FileManager.default.removeItem(at: OfflineFiles.root)
-        for language in TourLanguage.allCases { try? OfflineFiles.ensureDirectory(for: language) }
+        for language in TourLanguage.allCases { _ = try? OfflineFiles.ensureDirectory(for: language) }
         saveManifest()
         scanLocalFiles()
     }

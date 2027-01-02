@@ -50,6 +50,9 @@ targets:
       path: App/DCAudioTours/Info.plist
       properties:
         CFBundleDisplayName: DC Audio Tours
+        # Same variables as the Live Activity extension: App Store uploads are rejected when the two differ.
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
         CFBundleDevelopmentRegion: en
         CFBundleLocalizations: [en, es, fr, de, ja, ko, zh-Hans, pt-BR]
         UILaunchScreen: {}
