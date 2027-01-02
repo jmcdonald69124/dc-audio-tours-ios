@@ -71,7 +71,7 @@ StoreKit session.
   7 area tours, and Museums & Monuments, which was free until January 2027). Every tour is now sold.
 - `Packages/TourKit/Sources/TourKit/Products.swift` (`ProductCatalog`, unit-tested) decodes the bundled
   `Resources/Content/products.json` (`{"bundleId","products":[{"id","kind","tourIds","usdCents"}]}`, written by the
-  web repo's export script — **not in the bundle yet**) and turns owned product ids into `Entitlements`. If the file is
+  web repo's export script, bundled) and turns owned product ids into `Entitlements`. If the file is
   missing the ids are derived from the tour catalog.
 - `Services/StoreService.swift` loads `Product`s, buys, finishes transactions, listens to `Transaction.updates`,
   rebuilds the owned set from `Transaction.currentEntitlements` at launch/foreground (revoked/expired ignored), and
@@ -115,14 +115,13 @@ Two sources, merged: **what the listener owns = StoreKit-owned ∪ web-owned.**
 
 1. Enrol in the Apple Developer Program; register bundle id `com.fettink.dcaudiotours`; set `DEVELOPMENT_TEAM`.
 2. App Store Connect: create the app, accept the **Paid Applications** agreement and complete banking/tax.
-3. Create the 21 non-consumable in-app purchases with exactly these product ids and prices (Tier ≈ $19.99 / $6.99 / $3.99):
+3. Create the 22 non-consumable in-app purchases with exactly these product ids and prices (Tier ≈ $19.99 / $6.99 / $3.99):
    `….all`, `….starter` and one `….tour.<id>` per paid tour (see `App/DCAudioTours/Products.storekit` for the full list;
    regenerate with `python3 scripts/make-storekit-config.py`). Add display names, descriptions and a review screenshot.
 4. Create a **Sandbox Apple Account** (App Store Connect ▸ Users and Access ▸ Sandbox).
 5. Server: set the Apple/StoreKit env vars described by the web repo (bundle id, App Store root certs / issuer keys),
    so `/api/apple/verify` stops returning 503.
-6. Add the exported `products.json` to `App/DCAudioTours/Resources/Content/` (web repo: `export-ios-content`).
-7. Add the privacy policy URL in App Store Connect (the in-app text is `Content/legal.json`).
+6. Add the privacy policy URL in App Store Connect (the in-app text is `Content/legal.json`).
 
 ### Testing recipe
 

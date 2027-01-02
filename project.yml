@@ -14,7 +14,7 @@ settings:
   base:
     # Set your Apple Developer team once: either here or in Xcode ▸ Signing & Capabilities.
     DEVELOPMENT_TEAM: ""
-    MARKETING_VERSION: "0.1.0"
+    MARKETING_VERSION: "1.0.0"
     CURRENT_PROJECT_VERSION: "1"
     # The app target stays in Swift 5 language mode while it is young; TourKit is Swift 6.
     SWIFT_VERSION: "5.0"
