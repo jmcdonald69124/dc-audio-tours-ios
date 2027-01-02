@@ -66,7 +66,7 @@ struct CatalogTests {
             for stop in tour.stops {
                 guard let station = stop.stationLocation, let loc = stop.location else { details.append("\(tour.id)/\(stop.id): missing"); continue }
                 // Some stops are explicitly reached by rideshare, so a long distance is expected.
-                if stop.exit.localizedCaseInsensitiveContains("rideshare") { continue }
+                if stop.exit[.en].localizedCaseInsensitiveContains("rideshare") { continue }
                 let meters = station.distance(to: loc.coordinate)
                 if meters > 3_500 { far.insert("\(tour.id)/\(stop.id)"); details.append("\(tour.id)/\(stop.id) \(stop.station): \(Int(meters)) m (says \(stop.walkMin) min)") }
             }
@@ -247,14 +247,16 @@ struct RealGeofenceTests {
 struct RouteDetailLanguageTests {
     let catalog = Bundled.catalog
 
-    @Test("Area-walk start, finish, pace and break spots are translated, not English fallbacks")
+    @Test("Area-walk details and every Metro exit are translated, not English fallbacks")
     func routeDetailsTranslated() {
-        let walks = catalog.tours.filter { $0.route?.details != nil }
+        let walks = catalog.tours
         #expect(!walks.isEmpty)
         for tour in walks {
-            guard let details = tour.route?.details else { continue }
-            var texts = [details.start, details.finish, details.pace]
-            for stop in details.comfortStops { texts += [stop.category, stop.note] }
+            var texts = tour.stops.map(\.exit).filter { !$0.values.isEmpty }
+            if let details = tour.route?.details {
+                texts += [details.start, details.finish, details.pace]
+                for stop in details.comfortStops { texts += [stop.category, stop.note] }
+            }
             for text in texts {
                 for language in TourLanguage.allCases {
                     #expect(!(text.values[language.rawValue] ?? "").isEmpty, "\(tour.id) missing \(language.rawValue)")

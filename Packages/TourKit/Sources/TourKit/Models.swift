@@ -54,7 +54,8 @@ public struct Stop: Codable, Hashable, Sendable, Identifiable {
     public let contentKey: String
     public let station: String
     public let lines: [MetroLine]
-    public let exit: String
+    /// Metro exit and walking directions, in every language (read on the street).
+    public let exit: LocalizedText
     public let walkMin: Int
     public let name: LocalizedText
     public let duration: LocalizedText
@@ -72,7 +73,7 @@ public struct Stop: Codable, Hashable, Sendable, Identifiable {
 
     public init(
         id: String, order: Int, contentKey: String, station: String, lines: [MetroLine] = [],
-        exit: String = "", walkMin: Int = 0, name: LocalizedText, duration: LocalizedText = LocalizedText([:]),
+        exit: LocalizedText = LocalizedText([:]), walkMin: Int = 0, name: LocalizedText, duration: LocalizedText = LocalizedText([:]),
         stationLocation: Coordinate? = nil, location: StopLocation? = nil, audioKeys: [String]? = nil,
         subStops: [SubStopRef] = [], officialUrl: URL? = nil, image: String? = nil
     ) {
@@ -96,7 +97,7 @@ public struct Stop: Codable, Hashable, Sendable, Identifiable {
         station = try c.decodeIfPresent(String.self, forKey: .station) ?? ""
         // Unknown line names are dropped instead of failing the whole catalog.
         lines = (try c.decodeIfPresent([String].self, forKey: .lines) ?? []).compactMap(MetroLine.init(rawValue:))
-        exit = try c.decodeIfPresent(String.self, forKey: .exit) ?? ""
+        exit = try c.decodeIfPresent(LocalizedText.self, forKey: .exit) ?? LocalizedText([:])
         walkMin = try c.decodeIfPresent(Int.self, forKey: .walkMin) ?? 0
         name = try c.decode(LocalizedText.self, forKey: .name)
         duration = try c.decodeIfPresent(LocalizedText.self, forKey: .duration) ?? LocalizedText([:])

@@ -120,8 +120,9 @@ private struct StopContentView: View {
             .font(.system(size: 15))
             .foregroundStyle(Ed.heroMuted)
 
-            if !stop.exit.isEmpty {
-                Text("Exit: \(stop.exit)").font(.system(size: 14)).foregroundStyle(Ed.heroDim)
+            // Each direction already names its exit ("Mall exit", "Salida Mall"), so no "Exit:" label.
+            if !stop.exit[model.language].isEmpty {
+                Text(stop.exit[model.language]).font(.system(size: 14)).foregroundStyle(Ed.heroDim)
             }
         }
         .padding(.horizontal, 22)
