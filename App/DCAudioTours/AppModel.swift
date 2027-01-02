@@ -70,8 +70,9 @@ final class AppModel {
 
     private init() {
         let defaults = UserDefaults.standard
-        language = defaults.string(forKey: Keys.language).flatMap(TourLanguage.init(rawValue:)) ?? TourLanguage.resolve()
-        Formatters.setLanguage(language)
+        let savedLanguage = defaults.string(forKey: Keys.language).flatMap(TourLanguage.init(rawValue:)) ?? TourLanguage.resolve()
+        language = savedLanguage
+        Formatters.setLanguage(savedLanguage)
         let configured = Bundle.main.object(forInfoDictionaryKey: "AudioBaseURL") as? String
         audioBaseURL = URL(string: configured ?? "https://dcaudiotours.com") ?? URL(string: "https://dcaudiotours.com")!
         store = StoreService(baseURL: audioBaseURL)
